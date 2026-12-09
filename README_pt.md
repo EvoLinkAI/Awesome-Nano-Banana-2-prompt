@@ -218,7 +218,7 @@ Make a photo of a cute ball-shaped version of a [animal], with big adorable over
 ```
 
 <a id="prompt-case-5"></a>
-### Caso 5: [Retrato espontâneo de rua](https://x.com/babymemexx/status/2027299162148983166) (por [@babymemexx](https://x.com/babymemexx))
+### Caso 5: [Retrato espontâneo de rua](https://x.com/babymemexx/status/2027299162148983166) (por [@babymemexx](https://x.com/babymemexx/status/2027299162148983166))
 
 *Retrato fotorrealista com enquadramento documental e luz natural.*
 
@@ -274,13 +274,15 @@ A gritty, intense portrait of a man, a friend of real lion, captured in a raw, h
 ```
 
 <a id="prompt-case-9"></a>
-### Caso 9: [Selfie no espelho com luz suave](https://x.com/Zainabfat2728/status/2027240607916101660) (por [@Zainabfat2728](https://x.com/Zainabfat2728))
+### Caso 9: [Selfie no espelho com luz suave](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-9) (por [@Zainabfat2728](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-9))
+
+*O título leva à entrada arquivada do catálogo.*
 
 *Um prompt em JSON para uma selfie estilosa no espelho com iluminação ambiente quente.*
 
 | Resultado |
 | :--- |
-| <img alt="Selfie no espelho com luz suave" width="400" src="https://pbs.twimg.com/media/HCI0lpjXAAArM6n.jpg" /> |
+| — |
 
 **Prompt:**
 ```
@@ -345,7 +347,7 @@ Add these tags: ultra-realistic, cinematic lighting, spiritual atmosphere, soft 
 ## 3. Fotografia de rua e documental
 
 <a id="prompt-case-11"></a>
-### Caso 11: [Ciclista urbano em preto e branco](https://x.com/babymemexx/status/2027131358636822718) (por [@babymemexx](https://x.com/babymemexx))
+### Caso 11: [Ciclista urbano em preto e branco](https://x.com/babymemexx/status/2027131358636822718) (por [@babymemexx](https://x.com/babymemexx/status/2027131358636822718))
 
 *Fotografia urbana monocromática de alto contraste, com desfoque de movimento e arquitetura brutalista.*
 
@@ -609,7 +611,9 @@ Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-
 ```
 
 <a id="prompt-case-25"></a>
-### Caso 25: [Vista isométrica do Bund de Xangai](https://x.com/sen41742553/status/2027250878324097147) (por [@sen41742553](https://x.com/sen41742553))
+### Caso 25: [Vista isométrica do Bund de Xangai](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-25) (por [@sen41742553](https://x.com/sen41742553))
+
+*O título leva à entrada arquivada do catálogo.*
 
 *Micropaisagem urbana 3D isométrica do Bund, com caracteres chineses.*
 
@@ -623,7 +627,7 @@ Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-
 ```
 
 <a id="prompt-case-26"></a>
-### Caso 26: [Cubo com atmosfera de Resident Evil](https://x.com/ImperfectEngel/status/2027214398473879613) (por [@ImperfectEngel](https://x.com/ImperfectEngel))
+### Caso 26: [Cubo com atmosfera de Resident Evil](https://x.com/ImperfectEngel/status/2027214398473879613) (por [@ImperfectEngel](https://x.com/ImperfectEngel/status/2027214398473879613))
 
 *Um cubo de vidro transparente em 3D, altamente detalhado, com atmosfera de jogo de terror.*
 
@@ -903,7 +907,7 @@ Keep the person exactly as shown in the reference image with 100% identical faci
 ```
 
 <a id="prompt-case-38"></a>
-### Caso 38: [Selfie em exposição de museu](https://x.com/brad_zhang2024/status/1996072707348201827) (por [@brad_zhang2024](https://x.com/brad_zhang2024))
+### Caso 38: [Selfie em exposição de museu](https://x.com/brad_zhang2024/status/1996072707348201827) (por [@brad_zhang2024](https://x.com/brad_zhang2024/status/1996072707348201827))
 
 *Uma fotografia de qualidade publicitária ao lado de uma versão sua em pintura a óleo clássica.*
 
@@ -1797,7 +1801,7 @@ A daily snapshot taken with a low-quality disposable camera. A clumsy photo take
 
 | Imagens de referência | Resultado |
 | :--- | :--- |
-| <img alt="Imagens de referência" width="400" src="https://github.com/user-attachments/assets/5f5e4629-3ebe-45c6-8b90-bd4c009d2585" /> | <img alt="Prévia de acabamentos de interiores" width="400" src="https://github.com/user-attachments/assets/cf6d0304-60b2-4262-b4a1-08571f2c491e" /> |
+| <img alt="Imagens de referência" width="400" src="https://github.com/user-attachments/assets/5f5e4629-3ebe-45c6-8b90-bd4c009d2585" /> | — |
 
 **Prompt:**
 ```
@@ -1809,13 +1813,15 @@ Based on the uploaded 2D floor plan, generate a professional interior design pre
 ```
 
 <a id="prompt-case-85"></a>
-### Caso 85: [Pôster de colagem no estilo Y2K](https://x.com/ShreyaYadav___/status/1995760655018942720) (por [@ShreyaYadav___](https://x.com/ShreyaYadav___))
+### Caso 85: [Pôster de colagem no estilo Y2K](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-85) (por [@ShreyaYadav___](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-85))
+
+*O título leva à entrada arquivada do catálogo.*
 
 *Crie um pôster em estilo álbum de recortes Y2K com várias poses.*
 
 | Resultado |
 | :--- |
-| <img alt="Pôster de colagem no estilo Y2K" width="400" src="https://pbs.twimg.com/media/G7JduAQa8AEofUY?format=jpg&name=large" /> |
+| — |
 
 **Prompt:**
 ```
@@ -2246,7 +2252,7 @@ Abra um pull request com o prompt original, um link para a fonte e as imagens de
 
 ## 🙏 Agradecimentos
 
-[@kane_120](https://x.com/kane_120), [@AmirMushich](https://x.com/AmirMushich), [@NanoBanana](https://x.com/NanoBanana), [@firatbilal](https://x.com/firatbilal), [@babymemexx](https://x.com/babymemexx), [@ProperPrompter](https://x.com/ProperPrompter), [@ChillaiKalan__](https://x.com/ChillaiKalan__), [@iamrealsnow](https://x.com/iamrealsnow), [@Zainabfat2728](https://x.com/Zainabfat2728), [@auqibhabib](https://x.com/auqibhabib), [@michal_gren](https://x.com/michal_gren), [@rovvmut_](https://x.com/rovvmut_), [@saniaspeaks_](https://x.com/saniaspeaks_), [@hckinz](https://x.com/hckinz), [@ZaraIrahh](https://x.com/ZaraIrahh), [@daaaaanc](https://x.com/daaaaanc), [@old_pgmrs_will](https://x.com/old_pgmrs_will), [@NyaiiBubu](https://x.com/NyaiiBubu), [@Sheldon056](https://x.com/Sheldon056), [@sen41742553](https://x.com/sen41742553), [@ImperfectEngel](https://x.com/ImperfectEngel), [@MadalynSklar](https://x.com/MadalynSklar), [@IslaSterling](https://x.com/IslaSterling), [@azed_ai](https://x.com/azed_ai), [@Nona_xai](https://x.com/Nona_xai), [@SebJefferies](https://x.com/SebJefferies), [@NanoBanana_labs](https://x.com/NanoBanana_labs), [@kingofdairyque](https://x.com/kingofdairyque), [@PavolRusnak](https://x.com/PavolRusnak), [@Arminn_Ai](https://x.com/Arminn_Ai), [@rohanpaul_ai](https://x.com/rohanpaul_ai), [@brad_zhang2024](https://x.com/brad_zhang2024), [@creacas](https://x.com/creacas), [@dr_cintas](https://x.com/dr_cintas), [@venturetwins](https://x.com/venturetwins), [@Replicate](https://replicate.com/), [@nicdunz](https://x.com/nicdunz), [@michalmalewicz](https://x.com/michalmalewicz), [@DataExec](https://x.com/DataExec), [@emollick](https://x.com/emollick), [@dotey](https://x.com/dotey), [@munou_ac](https://x.com/munou_ac), [@TechieBySA](https://x.com/TechieBySA), [@Salmaaboukarr](https://x.com/Salmaaboukarr), [@CharaspowerAI](https://x.com/CharaspowerAI), [@egeberkina](https://x.com/egeberkina), [@xmiiru_](https://x.com/xmiiru_), [@bggg_ai](https://x.com/bggg_ai), [@fofrAI](https://x.com/fofrAI), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), [@ShreyaYadav___](https://x.com/ShreyaYadav___), [@Samann_ai](https://x.com/Samann_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@op7418](https://x.com/op7418), [@minchoi](https://x.com/minchoi), [@lexx_aura](https://x.com/lexx_aura), [@underwoodxie96](https://x.com/underwoodxie96), [@YaseenK7212](https://x.com/YaseenK7212), [@qisi_ai](https://x.com/qisi_ai), [@SimplyAnnisa](https://x.com/SimplyAnnisa), [Artigo do WeChat](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ).
+[@kane_120](https://x.com/kane_120), [@AmirMushich](https://x.com/AmirMushich), [@NanoBanana](https://x.com/NanoBanana), [@firatbilal](https://x.com/firatbilal), `@babymemexx`, [@ProperPrompter](https://x.com/ProperPrompter), [@ChillaiKalan__](https://x.com/ChillaiKalan__), [@iamrealsnow](https://x.com/iamrealsnow), `@Zainabfat2728`, [@auqibhabib](https://x.com/auqibhabib), [@michal_gren](https://x.com/michal_gren), [@rovvmut_](https://x.com/rovvmut_), [@saniaspeaks_](https://x.com/saniaspeaks_), [@hckinz](https://x.com/hckinz), [@ZaraIrahh](https://x.com/ZaraIrahh), [@daaaaanc](https://x.com/daaaaanc), [@old_pgmrs_will](https://x.com/old_pgmrs_will), [@NyaiiBubu](https://x.com/NyaiiBubu), [@Sheldon056](https://x.com/Sheldon056), [@sen41742553](https://x.com/sen41742553), `@ImperfectEngel`, [@MadalynSklar](https://x.com/MadalynSklar), [@IslaSterling](https://x.com/IslaSterling), [@azed_ai](https://x.com/azed_ai), [@Nona_xai](https://x.com/Nona_xai), [@SebJefferies](https://x.com/SebJefferies), [@NanoBanana_labs](https://x.com/NanoBanana_labs), [@kingofdairyque](https://x.com/kingofdairyque), [@PavolRusnak](https://x.com/PavolRusnak), [@Arminn_Ai](https://x.com/Arminn_Ai), [@rohanpaul_ai](https://x.com/rohanpaul_ai), `@brad_zhang2024`, [@creacas](https://x.com/creacas), [@dr_cintas](https://x.com/dr_cintas), [@venturetwins](https://x.com/venturetwins), [@Replicate](https://replicate.com/), [@nicdunz](https://x.com/nicdunz), [@michalmalewicz](https://x.com/michalmalewicz), [@DataExec](https://x.com/DataExec), [@emollick](https://x.com/emollick), [@dotey](https://x.com/dotey), [@munou_ac](https://x.com/munou_ac), [@TechieBySA](https://x.com/TechieBySA), [@Salmaaboukarr](https://x.com/Salmaaboukarr), [@CharaspowerAI](https://x.com/CharaspowerAI), [@egeberkina](https://x.com/egeberkina), [@xmiiru_](https://x.com/xmiiru_), [@bggg_ai](https://x.com/bggg_ai), [@fofrAI](https://x.com/fofrAI), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), `@ShreyaYadav___`, [@Samann_ai](https://x.com/Samann_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@op7418](https://x.com/op7418), [@minchoi](https://x.com/minchoi), [@lexx_aura](https://x.com/lexx_aura), [@underwoodxie96](https://x.com/underwoodxie96), [@YaseenK7212](https://x.com/YaseenK7212), [@qisi_ai](https://x.com/qisi_ai), [@SimplyAnnisa](https://x.com/SimplyAnnisa), [Artigo do WeChat](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ).
 
 ## Licença
 

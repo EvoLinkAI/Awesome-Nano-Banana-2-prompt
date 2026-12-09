@@ -225,7 +225,7 @@ Make a photo of a cute ball-shaped version of a [animal], with big adorable over
 
 <a id="23-街头抓拍人像"></a>
 <a id="prompt-case-5"></a>
-### 案例 5: [街头抓拍人像](https://x.com/babymemexx/status/2027299162148983166) (作者 [@babymemexx](https://x.com/babymemexx))
+### 案例 5: [街头抓拍人像](https://x.com/babymemexx/status/2027299162148983166) (作者 [@babymemexx](https://x.com/babymemexx/status/2027299162148983166))
 
 *纪实风格街头人像，自然光线。*
 
@@ -285,13 +285,15 @@ A gritty, intense portrait of a man, a friend of real lion, captured in a raw, h
 
 <a id="27-柔光镜面自拍"></a>
 <a id="prompt-case-9"></a>
-### 案例 9: [柔光镜面自拍](https://x.com/Zainabfat2728/status/2027240607916101660) (作者 [@Zainabfat2728](https://x.com/Zainabfat2728))
+### 案例 9: [柔光镜面自拍](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-9) (作者 [@Zainabfat2728](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-9))
+
+*标题链接指向旧版目录存档。*
 
 *结构化 JSON 提示词，温暖环境光镜面自拍。*
 
 | 输出 |
 | :--- |
-| <img alt="柔光镜面自拍" width="400" src="https://pbs.twimg.com/media/HCI0lpjXAAArM6n.jpg" /> |
+| — |
 
 **提示词:**
 ```
@@ -359,7 +361,7 @@ Add these tags: ultra-realistic, cinematic lighting, spiritual atmosphere, soft 
 
 <a id="31-黑白城市骑行"></a>
 <a id="prompt-case-11"></a>
-### 案例 11: [黑白城市骑行](https://x.com/babymemexx/status/2027131358636822718) (作者 [@babymemexx](https://x.com/babymemexx))
+### 案例 11: [黑白城市骑行](https://x.com/babymemexx/status/2027131358636822718) (作者 [@babymemexx](https://x.com/babymemexx/status/2027131358636822718))
 
 *高对比黑白城市摄影，运动模糊与粗野主义建筑。*
 
@@ -639,7 +641,9 @@ Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-
 
 <a id="52-上海外滩等距模型"></a>
 <a id="prompt-case-25"></a>
-### 案例 25: [上海外滩等距模型](https://x.com/sen41742553/status/2027250878324097147) (作者 [@sen41742553](https://x.com/sen41742553))
+### 案例 25: [上海外滩等距模型](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-25) (作者 [@sen41742553](https://x.com/sen41742553))
+
+*标题链接指向旧版目录存档。*
 
 *上海外滩 3D 等距微缩城市。*
 
@@ -654,7 +658,7 @@ Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-
 
 <a id="53-生化危机氛围盒"></a>
 <a id="prompt-case-26"></a>
-### 案例 26: [生化危机氛围盒](https://x.com/ImperfectEngel/status/2027214398473879613) (作者 [@ImperfectEngel](https://x.com/ImperfectEngel))
+### 案例 26: [生化危机氛围盒](https://x.com/ImperfectEngel/status/2027214398473879613) (作者 [@ImperfectEngel](https://x.com/ImperfectEngel/status/2027214398473879613))
 
 *超细节 3D 透明玻璃盒，游戏恐怖沉浸感。*
 
@@ -948,7 +952,7 @@ Keep the person exactly as shown in the reference image with 100% identical faci
 
 <a id="78-博物馆油画自拍"></a>
 <a id="prompt-case-38"></a>
-### 案例 38: [博物馆油画自拍](https://x.com/brad_zhang2024/status/1996072707348201827) (作者 [@brad_zhang2024](https://x.com/brad_zhang2024))
+### 案例 38: [博物馆油画自拍](https://x.com/brad_zhang2024/status/1996072707348201827) (作者 [@brad_zhang2024](https://x.com/brad_zhang2024/status/1996072707348201827))
 
 *与自己的古典油画版合影。*
 
@@ -1891,7 +1895,7 @@ A daily snapshot taken with a low-quality disposable camera. A clumsy photo take
 
 | 输入参考图 | 输出 |
 | :--- | :--- |
-| <img alt="输入参考图" width="400" src="https://github.com/user-attachments/assets/5f5e4629-3ebe-45c6-8b90-bd4c009d2585" /> | <img alt="硬装预览" width="400" src="https://github.com/user-attachments/assets/cf6d0304-60b2-4262-b4a1-08571f2c491e" /> |
+| <img alt="输入参考图" width="400" src="https://github.com/user-attachments/assets/5f5e4629-3ebe-45c6-8b90-bd4c009d2585" /> | — |
 
 **提示词:**
 ```
@@ -1904,13 +1908,15 @@ Based on the uploaded 2D floor plan, generate a professional interior design pre
 
 <a id="1016-y2k-剪贴簿海报"></a>
 <a id="prompt-case-85"></a>
-### 案例 85: [Y2K 剪贴簿海报](https://x.com/ShreyaYadav___/status/1995760655018942720) (作者 [@ShreyaYadav___](https://x.com/ShreyaYadav___))
+### 案例 85: [Y2K 剪贴簿海报](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-85) (作者 [@ShreyaYadav___](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-85))
+
+*标题链接指向旧版目录存档。*
 
 *风格多姿态剪贴簿海报。*
 
 | 输出 |
 | :--- |
-| <img alt="Y2K 剪贴簿海报" width="400" src="https://pbs.twimg.com/media/G7JduAQa8AEofUY?format=jpg&name=large" /> |
+| — |
 
 **提示词:**
 ```
@@ -2354,7 +2360,7 @@ A photorealistic photograph of a Japanese school classroom blackboard covered in
 
 ## 🙏 致谢
 
-[@kane_120](https://x.com/kane_120), [@AmirMushich](https://x.com/AmirMushich), [@NanoBanana](https://x.com/NanoBanana), [@firatbilal](https://x.com/firatbilal), [@babymemexx](https://x.com/babymemexx), [@ProperPrompter](https://x.com/ProperPrompter), [@ChillaiKalan__](https://x.com/ChillaiKalan__), [@iamrealsnow](https://x.com/iamrealsnow), [@Zainabfat2728](https://x.com/Zainabfat2728), [@auqibhabib](https://x.com/auqibhabib), [@michal_gren](https://x.com/michal_gren), [@rovvmut_](https://x.com/rovvmut_), [@saniaspeaks_](https://x.com/saniaspeaks_), [@hckinz](https://x.com/hckinz), [@ZaraIrahh](https://x.com/ZaraIrahh), [@daaaaanc](https://x.com/daaaaanc), [@old_pgmrs_will](https://x.com/old_pgmrs_will), [@NyaiiBubu](https://x.com/NyaiiBubu), [@Sheldon056](https://x.com/Sheldon056), [@sen41742553](https://x.com/sen41742553), [@ImperfectEngel](https://x.com/ImperfectEngel), [@MadalynSklar](https://x.com/MadalynSklar), [@IslaSterling](https://x.com/IslaSterling), [@azed_ai](https://x.com/azed_ai), [@Nona_xai](https://x.com/Nona_xai), [@SebJefferies](https://x.com/SebJefferies), [@NanoBanana_labs](https://x.com/NanoBanana_labs), [@kingofdairyque](https://x.com/kingofdairyque), [@PavolRusnak](https://x.com/PavolRusnak), [@Arminn_Ai](https://x.com/Arminn_Ai), [@rohanpaul_ai](https://x.com/rohanpaul_ai), [@brad_zhang2024](https://x.com/brad_zhang2024), [@creacas](https://x.com/creacas), [@dr_cintas](https://x.com/dr_cintas), [@venturetwins](https://x.com/venturetwins), [@Replicate](https://replicate.com/), [@nicdunz](https://x.com/nicdunz), [@michalmalewicz](https://x.com/michalmalewicz), [@DataExec](https://x.com/DataExec), [@emollick](https://x.com/emollick), [@dotey](https://x.com/dotey), [@munou_ac](https://x.com/munou_ac), [@TechieBySA](https://x.com/TechieBySA), [@Salmaaboukarr](https://x.com/Salmaaboukarr), [@CharaspowerAI](https://x.com/CharaspowerAI), [@egeberkina](https://x.com/egeberkina), [@xmiiru_](https://x.com/xmiiru_), [@bggg_ai](https://x.com/bggg_ai), [@fofrAI](https://x.com/fofrAI), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), [@ShreyaYadav___](https://x.com/ShreyaYadav___), [@Samann_ai](https://x.com/Samann_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@op7418](https://x.com/op7418), [@minchoi](https://x.com/minchoi), [@lexx_aura](https://x.com/lexx_aura), [@underwoodxie96](https://x.com/underwoodxie96), [@YaseenK7212](https://x.com/YaseenK7212), [@qisi_ai](https://x.com/qisi_ai), [@SimplyAnnisa](https://x.com/SimplyAnnisa), [微信文章](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ).
+[@kane_120](https://x.com/kane_120), [@AmirMushich](https://x.com/AmirMushich), [@NanoBanana](https://x.com/NanoBanana), [@firatbilal](https://x.com/firatbilal), `@babymemexx`, [@ProperPrompter](https://x.com/ProperPrompter), [@ChillaiKalan__](https://x.com/ChillaiKalan__), [@iamrealsnow](https://x.com/iamrealsnow), `@Zainabfat2728`, [@auqibhabib](https://x.com/auqibhabib), [@michal_gren](https://x.com/michal_gren), [@rovvmut_](https://x.com/rovvmut_), [@saniaspeaks_](https://x.com/saniaspeaks_), [@hckinz](https://x.com/hckinz), [@ZaraIrahh](https://x.com/ZaraIrahh), [@daaaaanc](https://x.com/daaaaanc), [@old_pgmrs_will](https://x.com/old_pgmrs_will), [@NyaiiBubu](https://x.com/NyaiiBubu), [@Sheldon056](https://x.com/Sheldon056), [@sen41742553](https://x.com/sen41742553), `@ImperfectEngel`, [@MadalynSklar](https://x.com/MadalynSklar), [@IslaSterling](https://x.com/IslaSterling), [@azed_ai](https://x.com/azed_ai), [@Nona_xai](https://x.com/Nona_xai), [@SebJefferies](https://x.com/SebJefferies), [@NanoBanana_labs](https://x.com/NanoBanana_labs), [@kingofdairyque](https://x.com/kingofdairyque), [@PavolRusnak](https://x.com/PavolRusnak), [@Arminn_Ai](https://x.com/Arminn_Ai), [@rohanpaul_ai](https://x.com/rohanpaul_ai), `@brad_zhang2024`, [@creacas](https://x.com/creacas), [@dr_cintas](https://x.com/dr_cintas), [@venturetwins](https://x.com/venturetwins), [@Replicate](https://replicate.com/), [@nicdunz](https://x.com/nicdunz), [@michalmalewicz](https://x.com/michalmalewicz), [@DataExec](https://x.com/DataExec), [@emollick](https://x.com/emollick), [@dotey](https://x.com/dotey), [@munou_ac](https://x.com/munou_ac), [@TechieBySA](https://x.com/TechieBySA), [@Salmaaboukarr](https://x.com/Salmaaboukarr), [@CharaspowerAI](https://x.com/CharaspowerAI), [@egeberkina](https://x.com/egeberkina), [@xmiiru_](https://x.com/xmiiru_), [@bggg_ai](https://x.com/bggg_ai), [@fofrAI](https://x.com/fofrAI), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), `@ShreyaYadav___`, [@Samann_ai](https://x.com/Samann_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@op7418](https://x.com/op7418), [@minchoi](https://x.com/minchoi), [@lexx_aura](https://x.com/lexx_aura), [@underwoodxie96](https://x.com/underwoodxie96), [@YaseenK7212](https://x.com/YaseenK7212), [@qisi_ai](https://x.com/qisi_ai), [@SimplyAnnisa](https://x.com/SimplyAnnisa), [微信文章](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ).
 
 <a id="license"></a>
 ## 许可证

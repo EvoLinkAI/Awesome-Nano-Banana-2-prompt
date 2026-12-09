@@ -218,7 +218,7 @@ Make a photo of a cute ball-shaped version of a [animal], with big adorable over
 ```
 
 <a id="prompt-case-5"></a>
-### 사례 5: [거리에서 포착한 인물 사진](https://x.com/babymemexx/status/2027299162148983166) (작성자 [@babymemexx](https://x.com/babymemexx))
+### 사례 5: [거리에서 포착한 인물 사진](https://x.com/babymemexx/status/2027299162148983166) (작성자 [@babymemexx](https://x.com/babymemexx/status/2027299162148983166))
 
 *다큐멘터리식 구도와 자연광을 활용한 사실적인 인물 스냅 사진.*
 
@@ -274,13 +274,15 @@ A gritty, intense portrait of a man, a friend of real lion, captured in a raw, h
 ```
 
 <a id="prompt-case-9"></a>
-### 사례 9: [은은한 빛의 거울 셀카](https://x.com/Zainabfat2728/status/2027240607916101660) (작성자 [@Zainabfat2728](https://x.com/Zainabfat2728))
+### 사례 9: [은은한 빛의 거울 셀카](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-9) (작성자 [@Zainabfat2728](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-9))
+
+*제목을 누르면 이전 목록의 보관본이 열립니다.*
 
 *따뜻한 주변 조명을 활용한 세련된 거울 셀카를 만드는 구조화된 JSON 프롬프트.*
 
 | 결과 |
 | :--- |
-| <img alt="은은한 빛의 거울 셀카" width="400" src="https://pbs.twimg.com/media/HCI0lpjXAAArM6n.jpg" /> |
+| — |
 
 **프롬프트:**
 ```
@@ -345,7 +347,7 @@ Add these tags: ultra-realistic, cinematic lighting, spiritual atmosphere, soft 
 ## 3. 거리와 다큐멘터리
 
 <a id="prompt-case-11"></a>
-### 사례 11: [도심을 달리는 자전거 흑백 사진](https://x.com/babymemexx/status/2027131358636822718) (작성자 [@babymemexx](https://x.com/babymemexx))
+### 사례 11: [도심을 달리는 자전거 흑백 사진](https://x.com/babymemexx/status/2027131358636822718) (작성자 [@babymemexx](https://x.com/babymemexx/status/2027131358636822718))
 
 *움직임 흐림과 브루탈리즘 건축을 담은 고대비 흑백 도시 사진.*
 
@@ -609,7 +611,9 @@ Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-
 ```
 
 <a id="prompt-case-25"></a>
-### 사례 25: [상하이 와이탄 아이소메트릭 모형](https://x.com/sen41742553/status/2027250878324097147) (작성자 [@sen41742553](https://x.com/sen41742553))
+### 사례 25: [상하이 와이탄 아이소메트릭 모형](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-25) (작성자 [@sen41742553](https://x.com/sen41742553))
+
+*제목을 누르면 이전 목록의 보관본이 열립니다.*
 
 *한자가 들어간 상하이 와이탄의 3D 아이소메트릭 도시 모형을 만든다.*
 
@@ -623,7 +627,7 @@ Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-
 ```
 
 <a id="prompt-case-26"></a>
-### 사례 26: [바이오하자드풍 유리 큐브](https://x.com/ImperfectEngel/status/2027214398473879613) (작성자 [@ImperfectEngel](https://x.com/ImperfectEngel))
+### 사례 26: [바이오하자드풍 유리 큐브](https://x.com/ImperfectEngel/status/2027214398473879613) (작성자 [@ImperfectEngel](https://x.com/ImperfectEngel/status/2027214398473879613))
 
 *정교한 투명 3D 유리 큐브 안에 호러 게임의 몰입감을 담는다.*
 
@@ -903,7 +907,7 @@ Keep the person exactly as shown in the reference image with 100% identical faci
 ```
 
 <a id="prompt-case-38"></a>
-### 사례 38: [미술관 전시 작품과 셀카](https://x.com/brad_zhang2024/status/1996072707348201827) (작성자 [@brad_zhang2024](https://x.com/brad_zhang2024))
+### 사례 38: [미술관 전시 작품과 셀카](https://x.com/brad_zhang2024/status/1996072707348201827) (작성자 [@brad_zhang2024](https://x.com/brad_zhang2024/status/1996072707348201827))
 
 *고전 유화 속 자신의 모습과 함께 찍은 상업용 수준의 사진을 만든다.*
 
@@ -1797,7 +1801,7 @@ A daily snapshot taken with a low-quality disposable camera. A clumsy photo take
 
 | 참조 이미지 | 결과 |
 | :--- | :--- |
-| <img alt="참조 이미지" width="400" src="https://github.com/user-attachments/assets/5f5e4629-3ebe-45c6-8b90-bd4c009d2585" /> | <img alt="실내 마감 미리 보기" width="400" src="https://github.com/user-attachments/assets/cf6d0304-60b2-4262-b4a1-08571f2c491e" /> |
+| <img alt="참조 이미지" width="400" src="https://github.com/user-attachments/assets/5f5e4629-3ebe-45c6-8b90-bd4c009d2585" /> | — |
 
 **프롬프트:**
 ```
@@ -1809,13 +1813,15 @@ Based on the uploaded 2D floor plan, generate a professional interior design pre
 ```
 
 <a id="prompt-case-85"></a>
-### 사례 85: [Y2K 스크랩북 포스터](https://x.com/ShreyaYadav___/status/1995760655018942720) (작성자 [@ShreyaYadav___](https://x.com/ShreyaYadav___))
+### 사례 85: [Y2K 스크랩북 포스터](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-85) (작성자 [@ShreyaYadav___](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-85))
+
+*제목을 누르면 이전 목록의 보관본이 열립니다.*
 
 *여러 포즈가 담긴 Y2K풍 스크랩북 포스터를 만든다.*
 
 | 결과 |
 | :--- |
-| <img alt="Y2K 스크랩북 포스터" width="400" src="https://pbs.twimg.com/media/G7JduAQa8AEofUY?format=jpg&name=large" /> |
+| — |
 
 **프롬프트:**
 ```
@@ -2246,7 +2252,7 @@ A photorealistic photograph of a Japanese school classroom blackboard covered in
 
 ## 🙏 감사의 말
 
-[@kane_120](https://x.com/kane_120), [@AmirMushich](https://x.com/AmirMushich), [@NanoBanana](https://x.com/NanoBanana), [@firatbilal](https://x.com/firatbilal), [@babymemexx](https://x.com/babymemexx), [@ProperPrompter](https://x.com/ProperPrompter), [@ChillaiKalan__](https://x.com/ChillaiKalan__), [@iamrealsnow](https://x.com/iamrealsnow), [@Zainabfat2728](https://x.com/Zainabfat2728), [@auqibhabib](https://x.com/auqibhabib), [@michal_gren](https://x.com/michal_gren), [@rovvmut_](https://x.com/rovvmut_), [@saniaspeaks_](https://x.com/saniaspeaks_), [@hckinz](https://x.com/hckinz), [@ZaraIrahh](https://x.com/ZaraIrahh), [@daaaaanc](https://x.com/daaaaanc), [@old_pgmrs_will](https://x.com/old_pgmrs_will), [@NyaiiBubu](https://x.com/NyaiiBubu), [@Sheldon056](https://x.com/Sheldon056), [@sen41742553](https://x.com/sen41742553), [@ImperfectEngel](https://x.com/ImperfectEngel), [@MadalynSklar](https://x.com/MadalynSklar), [@IslaSterling](https://x.com/IslaSterling), [@azed_ai](https://x.com/azed_ai), [@Nona_xai](https://x.com/Nona_xai), [@SebJefferies](https://x.com/SebJefferies), [@NanoBanana_labs](https://x.com/NanoBanana_labs), [@kingofdairyque](https://x.com/kingofdairyque), [@PavolRusnak](https://x.com/PavolRusnak), [@Arminn_Ai](https://x.com/Arminn_Ai), [@rohanpaul_ai](https://x.com/rohanpaul_ai), [@brad_zhang2024](https://x.com/brad_zhang2024), [@creacas](https://x.com/creacas), [@dr_cintas](https://x.com/dr_cintas), [@venturetwins](https://x.com/venturetwins), [@Replicate](https://replicate.com/), [@nicdunz](https://x.com/nicdunz), [@michalmalewicz](https://x.com/michalmalewicz), [@DataExec](https://x.com/DataExec), [@emollick](https://x.com/emollick), [@dotey](https://x.com/dotey), [@munou_ac](https://x.com/munou_ac), [@TechieBySA](https://x.com/TechieBySA), [@Salmaaboukarr](https://x.com/Salmaaboukarr), [@CharaspowerAI](https://x.com/CharaspowerAI), [@egeberkina](https://x.com/egeberkina), [@xmiiru_](https://x.com/xmiiru_), [@bggg_ai](https://x.com/bggg_ai), [@fofrAI](https://x.com/fofrAI), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), [@ShreyaYadav___](https://x.com/ShreyaYadav___), [@Samann_ai](https://x.com/Samann_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@op7418](https://x.com/op7418), [@minchoi](https://x.com/minchoi), [@lexx_aura](https://x.com/lexx_aura), [@underwoodxie96](https://x.com/underwoodxie96), [@YaseenK7212](https://x.com/YaseenK7212), [@qisi_ai](https://x.com/qisi_ai), [@SimplyAnnisa](https://x.com/SimplyAnnisa), [WeChat 글](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ).
+[@kane_120](https://x.com/kane_120), [@AmirMushich](https://x.com/AmirMushich), [@NanoBanana](https://x.com/NanoBanana), [@firatbilal](https://x.com/firatbilal), `@babymemexx`, [@ProperPrompter](https://x.com/ProperPrompter), [@ChillaiKalan__](https://x.com/ChillaiKalan__), [@iamrealsnow](https://x.com/iamrealsnow), `@Zainabfat2728`, [@auqibhabib](https://x.com/auqibhabib), [@michal_gren](https://x.com/michal_gren), [@rovvmut_](https://x.com/rovvmut_), [@saniaspeaks_](https://x.com/saniaspeaks_), [@hckinz](https://x.com/hckinz), [@ZaraIrahh](https://x.com/ZaraIrahh), [@daaaaanc](https://x.com/daaaaanc), [@old_pgmrs_will](https://x.com/old_pgmrs_will), [@NyaiiBubu](https://x.com/NyaiiBubu), [@Sheldon056](https://x.com/Sheldon056), [@sen41742553](https://x.com/sen41742553), `@ImperfectEngel`, [@MadalynSklar](https://x.com/MadalynSklar), [@IslaSterling](https://x.com/IslaSterling), [@azed_ai](https://x.com/azed_ai), [@Nona_xai](https://x.com/Nona_xai), [@SebJefferies](https://x.com/SebJefferies), [@NanoBanana_labs](https://x.com/NanoBanana_labs), [@kingofdairyque](https://x.com/kingofdairyque), [@PavolRusnak](https://x.com/PavolRusnak), [@Arminn_Ai](https://x.com/Arminn_Ai), [@rohanpaul_ai](https://x.com/rohanpaul_ai), `@brad_zhang2024`, [@creacas](https://x.com/creacas), [@dr_cintas](https://x.com/dr_cintas), [@venturetwins](https://x.com/venturetwins), [@Replicate](https://replicate.com/), [@nicdunz](https://x.com/nicdunz), [@michalmalewicz](https://x.com/michalmalewicz), [@DataExec](https://x.com/DataExec), [@emollick](https://x.com/emollick), [@dotey](https://x.com/dotey), [@munou_ac](https://x.com/munou_ac), [@TechieBySA](https://x.com/TechieBySA), [@Salmaaboukarr](https://x.com/Salmaaboukarr), [@CharaspowerAI](https://x.com/CharaspowerAI), [@egeberkina](https://x.com/egeberkina), [@xmiiru_](https://x.com/xmiiru_), [@bggg_ai](https://x.com/bggg_ai), [@fofrAI](https://x.com/fofrAI), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), `@ShreyaYadav___`, [@Samann_ai](https://x.com/Samann_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@op7418](https://x.com/op7418), [@minchoi](https://x.com/minchoi), [@lexx_aura](https://x.com/lexx_aura), [@underwoodxie96](https://x.com/underwoodxie96), [@YaseenK7212](https://x.com/YaseenK7212), [@qisi_ai](https://x.com/qisi_ai), [@SimplyAnnisa](https://x.com/SimplyAnnisa), [WeChat 글](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ).
 
 ## 라이선스
 

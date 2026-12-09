@@ -8,6 +8,8 @@
 
 Die Nano-Banana-2-Sammlung enthält 96 Prompts für Produktfotos, Porträts und Bildbearbeitung. Der Wortlaut der Prompts bleibt in der Originalsprache erhalten.
 
+<a id="quick-start"></a>
+
 ## 🚀 Schnellstart
 
 Kopiere einen Prompt, öffne [Nano Banana 2 auf EvoLink](https://evolink.ai/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-2-prompt&utm_content=quickstart_model) und füge die im Prompt genannten Referenzbilder hinzu.

@@ -8,6 +8,8 @@
 
 Confira 96 prompts da coleção Nano Banana 2 para fotos de produtos, retratos e edição de imagens. Os prompts mantêm a redação e o idioma originais.
 
+<a id="quick-start"></a>
+
 ## 🚀 Guia rápido
 
 Copie um prompt, abra o [Nano Banana 2 no EvoLink](https://evolink.ai/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-2-prompt&utm_content=quickstart_model) e adicione as imagens de referência pedidas no prompt.

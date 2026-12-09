@@ -8,6 +8,8 @@ English | [简体中文](README_zh-CN.md) | [繁體中文](README_zh-TW.md) | [E
 
 Browse 96 prompts from the Nano Banana 2 collection for product photography, portraits, editing, and more. Prompt text is preserved in its original language.
 
+<a id="quick-start"></a>
+
 ## 🚀 Quick Start
 
 Copy a prompt below, open [Nano Banana 2 on EvoLink](https://evolink.ai/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-2-prompt&utm_content=quickstart_model), and add any reference images called for by the prompt.

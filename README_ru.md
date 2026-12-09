@@ -8,6 +8,8 @@
 
 Здесь собраны 96 промптов из коллекции Nano Banana 2 для предметной съёмки, портретов и редактирования изображений. Промпты приведены на языке оригинала.
 
+<a id="quick-start"></a>
+
 ## 🚀 Быстрый старт
 
 Скопируйте промпт, откройте [Nano Banana 2 в EvoLink](https://evolink.ai/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-2-prompt&utm_content=quickstart_model) и добавьте указанные в промпте референсы.

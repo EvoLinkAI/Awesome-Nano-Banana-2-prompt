@@ -8,6 +8,8 @@
 
 商品撮影、人物写真、画像編集などに使える Nano Banana 2 コレクションのプロンプトを96件収録しています。プロンプトは原文のまま掲載しています。
 
+<a id="quick-start"></a>
+
 ## 🚀 クイックスタート
 
 下のプロンプトをコピーして [EvoLink の Nano Banana 2](https://evolink.ai/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-2-prompt&utm_content=quickstart_model) を開き、指定があれば参照画像を追加してください。

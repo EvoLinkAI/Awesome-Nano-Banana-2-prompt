@@ -8,6 +8,8 @@
 
 收录 Nano Banana 2 旧版合集的 96 个提示词，涵盖产品摄影、人像和图像编辑等场景。提示词均保留原始语言与措辞。
 
+<a id="quick-start"></a>
+
 ## 🚀 快速开始
 
 复制下方提示词，打开 [EvoLink 上的 Nano Banana 2](https://evolink.ai/zh/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-2-prompt&utm_content=quickstart_model)，并按提示词要求上传参考图。

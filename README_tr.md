@@ -8,6 +8,8 @@
 
 Nano Banana 2 koleksiyonundan ürün fotoğrafı, portre ve görsel düzenleme için 96 istemi keşfedin. İstemler özgün dilleri ve ifadeleriyle korunmuştur.
 
+<a id="quick-start"></a>
+
 ## 🚀 Hızlı başlangıç
 
 Bir istemi kopyalayın, [EvoLink’te Nano Banana 2](https://evolink.ai/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-2-prompt&utm_content=quickstart_model) sayfasını açın ve istemin gerektirdiği referans görselleri ekleyin.

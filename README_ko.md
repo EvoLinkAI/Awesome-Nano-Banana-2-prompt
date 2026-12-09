@@ -8,6 +8,8 @@
 
 제품 사진, 인물 사진, 이미지 편집에 활용할 수 있는 Nano Banana 2 컬렉션의 프롬프트 96개를 모았습니다. 각 프롬프트는 원문 그대로 제공합니다.
 
+<a id="quick-start"></a>
+
 ## 🚀 빠른 시작
 
 아래 프롬프트를 복사한 후 [EvoLink의 Nano Banana 2](https://evolink.ai/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-2-prompt&utm_content=quickstart_model)를 열고, 프롬프트에 필요한 참조 이미지를 추가하세요.

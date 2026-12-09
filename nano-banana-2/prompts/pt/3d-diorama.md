@@ -1,0 +1,63 @@
+# Nano Banana 2 · 3D e dioramas
+
+[Voltar à galeria](../../../README_pt.md#category-5)
+
+- [Diorama urbano hiper-realista](#prompt-case-24)
+- [Vista isométrica do Bund de Xangai](#prompt-case-25)
+- [Cubo com atmosfera de Resident Evil](#prompt-case-26)
+
+<a id="prompt-case-24"></a>
+### Caso 24: [Diorama urbano hiper-realista](https://x.com/Sheldon056/status/2027239150966231299) (por [@Sheldon056](https://x.com/Sheldon056))
+
+*Diorama 3D quadrado com um corte de solo à mostra e uma paisagem urbana imaginativa.*
+
+<img alt="Diorama urbano hiper-realista" width="400" src="https://pbs.twimg.com/media/HCIzPxUbgAANsLz.jpg" />
+
+**Prompt:**
+
+```
+Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-section beneath showing rocks, roots, and earth layers. Above: whimsical fairytale cityscape featuring iconic landmarks, architecture, and cultural elements of [CITY]. Modern white "CITY" label integrated naturally. Pure white studio background with soft natural lighting. DSLR photograph quality - crisp, vibrant, magical realism style. 1080x1080 dimensions.
+```
+
+> [!NOTE]
+> **Preencha os campos variáveis com seus dados antes de copiar o prompt.**
+
+---
+
+<a id="prompt-case-25"></a>
+### Caso 25: [Vista isométrica do Bund de Xangai](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-25) (por [@sen41742553](https://x.com/sen41742553))
+
+*O título leva à entrada arquivada do catálogo.*
+
+*Micropaisagem urbana 3D isométrica do Bund, com caracteres chineses.*
+
+<img alt="Vista isométrica do Bund de Xangai" width="400" src="https://pbs.twimg.com/media/HCI9uhzaQAAYAyS.jpg" />
+
+**Prompt:**
+
+```
+3D isometric micro-cityscape of Shanghai Bund, miniature tilt-shift photography style, highly detailed architecture including Oriental Pearl Tower, soft studio lighting, clay and resin material, a large 3D stylized Chinese character "外滩" integrated into the city center
+```
+
+---
+
+<a id="prompt-case-26"></a>
+### Caso 26: [Cubo com atmosfera de Resident Evil](https://x.com/ImperfectEngel/status/2027214398473879613) (por [@ImperfectEngel](https://x.com/ImperfectEngel/status/2027214398473879613))
+
+*Um cubo de vidro transparente em 3D, altamente detalhado, com atmosfera de jogo de terror.*
+
+<img alt="Cubo com atmosfera de Resident Evil" width="400" src="https://pbs.twimg.com/media/HCIcwHabEAE3iNb.jpg" />
+
+**Prompt:**
+
+```
+hyper-detailed 3D rendered transparent glass cube vibe box encapsulating intense Resident Evil Requiem PS5 gamer horror immersion, cubic enclosure with thick black metal frame etched in biohazard symbols and Raccoon City cracks, interior miniature dimly lit gamer den fused with Rhodes Hill Chronic Care Center decay: grimy cracked white tile walls dripping blood veins and flickering red "RESIDENT EVIL" holographic signs, rusted hospital gurneys as shelves holding zombie props, Leon and Grace figurines, scattered Monster cans and ammo clips.
+
+Central high-end ergonomic gaming chair with a woman playing facing massive curved OLED screen blasting ray-traced 4K PS5 Pro gameplay: first-person Grace Ashcroft (blonde bob haircut, bloodied white tee, jeans) in zombie-overrun dark hospital corridor -- flickering fluorescent lights, blood-pooled checkered floors, lurching pale infected nurses clawing from shadows, flashlight beam casting dramatic orange volumetric god rays and long eerie shadows, rain hammering broken windows, distant groans.
+
+PS5 console disc tray open with Requiem disc, glowing blue LED, DualSense controller mid-grip on desk with adaptive triggers, RGB strips pulsing crimson and sickly green under desk casting gore reflections, RE posters of Raccoon ruins peeling on walls, soundbar humming tense soundtrack, subtle fog spilling from vents, zombie handprints pressing against inner glass.
+
+Atmosphere: moody low-key cinematic lighting from screen glow and emergency reds illuminating floating blood particles inside cube, hyper-realistic textures -- pores on mini Grace figurine, fabric tears, glossy blood slicks, controller wear
+```
+
+---

@@ -1,0 +1,63 @@
+# Nano Banana 2 · 3D와 디오라마
+
+[갤러리로 돌아가기](../../../README_ko.md#category-5)
+
+- [초사실적 도시 디오라마](#prompt-case-24)
+- [상하이 와이탄 아이소메트릭 모형](#prompt-case-25)
+- [바이오하자드풍 유리 큐브](#prompt-case-26)
+
+<a id="prompt-case-24"></a>
+### 사례 24: [초사실적 도시 디오라마](https://x.com/Sheldon056/status/2027239150966231299) (작성자 [@Sheldon056](https://x.com/Sheldon056))
+
+*흙의 단면과 상상력 넘치는 도시 풍경을 담은 정사각형 3D 디오라마.*
+
+<img alt="초사실적 도시 디오라마" width="400" src="https://pbs.twimg.com/media/HCIzPxUbgAANsLz.jpg" />
+
+**프롬프트:**
+
+```
+Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-section beneath showing rocks, roots, and earth layers. Above: whimsical fairytale cityscape featuring iconic landmarks, architecture, and cultural elements of [CITY]. Modern white "CITY" label integrated naturally. Pure white studio background with soft natural lighting. DSLR photograph quality - crisp, vibrant, magical realism style. 1080x1080 dimensions.
+```
+
+> [!NOTE]
+> **프롬프트를 복사하기 전에 자리표시자를 실제로 사용할 내용으로 바꾸세요.**
+
+---
+
+<a id="prompt-case-25"></a>
+### 사례 25: [상하이 와이탄 아이소메트릭 모형](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-25) (작성자 [@sen41742553](https://x.com/sen41742553))
+
+*제목을 누르면 이전 목록의 보관본이 열립니다.*
+
+*한자가 들어간 상하이 와이탄의 3D 아이소메트릭 도시 모형을 만든다.*
+
+<img alt="상하이 와이탄 아이소메트릭 모형" width="400" src="https://pbs.twimg.com/media/HCI9uhzaQAAYAyS.jpg" />
+
+**프롬프트:**
+
+```
+3D isometric micro-cityscape of Shanghai Bund, miniature tilt-shift photography style, highly detailed architecture including Oriental Pearl Tower, soft studio lighting, clay and resin material, a large 3D stylized Chinese character "外滩" integrated into the city center
+```
+
+---
+
+<a id="prompt-case-26"></a>
+### 사례 26: [바이오하자드풍 유리 큐브](https://x.com/ImperfectEngel/status/2027214398473879613) (작성자 [@ImperfectEngel](https://x.com/ImperfectEngel/status/2027214398473879613))
+
+*정교한 투명 3D 유리 큐브 안에 호러 게임의 몰입감을 담는다.*
+
+<img alt="바이오하자드풍 유리 큐브" width="400" src="https://pbs.twimg.com/media/HCIcwHabEAE3iNb.jpg" />
+
+**프롬프트:**
+
+```
+hyper-detailed 3D rendered transparent glass cube vibe box encapsulating intense Resident Evil Requiem PS5 gamer horror immersion, cubic enclosure with thick black metal frame etched in biohazard symbols and Raccoon City cracks, interior miniature dimly lit gamer den fused with Rhodes Hill Chronic Care Center decay: grimy cracked white tile walls dripping blood veins and flickering red "RESIDENT EVIL" holographic signs, rusted hospital gurneys as shelves holding zombie props, Leon and Grace figurines, scattered Monster cans and ammo clips.
+
+Central high-end ergonomic gaming chair with a woman playing facing massive curved OLED screen blasting ray-traced 4K PS5 Pro gameplay: first-person Grace Ashcroft (blonde bob haircut, bloodied white tee, jeans) in zombie-overrun dark hospital corridor -- flickering fluorescent lights, blood-pooled checkered floors, lurching pale infected nurses clawing from shadows, flashlight beam casting dramatic orange volumetric god rays and long eerie shadows, rain hammering broken windows, distant groans.
+
+PS5 console disc tray open with Requiem disc, glowing blue LED, DualSense controller mid-grip on desk with adaptive triggers, RGB strips pulsing crimson and sickly green under desk casting gore reflections, RE posters of Raccoon ruins peeling on walls, soundbar humming tense soundtrack, subtle fog spilling from vents, zombie handprints pressing against inner glass.
+
+Atmosphere: moody low-key cinematic lighting from screen glow and emergency reds illuminating floating blood particles inside cube, hyper-realistic textures -- pores on mini Grace figurine, fabric tears, glossy blood slicks, controller wear
+```
+
+---

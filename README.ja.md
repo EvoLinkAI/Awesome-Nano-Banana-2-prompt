@@ -1,5 +1,7 @@
 # Awesome Nano Banana 2 Prompts 🍌
 
+> Nano Banana 3：[プロンプトと活用事例（英語）](nano-banana-3/README.md)
+
 <p align="center">
   <a href="README.md">English</a> |
   <a href="README_zh-CN.md">简体中文</a> |

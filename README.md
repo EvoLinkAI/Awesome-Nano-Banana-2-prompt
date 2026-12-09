@@ -1,5 +1,7 @@
 # Awesome Nano Banana 2 Prompts 🍌
 
+> Nano Banana 3: [Prompts and use case gallery](nano-banana-3/README.md)
+
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![GitHub stars](https://img.shields.io/github/stars/xiji2646-netizen/awesome-nano-banana-2-prompt?style=social)](https://github.com/xiji2646-netizen/awesome-nano-banana-2-prompt/stargazers)
 
 [简体中文](README_zh-CN.md) | 

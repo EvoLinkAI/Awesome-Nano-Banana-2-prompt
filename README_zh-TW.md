@@ -1,5 +1,7 @@
 # Awesome Nano Banana 2 Prompts 🍌
 
+> Nano Banana 3： [原始提示詞與案例圖庫（簡體中文）](nano-banana-3/README_zh-CN.md)
+
 <p align="center">
   <a href="README.md">English</a> |
   <a href="README_zh-CN.md">简体中文</a> |

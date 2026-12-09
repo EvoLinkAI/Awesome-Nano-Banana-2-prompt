@@ -1,0 +1,3163 @@
+{
+  "schema_version": 1,
+  "layout": "video-gallery",
+  "shape": "usecase",
+  "categories": [
+    "prompts",
+    "layers",
+    "editing",
+    "spatial",
+    "design",
+    "comparisons"
+  ],
+  "cases": [
+    {
+      "number": 1,
+      "category": "prompts",
+      "slug": "art-direct-a-macro-product-photograph-c011",
+      "source": "https://x.com/AmirMushich/status/2130427864667615647",
+      "author": "https://x.com/AmirMushich",
+      "handle": "AmirMushich",
+      "preview": "https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg",
+        "https://pbs.twimg.com/media/HZDMajkXUAA_M1e.jpg",
+        "https://pbs.twimg.com/media/HZDMapnXwAAHu3M.jpg",
+        "https://pbs.twimg.com/media/HZDMaphWAAAZ9jT.jpg",
+        "https://pbs.twimg.com/media/HZDMapmWoAA5NfZ.jpg",
+        "https://pbs.twimg.com/media/HZDMalSXkAAWX3e.jpg",
+        "https://pbs.twimg.com/media/HZDMaj_XUAAeg5H.jpg",
+        "https://pbs.twimg.com/media/HZDMaqGWUAA4Uo_.jpg",
+        "https://pbs.twimg.com/media/HZDMt6HWAAA3Ft6.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "14257e8838cd13e81e3a45c0309bba0539beb573fc770adeb9a15f531a4ed264"
+    },
+    {
+      "number": 2,
+      "category": "prompts",
+      "slug": "split-a-character-and-create-replacement-outfits-c013",
+      "source": "https://x.com/notoro_ai/status/2130477526321618957",
+      "author": "https://x.com/notoro_ai",
+      "handle": "notoro_ai",
+      "preview": "assets/previews/c013.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130477026343854080/img/ecHTq9MEKuIxqsJ3.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130477026343854080/vid/avc1/480x630/eni69Nh-qCk70rE1.mp4"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZD5oLMaMAAxKbH.jpg",
+        "https://pbs.twimg.com/media/HZD5rKCakAAruw6.jpg",
+        "https://pbs.twimg.com/media/HZD5uL0asAAv7KM.jpg",
+        "https://pbs.twimg.com/media/HZD5w8ka8AACGPR.jpg",
+        "https://pbs.twimg.com/media/HZD5ypTbkAEp0qR.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": "514981e99d0f1e98463ae61fac074101c02b8022f20e51917c922ad246e3d224"
+    },
+    {
+      "number": 3,
+      "category": "prompts",
+      "slug": "extract-pose-depth-clothes-and-background-c017",
+      "source": "https://x.com/riddi0908/status/2130465534869410204",
+      "author": "https://x.com/riddi0908",
+      "handle": "riddi0908",
+      "preview": "https://pbs.twimg.com/media/HZDu-OyaAAA0c_l.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDu8-6bwAEoBKZ.jpg",
+        "https://pbs.twimg.com/media/HZDu-OyaAAA0c_l.jpg",
+        "https://pbs.twimg.com/media/HZDu_rYaEAAK78q.jpg",
+        "https://pbs.twimg.com/media/HZDvBECbIAATnH2.jpg",
+        "https://pbs.twimg.com/media/HZDvCZ5bkAEQTGr.jpg",
+        "https://pbs.twimg.com/media/HZDvDksaoAAcW0D.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": "b516928f3ebedaba54e757965e4e712b15206547d057083847870eb292eca967"
+    },
+    {
+      "number": 4,
+      "category": "prompts",
+      "slug": "split-an-illustration-with-a-single-japanese-instruction-c055",
+      "source": "https://x.com/notoro_ai/status/2130362727872987549",
+      "author": "https://x.com/notoro_ai",
+      "handle": "notoro_ai",
+      "preview": "https://pbs.twimg.com/media/HZCRmwcbwAA3X01.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCRmwXaoAAxVwf.jpg",
+        "https://pbs.twimg.com/media/HZCRmwcbwAA3X01.jpg",
+        "https://pbs.twimg.com/media/HZCRmwZbsAA1TO1.jpg",
+        "https://pbs.twimg.com/media/HZCRmwZasAAhdW_.jpg",
+        "https://pbs.twimg.com/media/HZCRmwbacAEOpyD.jpg",
+        "https://pbs.twimg.com/media/HZCRmwVbQAAkenb.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "c0cfc36786d3ed97c5675f4799486b7d8954cd37f41e64ca71bab15ea067b4a3"
+    },
+    {
+      "number": 5,
+      "category": "prompts",
+      "slug": "generate-a-brand-specific-authenticity-card-c062",
+      "source": "https://x.com/AmirMushich/status/2130392121224081425",
+      "author": "https://x.com/AmirMushich",
+      "handle": "AmirMushich",
+      "preview": "https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg",
+        "https://pbs.twimg.com/media/HZCnJWNWUAAl2LO.jpg",
+        "https://pbs.twimg.com/media/HZCnZ0LXIAAU8qw.jpg",
+        "https://pbs.twimg.com/media/HZCoL8UXkAAxFrC.jpg",
+        "https://pbs.twimg.com/media/HZCogBrXwAAqPgf.jpg",
+        "https://pbs.twimg.com/media/HZCo_W_WEAAIPkt.jpg",
+        "https://pbs.twimg.com/media/HZCplA7WoAAkRQ7.jpg",
+        "https://pbs.twimg.com/media/HZCpo2cXQAAMNvz.jpg",
+        "https://pbs.twimg.com/media/HZCpr_IWAAA7-5s.jpg",
+        "https://pbs.twimg.com/media/HZCrQobXwAA2osd.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "77e3a6740aaa10213d53b0a8f634e4c6b2fa26d21120f5957208e4b5f4f22821"
+    },
+    {
+      "number": 6,
+      "category": "prompts",
+      "slug": "convert-a-map-pin-into-an-isometric-landmark-c063",
+      "source": "https://x.com/tetumemo/status/2130457122223837379",
+      "author": "https://x.com/tetumemo",
+      "handle": "tetumemo",
+      "preview": "https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDmVE9aMAAlJh_.png",
+        "https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": "169ba8ef55b8718671b02424ab5df061eb86ce7d3d682f2fea525f83a5f8fc7b"
+    },
+    {
+      "number": 7,
+      "category": "prompts",
+      "slug": "use-an-inverted-depth-map-to-design-a-landscape-c064",
+      "source": "https://x.com/fofrAI/status/2130455749734363175",
+      "author": "https://x.com/fofrAI",
+      "handle": "fofrAI",
+      "preview": "https://pbs.twimg.com/media/HZDmEjBXMAEpuOG.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDmEjBXMAEpuOG.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": "5c6f158670d2e8de962e4c372b667dcc64faafe7125f2e17c817b8f0fa2bbc10"
+    },
+    {
+      "number": 8,
+      "category": "prompts",
+      "slug": "generate-pages-from-an-imaginary-photography-book-c072",
+      "source": "https://x.com/fofrAI/status/2130381776535347616",
+      "author": "https://x.com/fofrAI",
+      "handle": "fofrAI",
+      "preview": "https://pbs.twimg.com/media/HZCh6-BWoAAtbfb.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCh6-BWoAAtbfb.jpg",
+        "https://pbs.twimg.com/media/HZCiBZWWcAE5UdK.jpg",
+        "https://pbs.twimg.com/media/HZCiHvyXwAADcAZ.jpg",
+        "https://pbs.twimg.com/media/HZCiPDLXUAAjxjb.jpg",
+        "https://pbs.twimg.com/media/HZCiiqJXMAAg8y_.jpg",
+        "https://pbs.twimg.com/media/HZCipq8XYAE7m39.jpg",
+        "https://pbs.twimg.com/media/HZCi02kXIAAGOBZ.jpg",
+        "https://pbs.twimg.com/media/HZCi5cXXYAAUu5Y.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "13113b2751abc6b6be4884579b1a30bfc5605cf5a8d76de1c4372a051aea0567"
+    },
+    {
+      "number": 9,
+      "category": "prompts",
+      "slug": "add-a-qr-code-to-an-underground-advertisement-c076",
+      "source": "https://x.com/fofrAI/status/2130366047903740068",
+      "author": "https://x.com/fofrAI",
+      "handle": "fofrAI",
+      "preview": "https://pbs.twimg.com/media/HZCTWVpWIAAn54w.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCTWVpWIAAn54w.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "9fe7098e449aeb2c9f70903e60317a91e0762f890777c9a40807b50288a58329"
+    },
+    {
+      "number": 10,
+      "category": "prompts",
+      "slug": "generate-a-mock-financial-analyst-screen-c081",
+      "source": "https://x.com/venturetwins/status/2130351340652273667",
+      "author": "https://x.com/venturetwins",
+      "handle": "venturetwins",
+      "preview": "https://pbs.twimg.com/media/HZCGSBqbkAE3g9-.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCGSBqbkAE3g9-.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "934219d5f5d6814c45a86fb4e2532b6252965d6eae26210f64f46be6e2fbb222"
+    },
+    {
+      "number": 11,
+      "category": "prompts",
+      "slug": "place-handwriting-on-one-of-three-coloured-bananas-c082",
+      "source": "https://x.com/fofrAI/status/2130349299880153094",
+      "author": "https://x.com/fofrAI",
+      "handle": "fofrAI",
+      "preview": "https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "eb35ec714d9e5592ec2f9123b440582f246ed430a153d7aba688e9a80003ccaf"
+    },
+    {
+      "number": 12,
+      "category": "prompts",
+      "slug": "compare-six-models-with-one-portrait-prompt-c085",
+      "source": "https://x.com/xulijian1994/status/2130468549370187948",
+      "author": "https://x.com/xulijian1994",
+      "handle": "xulijian1994",
+      "preview": "https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg",
+        "https://pbs.twimg.com/media/HZDxziZaoAALfdC.jpg",
+        "https://pbs.twimg.com/media/HZDx0MbaQAA59no.jpg",
+        "https://pbs.twimg.com/media/HZDx1BpawAAEITI.jpg",
+        "https://pbs.twimg.com/media/HZDx1rLbAAAg5SB.jpg",
+        "https://pbs.twimg.com/media/HZDx2ONaMAAKO0a.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": "56fd473af3471fd3b74a51bb16eebeaaac12d1349045d59691570d8f41ffad19"
+    },
+    {
+      "number": 13,
+      "category": "prompts",
+      "slug": "generate-a-turn-of-the-century-school-dismissal-c086",
+      "source": "https://x.com/wanxubo/status/2130463785249063316",
+      "author": "https://x.com/wanxubo",
+      "handle": "wanxubo",
+      "preview": "https://pbs.twimg.com/media/HZDtgvgbcAA7MwZ.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDtgvgbcAA7MwZ.jpg",
+        "https://pbs.twimg.com/media/HZDtgvda8AAERGZ.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": "55123fa72985c0430fc61240035242905a97713715608bd6a0d762f06fb7c9b4"
+    },
+    {
+      "number": 14,
+      "category": "prompts",
+      "slug": "compare-two-models-across-nine-visual-scenarios-c092",
+      "source": "https://x.com/ZondarkAI/status/2130381504899666001",
+      "author": "https://x.com/ZondarkAI",
+      "handle": "ZondarkAI",
+      "preview": "https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg",
+        "https://pbs.twimg.com/media/HZCfQ_NbcAEi4Dw.jpg",
+        "https://pbs.twimg.com/media/HZCfWBYaoAEjD3v.jpg",
+        "https://pbs.twimg.com/media/HZCfeYnacAAxwO8.jpg",
+        "https://pbs.twimg.com/media/HZCh60absAEK90c.jpg",
+        "https://pbs.twimg.com/media/HZCiAtSbMAA-BKa.jpg",
+        "https://pbs.twimg.com/media/HZCiDCbakAAXJMl.jpg",
+        "https://pbs.twimg.com/media/HZCiE73bAAAUrxW.jpg",
+        "https://pbs.twimg.com/media/HZCiGbNaEAEcO_B.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "05f40d8d703824b0c8499f24c83a93a3493132890d35a65590a9ab01ddd456b9"
+    },
+    {
+      "number": 15,
+      "category": "prompts",
+      "slug": "compare-twilight-portraits-at-the-authors-stated-per-image-cost-c093",
+      "source": "https://x.com/simonecanciello/status/2130379137022075200",
+      "author": "https://x.com/simonecanciello",
+      "handle": "simonecanciello",
+      "preview": "https://pbs.twimg.com/media/HZCgiD7XYAAYty8.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCgiD7XYAAYty8.jpg",
+        "https://pbs.twimg.com/media/HZCgiD5XoAAn0AA.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "421539eb695596ae364ca0e593fed6e9630ab777a18e4d5aeac8751e507f4d3b"
+    },
+    {
+      "number": 16,
+      "category": "prompts",
+      "slug": "compare-gaming-room-portraits-across-two-versions-c094",
+      "source": "https://x.com/Just_sharon7/status/2130379048442593657",
+      "author": "https://x.com/Just_sharon7",
+      "handle": "Just_sharon7",
+      "preview": "https://pbs.twimg.com/media/HZCgUyeWAAASXo6.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCgUyeWAAASXo6.jpg",
+        "https://pbs.twimg.com/media/HZCgWEWWQAA0ZsA.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "60420e5c0cb2a690645d17cf8c5c2c1ea44fd487b9d3caf420f5bbcc2db93006"
+    },
+    {
+      "number": 17,
+      "category": "prompts",
+      "slug": "compare-four-models-for-ugc-style-portrait-realism-c095",
+      "source": "https://x.com/DavidRunsAds/status/2130372434050072600",
+      "author": "https://x.com/DavidRunsAds",
+      "handle": "DavidRunsAds",
+      "preview": "https://pbs.twimg.com/media/HZCaFnoXcAEUpcq.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCaFnoXcAEUpcq.jpg",
+        "https://pbs.twimg.com/media/HZCaJLYXwAAH4gG.jpg",
+        "https://pbs.twimg.com/media/HZCaKkRXAAAVvJ5.jpg",
+        "https://pbs.twimg.com/media/HZCaMmAWEAAMTDU.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "52a53b0087c4702670cbd3b0286d831f7924424dd899854557ea494a7884dcaa"
+    },
+    {
+      "number": 18,
+      "category": "prompts",
+      "slug": "inspect-detail-in-a-generated-minecraft-style-screenshot-c099",
+      "source": "https://x.com/Angaisb_/status/2130342931278291325",
+      "author": "https://x.com/Angaisb_",
+      "handle": "Angaisb_",
+      "preview": "https://pbs.twimg.com/media/HZB_b1qXkAAAz8O.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZB_b1qXkAAAz8O.jpg",
+        "https://pbs.twimg.com/media/HZB_lPMWEAEziKP.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "85a63a9fda1f89bf826ded8093589e4ac4f8ce045699b9d4d9f4e09c68a235bf"
+    },
+    {
+      "number": 19,
+      "category": "prompts",
+      "slug": "count-seven-turkish-coffee-cups-and-check-their-positions-c100",
+      "source": "https://x.com/ozansihay/status/2130340076517261519",
+      "author": "https://x.com/ozansihay",
+      "handle": "ozansihay",
+      "preview": "https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg",
+        "https://pbs.twimg.com/media/HZB84i0WIAAI7UW.jpg",
+        "https://pbs.twimg.com/media/HZB86v5XQAAUhDb.jpg",
+        "https://pbs.twimg.com/media/HZB88OCXgAE8k-s.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "3584db8e6309132803ae08fe346da6bc532d79f50bd5db3555223215687ca5bc"
+    },
+    {
+      "number": 20,
+      "category": "prompts",
+      "slug": "compare-four-models-using-one-identity-reference-c101",
+      "source": "https://x.com/ozansihay/status/2130337478460469424",
+      "author": "https://x.com/ozansihay",
+      "handle": "ozansihay",
+      "preview": "https://pbs.twimg.com/media/HZB6a4_WwAAVw7D.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZB6a4_WwAAVw7D.jpg",
+        "https://pbs.twimg.com/media/HZB6cWtWwAAZW2S.jpg",
+        "https://pbs.twimg.com/media/HZB6mneWoAAgw71.jpg",
+        "https://pbs.twimg.com/media/HZB6nTCXUAEXxrd.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "bf7e99202c97e6d1954272b610d18bee32eee3128cadb2287efb6eb662a83aa9"
+    },
+    {
+      "number": 21,
+      "category": "prompts",
+      "slug": "check-hands-holding-two-cups-while-pouring-a-third-c102",
+      "source": "https://x.com/ozansihay/status/2130335900798222386",
+      "author": "https://x.com/ozansihay",
+      "handle": "ozansihay",
+      "preview": "https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg",
+        "https://pbs.twimg.com/media/HZB5LSlWwAAqOW5.jpg",
+        "https://pbs.twimg.com/media/HZB5MmRWQAA0So6.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "ee53a5215d7d18fbdc21dd9716fc5b2c91a5eaaec5df1e424039788541db146a"
+    },
+    {
+      "number": 22,
+      "category": "prompts",
+      "slug": "compare-a-watchmaker-scene-on-twenty-one-criteria-c103",
+      "source": "https://x.com/Inmerson/status/2130334358170968540",
+      "author": "https://x.com/Inmerson",
+      "handle": "Inmerson",
+      "preview": "https://pbs.twimg.com/media/HZB3y1pXUAAFL3O.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZB3y1pXUAAFL3O.jpg",
+        "https://pbs.twimg.com/media/HZB3zi3XcAAQBKv.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "bdab5a6a617571a9e4bc7bba00b7725f1e28126d7ddd970a5858857ea5ae14e8"
+    },
+    {
+      "number": 23,
+      "category": "prompts",
+      "slug": "relight-a-tokyo-jazz-bar-with-four-generated-maps-u003",
+      "source": "https://x.com/m4lkxx/status/2130493992408437166",
+      "author": "https://x.com/m4lkxx",
+      "handle": "m4lkxx",
+      "preview": "assets/previews/u003.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130492111992561664/img/Aj1UHooDq7YsPtXo.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130492111992561664/vid/avc1/640x360/TGGvp5EM1LfFFysW.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-09",
+      "prompt_sha256": "2961d26d0c7bc3a66b88aa6c1daecaa36367cbe2db48c0b05da07faaa3cdf8c6"
+    },
+    {
+      "number": 24,
+      "category": "prompts",
+      "slug": "follow-five-prompts-in-a-picsart-forge-demo-u070",
+      "source": "https://x.com/Picsart/status/2130405579319599363",
+      "author": "https://x.com/Picsart",
+      "handle": "Picsart",
+      "preview": "assets/previews/u070.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130404447708643328/img/ZKBOz-zaHM-CSA4c.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130404447708643328/vid/avc1/640x360/VWB_cuXt8cqlgn6u.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "7ec66b706c9a7b681edaa58ed8842c3cc9ab686794127647f19214fb7eb851c2"
+    },
+    {
+      "number": 25,
+      "category": "prompts",
+      "slug": "design-a-silver-brutalist-flyer-u103",
+      "source": "https://x.com/blueemi99/status/2130379485128134925",
+      "author": "https://x.com/blueemi99",
+      "handle": "blueemi99",
+      "preview": "https://pbs.twimg.com/media/HZCgrwbXwAAHjWs.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCgrwbXwAAHjWs.jpg",
+        "https://pbs.twimg.com/media/HZCgtTpXsAAjHAm.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "38cc9e88b4e1c222b359f25b356c55b09744e1413a6228b5345ce888873b6c73"
+    },
+    {
+      "number": 26,
+      "category": "prompts",
+      "slug": "compare-park-bench-lifestyle-photographs-u105",
+      "source": "https://x.com/sulfursz/status/2130378711027618257",
+      "author": "https://x.com/sulfursz",
+      "handle": "sulfursz",
+      "preview": "https://pbs.twimg.com/media/HZCfLyHa4AAhmDj.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCfLyHa4AAhmDj.jpg",
+        "https://pbs.twimg.com/media/HZCfcBGbwAA2eWQ.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "6b24c6ad44c663673be9e9ce69cb196b5711a424bccdf36de1a693efd551f56f"
+    },
+    {
+      "number": 27,
+      "category": "prompts",
+      "slug": "compare-macro-views-of-an-openworked-watch-u106",
+      "source": "https://x.com/maxxmalist/status/2130378622100009461",
+      "author": "https://x.com/maxxmalist",
+      "handle": "maxxmalist",
+      "preview": "https://pbs.twimg.com/media/HZCfp9yXkAAjDET.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCfp9yXkAAjDET.jpg",
+        "https://pbs.twimg.com/media/HZCfq4bWUAARurR.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "8c4e7135e0e9205badf791080695ac2148a73e2661a8c29d60d3d3597076f6d5"
+    },
+    {
+      "number": 28,
+      "category": "prompts",
+      "slug": "compare-back-seat-selfies-at-night-u111",
+      "source": "https://x.com/Octoberry/status/2130376200535322638",
+      "author": "https://x.com/Octoberry",
+      "handle": "Octoberry",
+      "preview": "https://pbs.twimg.com/media/HZCd1a_WcAAuHYz.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCd1a_WcAAuHYz.jpg",
+        "https://pbs.twimg.com/media/HZCd2yyWQAAHD6r.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "a571c5cd285ebfed78e61ba78cb3163fafb77044384e514dccdfdfd3b4ed7269"
+    },
+    {
+      "number": 29,
+      "category": "prompts",
+      "slug": "compare-a-nighttime-restaurant-portrait-u118",
+      "source": "https://x.com/katedeyneka/status/2130373826408226819",
+      "author": "https://x.com/katedeyneka",
+      "handle": "katedeyneka",
+      "preview": "https://pbs.twimg.com/media/HZCa7tYa8AE7Ckb.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCa7tYa8AE7Ckb.jpg",
+        "https://pbs.twimg.com/media/HZCa9LFakAAAV1x.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "9dba4e1f08a46a0d6ef5a1c9052e59f335095d3388c0069163dca61de97a41c0"
+    },
+    {
+      "number": 30,
+      "category": "prompts",
+      "slug": "split-a-complex-fashion-image-into-four-layers-u166",
+      "source": "https://x.com/ximanuki/status/2130356721843573015",
+      "author": "https://x.com/ximanuki",
+      "handle": "ximanuki",
+      "preview": "assets/previews/u166.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130356040499957760/img/EiluJjew-a9GQT6J.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130356040499957760/vid/avc1/542x360/YHj1kOkDQ5DQ1Oxt.mp4"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZCL3o_bIAAbASe.jpg",
+        "https://pbs.twimg.com/media/HZCL5TobcAEarx2.jpg",
+        "https://pbs.twimg.com/media/HZCL6-zbMAAskhg.jpg",
+        "https://pbs.twimg.com/media/HZCL8a3asAEGNNS.jpg",
+        "https://pbs.twimg.com/media/HZCL96Pb0AA__RI.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "3b3a8d5b852abb0193d61e37a6bc3f5f368799e10f9c1759cc39dca7800b5757"
+    },
+    {
+      "number": 31,
+      "category": "prompts",
+      "slug": "generate-a-recursive-record-sleeve-u173",
+      "source": "https://x.com/fofrAI/status/2130355228239122825",
+      "author": "https://x.com/fofrAI",
+      "handle": "fofrAI",
+      "preview": "https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "cc0db00f07dff4888ad28b965e0b8a08dcf3536ecf7e84f93d8f4f32ef8500ea"
+    },
+    {
+      "number": 32,
+      "category": "prompts",
+      "slug": "compare-results-from-an-indoor-selfie-prompt-u175",
+      "source": "https://x.com/Bhavani_00007/status/2130355094504046741",
+      "author": "https://x.com/Bhavani_00007",
+      "handle": "Bhavani_00007",
+      "preview": "https://pbs.twimg.com/media/HZCJ4eOaQAAp5M5.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCJ4eOaQAAp5M5.jpg",
+        "https://pbs.twimg.com/media/HZCJ7i-aIAAdier.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "48d3ed306b8c13e18615327dbd061d4f53bc1538f84d56d4279356513ba67473"
+    },
+    {
+      "number": 33,
+      "category": "prompts",
+      "slug": "compare-a-miniature-city-inside-a-pocket-watch-u204",
+      "source": "https://x.com/RezAIT00/status/2130350139990511650",
+      "author": "https://x.com/RezAIT00",
+      "handle": "RezAIT00",
+      "preview": "https://pbs.twimg.com/media/HZCFj_VWEAAQuXx.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCFj_VWEAAQuXx.jpg",
+        "https://pbs.twimg.com/media/HZCFy4RXoAAXQaZ.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "086083173cec0800d75aff6c93e75fda43384d933b42341af7d8cbe96ddf0450"
+    },
+    {
+      "number": 34,
+      "category": "prompts",
+      "slug": "keep-a-characters-identity-in-a-1970s-portrait-u209",
+      "source": "https://x.com/SahilPanhotra/status/2130349850973933890",
+      "author": "https://x.com/SahilPanhotra",
+      "handle": "SahilPanhotra",
+      "preview": "https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg",
+        "https://pbs.twimg.com/media/HZCFyOLacAA80N7.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": "84515db239486757783434f0aff083a6459a580319b5053d072dba2dd13f58e7"
+    },
+    {
+      "number": 35,
+      "category": "prompts",
+      "slug": "create-ornate-gothic-lace-lettering-u221",
+      "source": "https://x.com/nmatares/status/2130348780839215546",
+      "author": "https://x.com/nmatares",
+      "handle": "nmatares",
+      "preview": "https://pbs.twimg.com/media/HZATh7NaIAAsnTs.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZATh7NaIAAsnTs.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "6c6d9c22a2994273c4ede3ee2d206c0a6e1ec2919175cec47fccd8d12770e50e"
+    },
+    {
+      "number": 36,
+      "category": "prompts",
+      "slug": "ask-for-realism-style-switching-and-humour-u254",
+      "source": "https://x.com/chetaslua/status/2130344335061454889",
+      "author": "https://x.com/chetaslua",
+      "handle": "chetaslua",
+      "preview": "https://pbs.twimg.com/media/HZCAYEZa0AAg0p3.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCAYEZa0AAg0p3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": "d0300e3a825498715fa79bc20925adcd9acfb2b893aa13c75a09f644f6d094de"
+    },
+    {
+      "number": 37,
+      "category": "layers",
+      "slug": "rig-an-illustration-as-a-live2d-style-avatar-c001",
+      "source": "https://x.com/de_nier_ai/status/2130450398960091426",
+      "author": "https://x.com/de_nier_ai",
+      "handle": "de_nier_ai",
+      "preview": "assets/previews/c001.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130450215299891200/img/U70D-aiQ5B6Ew5Ov.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130450215299891200/vid/avc1/596x360/uMPNPNK_gePSq6wK.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 38,
+      "category": "layers",
+      "slug": "extract-seventeen-character-layers-in-two-requests-c003",
+      "source": "https://x.com/rickye55/status/2130463088210047455",
+      "author": "https://x.com/rickye55",
+      "handle": "rickye55",
+      "preview": "assets/previews/c003.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130462499057147905/img/kmzjvsgRThifPX9M.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130462499057147905/vid/avc1/480x852/4s3x6dMy5Fjw-Y8r.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 39,
+      "category": "layers",
+      "slug": "export-editable-svg-text-and-effects-c006",
+      "source": "https://x.com/cobley_ben/status/2130371720196321429",
+      "author": "https://x.com/cobley_ben",
+      "handle": "cobley_ben",
+      "preview": "assets/previews/c006.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130359295891894273/img/p2e-UZay5XYeOa0M.jpg",
+          "playable_video_url": "assets/full/c006.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 40,
+      "category": "layers",
+      "slug": "build-a-live2d-style-animation-from-one-character-image-c014",
+      "source": "https://x.com/Majin_AppSheet/status/2130483783539548410",
+      "author": "https://x.com/Majin_AppSheet",
+      "handle": "Majin_AppSheet",
+      "preview": "assets/previews/c014.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130482741267607552/img/BVAhVHIlcBu7dzTj.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130482741267607552/vid/avc1/572x360/ZjOIj_muc1U1bD3t.mp4?tag=29"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZD-xztaoAEmivV.jpg"
+      ],
+      "type": "Integration",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 41,
+      "category": "layers",
+      "slug": "build-an-avatar-in-gemini-tasks-c015",
+      "source": "https://x.com/tetumemo/status/2130472724711809204",
+      "author": "https://x.com/tetumemo",
+      "handle": "tetumemo",
+      "preview": "assets/previews/c015.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130471886056501248/img/I5bMFiu1DUtUDb1Q.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130471886056501248/vid/avc1/640x360/Cmxz1MEGPmuGw6kx.mp4"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZD1XQzaoAAJzyw.png"
+      ],
+      "type": "Integration",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 42,
+      "category": "layers",
+      "slug": "separate-effects-from-a-character-c016",
+      "source": "https://x.com/GianMattya/status/2130469488256766126",
+      "author": "https://x.com/GianMattya",
+      "handle": "GianMattya",
+      "preview": "https://pbs.twimg.com/media/HZDyeEjbAAASEkB.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDyeEjbAAASEkB.jpg"
+      ],
+      "type": "Limit",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 43,
+      "category": "layers",
+      "slug": "animate-a-character-with-electrical-costume-effects-c018",
+      "source": "https://x.com/nemumusitocha/status/2130453619799679353",
+      "author": "https://x.com/nemumusitocha",
+      "handle": "nemumusitocha",
+      "preview": "assets/previews/c018.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130453514312921088/img/leyi_pzIQJsSIWTs.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130453514312921088/vid/avc1/480x640/VENWWAiMbc_0GBke.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 44,
+      "category": "layers",
+      "slug": "extract-raster-character-layers-using-claude-code-c019",
+      "source": "https://x.com/grmchn4ai/status/2130447352930689345",
+      "author": "https://x.com/grmchn4ai",
+      "handle": "grmchn4ai",
+      "preview": "assets/previews/c019.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130446409522634753/img/57oHIGUVdgVQnQrn.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130446409522634753/vid/avc1/540x540/6NM5pf46RaD6u3G7.mp4"
+        },
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130509519281389568/img/meFvEGX3PSNEtQAt.jpg",
+          "playable_video_url": "https://video-s.twimg.com/amplify_video/2130509519281389568/vid/avc1/1080x1080/1h_kVMk2HHUdumrB.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 45,
+      "category": "layers",
+      "slug": "preserve-illustration-style-in-a-three-view-sheet-c020",
+      "source": "https://x.com/npressoworks/status/2130443864981053478",
+      "author": "https://x.com/npressoworks",
+      "handle": "npressoworks",
+      "preview": "https://pbs.twimg.com/media/HZDaKmCbQAAYF74.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDaKmCbQAAYF74.jpg",
+        "https://pbs.twimg.com/media/HZDaOjNaUAAB4zP.jpg",
+        "https://pbs.twimg.com/media/HZDacQMagAAOLdv.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 46,
+      "category": "layers",
+      "slug": "inspect-hair-and-ear-edges-after-character-decomposition-c021",
+      "source": "https://x.com/88probs/status/2130384728968548373",
+      "author": "https://x.com/88probs",
+      "handle": "88probs",
+      "preview": "https://pbs.twimg.com/media/HZCc-AMXMAAIWsb.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCc-AMXMAAIWsb.jpg"
+      ],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 47,
+      "category": "layers",
+      "slug": "split-character-parts-in-one-api-call-c022",
+      "source": "https://x.com/yugen_matuni/status/2130368934604054936",
+      "author": "https://x.com/yugen_matuni",
+      "handle": "yugen_matuni",
+      "preview": "assets/previews/c022.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130368346352988160/img/jMGbX1ji4et-h-u5.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130368346352988160/vid/avc1/640x360/aLA2Z6_CXw9LXgRn.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 48,
+      "category": "layers",
+      "slug": "create-expressions-after-separating-an-illustration-c023",
+      "source": "https://x.com/vexsrol/status/2130357166066614325",
+      "author": "https://x.com/vexsrol",
+      "handle": "vexsrol",
+      "preview": "https://pbs.twimg.com/media/HZCLhgHboAAG74U.png",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCLhgHboAAG74U.png",
+        "https://pbs.twimg.com/media/HZCLj4ea0AAISnP.jpg",
+        "https://pbs.twimg.com/media/HZCLlHCbYAA_Uew.jpg",
+        "https://pbs.twimg.com/media/HZCMVydaAAAvara.jpg",
+        "https://pbs.twimg.com/media/HZCMZGLaoAIifW8.jpg",
+        "https://pbs.twimg.com/media/HZCMb8GagAET8J2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 49,
+      "category": "layers",
+      "slug": "decompose-a-picture-into-sixteen-editable-layers-c045",
+      "source": "https://x.com/onofumi_AI/status/2130442739833868510",
+      "author": "https://x.com/onofumi_AI",
+      "handle": "onofumi_AI",
+      "preview": "assets/previews/c045.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130442694174687233/img/noynSH34DBIv__Ed.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130442694174687233/vid/avc1/640x360/9mnUgsq7DeJ_0NJs.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 50,
+      "category": "layers",
+      "slug": "rearrange-elements-from-an-original-artwork-c048",
+      "source": "https://x.com/gizakdag/status/2130420699504271457",
+      "author": "https://x.com/gizakdag",
+      "handle": "gizakdag",
+      "preview": "https://pbs.twimg.com/media/HZDD3wfX0AAn_4f.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDD3wfX0AAn_4f.jpg",
+        "https://pbs.twimg.com/media/HZDEoq-XUAEJPzT.jpg",
+        "https://pbs.twimg.com/media/HZDEoq_WoAAefVe.jpg",
+        "https://pbs.twimg.com/media/HZDEorDXIAAcPMk.jpg",
+        "https://pbs.twimg.com/media/HZDE4hGXIAAKi3n.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 51,
+      "category": "layers",
+      "slug": "isolate-individual-objects-in-a-generated-street-scene-c050",
+      "source": "https://x.com/nikhilbhima/status/2130391816323375457",
+      "author": "https://x.com/nikhilbhima",
+      "handle": "nikhilbhima",
+      "preview": "assets/previews/c050.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130390360174338048/img/oxKPct1v0qY6u3cN.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130390360174338048/vid/avc1/640x360/4k0rt0YJDW_uC5t7.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 52,
+      "category": "layers",
+      "slug": "convert-a-generated-image-into-layers-c051",
+      "source": "https://x.com/kristofcreative/status/2130387448912081189",
+      "author": "https://x.com/kristofcreative",
+      "handle": "kristofcreative",
+      "preview": "assets/previews/c051.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130387209001865218/img/0aPgGGbvR0tJu-fy.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130387209001865218/vid/avc1/640x360/3gv5ATvGa128Wj6R.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 53,
+      "category": "layers",
+      "slug": "recover-obscured-parts-when-decomposing-an-illustration-c052",
+      "source": "https://x.com/midori_tatsuta/status/2130383821174624429",
+      "author": "https://x.com/midori_tatsuta",
+      "handle": "midori_tatsuta",
+      "preview": "assets/previews/c052.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130383309817659392/img/RXfhvusinanHjdSP.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130383309817659392/vid/avc1/640x360/MHZmia-t_AM3GjMx.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 54,
+      "category": "layers",
+      "slug": "decompose-an-old-football-photo-into-transparent-layers-c057",
+      "source": "https://x.com/lloydhightower/status/2130355747955540252",
+      "author": "https://x.com/lloydhightower",
+      "handle": "lloydhightower",
+      "preview": "assets/previews/c057.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130355724819877888/img/mB_3oCBRJ-tbpT2c.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130355724819877888/vid/avc1/676x360/wuQ3HCOJvi_Imb0Q.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 55,
+      "category": "layers",
+      "slug": "inspect-editable-svg-output-u009",
+      "source": "https://x.com/ai_for_success/status/2130471932500017223",
+      "author": "https://x.com/ai_for_success",
+      "handle": "ai_for_success",
+      "preview": "assets/previews/u009.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130471592803311616/img/Z6MICQIDl7q9yRey.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130471592803311616/vid/avc1/640x360/zXhLaTWaz27847zX.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 56,
+      "category": "layers",
+      "slug": "test-layer-controls-interactively-u023",
+      "source": "https://x.com/timourxyz/status/2130454151784247762",
+      "author": "https://x.com/timourxyz",
+      "handle": "timourxyz",
+      "preview": "assets/previews/u023.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130454007386910720/img/NyRmJ07VUv37LVk2.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130454007386910720/vid/avc1/576x360/xv1dP1Wz3ThC31cR.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 57,
+      "category": "layers",
+      "slug": "rearrange-image-layers-in-a-design-workflow-u026",
+      "source": "https://x.com/TheMattBerman/status/2130445397961187577",
+      "author": "https://x.com/TheMattBerman",
+      "handle": "TheMattBerman",
+      "preview": "assets/previews/u026.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130445011367911424/img/XnZlgYM88_a4VAdR.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130445011367911424/vid/avc1/480x360/7tnMuTux9A37JDOl.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 58,
+      "category": "layers",
+      "slug": "use-layering-and-rotation-in-adobe-firefly-u061",
+      "source": "https://x.com/icreatelife/status/2130409684985397578",
+      "author": "https://x.com/icreatelife",
+      "handle": "icreatelife",
+      "preview": "assets/previews/u061.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130409646900871168/img/uhl9YFeBcPpgpVH-.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130409646900871168/vid/avc1/592x360/Qv3U7hErwMKT9rcZ.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 59,
+      "category": "layers",
+      "slug": "try-the-layer-decomposition-feature-u107",
+      "source": "https://x.com/AI_masaou/status/2130377976714080490",
+      "author": "https://x.com/AI_masaou",
+      "handle": "AI_masaou",
+      "preview": "assets/previews/u107.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130377825501020160/img/Mp_uA6W3khqccFZ8.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130377825501020160/vid/avc1/692x360/EsjizV8CG77z3IBj.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 60,
+      "category": "layers",
+      "slug": "inspect-layer-separation-from-a-brief-instruction-u196",
+      "source": "https://x.com/kazuya_bros/status/2130350873972981977",
+      "author": "https://x.com/kazuya_bros",
+      "handle": "kazuya_bros",
+      "preview": "assets/previews/u196.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130350576236134400/img/lCj399nZ8bl41JLZ.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130350576236134400/vid/avc1/640x360/KHKhtpak7Ki8LlsC.mp4?tag=14"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZCGoyia4AA2MPH.jpg",
+        "https://pbs.twimg.com/media/HZCGq4zaYAAREWt.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 61,
+      "category": "layers",
+      "slug": "test-semitransparency-and-editable-svg-in-one-studio-u223",
+      "source": "https://x.com/DynamicWebPaige/status/2130348573632147775",
+      "author": "https://x.com/DynamicWebPaige",
+      "handle": "DynamicWebPaige",
+      "preview": "assets/previews/u223.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/tweet_video_thumb/HZCErVIbwAAuI4e.jpg",
+          "playable_video_url": "https://video.twimg.com/tweet_video/HZCErVIbwAAuI4e.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 62,
+      "category": "editing",
+      "slug": "edit-audio-indirectly-through-a-spectrogram-c007",
+      "source": "https://x.com/rikard_io/status/2130413584966365362",
+      "author": "https://x.com/rikard_io",
+      "handle": "rikard_io",
+      "preview": "assets/previews/c007.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130413369228181504/img/nzgEx7s7SBdghe_U.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130413369228181504/vid/avc1/568x360/TCsjL9RdcJSS3HwV.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 63,
+      "category": "editing",
+      "slug": "compare-fifty-consecutive-edits-against-nano-banana-2-1-c043",
+      "source": "https://x.com/alecwilcock/status/2130426007827980574",
+      "author": "https://x.com/alecwilcock",
+      "handle": "alecwilcock",
+      "preview": "assets/previews/c043.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130425598577180672/img/99vtdg2QHMTHOfFx.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130425598577180672/vid/avc1/640x360/SwiSayUl22sFFbUA.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 64,
+      "category": "editing",
+      "slug": "inspect-a-targeted-change-on-a-chart-c044",
+      "source": "https://x.com/AdamHoltererer/status/2130368112289632351",
+      "author": "https://x.com/AdamHoltererer",
+      "handle": "AdamHoltererer",
+      "preview": "https://pbs.twimg.com/media/HZCWgZyXMAAx9ek.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCWgZyXMAAx9ek.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 65,
+      "category": "editing",
+      "slug": "inspect-drift-after-twenty-consecutive-edits-c046",
+      "source": "https://x.com/seiiiiiiiiiiru/status/2130474672961794510",
+      "author": "https://x.com/seiiiiiiiiiiru",
+      "handle": "seiiiiiiiiiiru",
+      "preview": "assets/previews/c046.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130472386206294016/img/YKJPyleI0BnAnRUV.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130472386206294016/vid/avc1/640x360/Q0QRR7ex4I1lC9dC.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 66,
+      "category": "editing",
+      "slug": "replace-small-details-and-the-background-in-a-photo-c049",
+      "source": "https://x.com/guilippert_v4/status/2130402791344533801",
+      "author": "https://x.com/guilippert_v4",
+      "handle": "guilippert_v4",
+      "preview": "https://pbs.twimg.com/media/HZC1QIeXEAEDNKZ.png",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZC1QIeXEAEDNKZ.png",
+        "https://pbs.twimg.com/media/HZC1TZJW0AAzyRV.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 67,
+      "category": "editing",
+      "slug": "track-identity-across-four-photo-edits-c053",
+      "source": "https://x.com/DatBo0i_/status/2130381342525542856",
+      "author": "https://x.com/DatBo0i_",
+      "handle": "DatBo0i_",
+      "preview": "https://pbs.twimg.com/media/HZCiSEBWcAAtAdb.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCiSEBWcAAtAdb.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 68,
+      "category": "editing",
+      "slug": "test-whether-reference-artwork-keeps-its-style-c056",
+      "source": "https://x.com/studiomasakaki/status/2130358257533493415",
+      "author": "https://x.com/studiomasakaki",
+      "handle": "studiomasakaki",
+      "preview": "https://pbs.twimg.com/media/HZCNalva4AAXZ1r.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCNalva4AAXZ1r.jpg"
+      ],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 69,
+      "category": "editing",
+      "slug": "move-a-lamp-and-inspect-room-lighting-c058",
+      "source": "https://x.com/alexmichael/status/2130353575716851857",
+      "author": "https://x.com/alexmichael",
+      "handle": "alexmichael",
+      "preview": "assets/previews/c058.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130353484960526336/img/FKkTxRp9jK4JG5KR.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130353484960526336/vid/avc1/640x360/IvBhcqNe5oC0y45V.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 70,
+      "category": "editing",
+      "slug": "replace-text-on-a-product-after-generation-c059",
+      "source": "https://x.com/alexmichael/status/2130353261555405250",
+      "author": "https://x.com/alexmichael",
+      "handle": "alexmichael",
+      "preview": "assets/previews/c059.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130353212431466496/img/QA2trUlKF2nK8sDN.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130353212431466496/vid/avc1/640x360/-30qdA9NU3BxfZx2.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 71,
+      "category": "editing",
+      "slug": "reverse-the-lighting-direction-in-a-dark-scene-c060",
+      "source": "https://x.com/cfryant/status/2130349922583244865",
+      "author": "https://x.com/cfryant",
+      "handle": "cfryant",
+      "preview": "https://pbs.twimg.com/media/HZCF4wrXEAAhu5F.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCF4wrXEAAhu5F.jpg",
+        "https://pbs.twimg.com/media/HZCF8C_XMAAAtZZ.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 72,
+      "category": "editing",
+      "slug": "change-the-time-on-a-watch-under-reflective-glass-c061",
+      "source": "https://x.com/kimmonismus/status/2130349067033301424",
+      "author": "https://x.com/kimmonismus",
+      "handle": "kimmonismus",
+      "preview": "https://pbs.twimg.com/media/HZCFLeeaUAAKsng.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCFLeeaUAAKsng.jpg",
+        "https://pbs.twimg.com/media/HZCFL0EaIAAMx80.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 73,
+      "category": "editing",
+      "slug": "convert-a-photo-style-result-to-an-anime-illustration-c069",
+      "source": "https://x.com/iriomote_ai/status/2130403216060014876",
+      "author": "https://x.com/iriomote_ai",
+      "handle": "iriomote_ai",
+      "preview": "https://pbs.twimg.com/media/HZC1j4-bYAA1xxO.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZC1j4-bYAA1xxO.jpg",
+        "https://pbs.twimg.com/media/HZC2IQ6aUAAZYfI.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 74,
+      "category": "editing",
+      "slug": "test-japanese-typography-on-a-bag-and-album-sleeve-u006",
+      "source": "https://x.com/ctgptlb/status/2130483222312329325",
+      "author": "https://x.com/ctgptlb",
+      "handle": "ctgptlb",
+      "preview": "assets/previews/u006.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/ext_tw_video_thumb/2130483141727170560/pu/img/TcfCJ2KTATjEwMZK.jpg",
+          "playable_video_url": "https://video.twimg.com/ext_tw_video/2130483141727170560/pu/vid/avc1/640x360/A3ugo-82afElO_Uh.mp4?tag=12"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZD_KPSaUAAFw0G.jpg",
+        "https://pbs.twimg.com/media/HZD_KrbbsAAvyZC.jpg",
+        "https://pbs.twimg.com/media/HZD_LJaasAA7QWU.jpg",
+        "https://pbs.twimg.com/media/HZD_Ln9awAAodIg.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 75,
+      "category": "editing",
+      "slug": "convert-anime-artwork-to-a-binary-image-u010",
+      "source": "https://x.com/GianMattya/status/2130471797061832751",
+      "author": "https://x.com/GianMattya",
+      "handle": "GianMattya",
+      "preview": "https://pbs.twimg.com/media/HZD0nBPbYAAwgaG.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZD0nBPbYAAwgaG.jpg",
+        "https://pbs.twimg.com/media/HZEJRsUagAAmk-b.png",
+        "https://pbs.twimg.com/media/HZEJUoTbEAAiI5h.png"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 76,
+      "category": "editing",
+      "slug": "test-everyday-image-generation-targets-u059",
+      "source": "https://x.com/seiiiiiiiiiiru/status/2130411290174931115",
+      "author": "https://x.com/seiiiiiiiiiiru",
+      "handle": "seiiiiiiiiiiru",
+      "preview": "assets/previews/u059.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130410147554230272/img/T1694PqrReZOK-QX.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130410147554230272/vid/avc1/640x360/xAl4ZGUtrAqHpgHs.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 77,
+      "category": "editing",
+      "slug": "check-retention-outside-a-local-edit-u066",
+      "source": "https://x.com/juliencdt/status/2130408440593875410",
+      "author": "https://x.com/juliencdt",
+      "handle": "juliencdt",
+      "preview": "assets/previews/u066.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130408126025191424/img/B6eCgGpQJVZg6Nrb.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130408126025191424/vid/avc1/598x360/YCsWv0JwDabMxHrY.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 78,
+      "category": "editing",
+      "slug": "inspect-detail-retention-in-an-edited-image-u068",
+      "source": "https://x.com/egeberkina/status/2130407077747302564",
+      "author": "https://x.com/egeberkina",
+      "handle": "egeberkina",
+      "preview": "https://pbs.twimg.com/media/HZC5jihW8AAWgYX.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZC5jihW8AAWgYX.jpg",
+        "https://pbs.twimg.com/media/HZC5kPhWsAALZQS.jpg",
+        "https://pbs.twimg.com/media/HZC5lLfWMAE4ERU.jpg",
+        "https://pbs.twimg.com/media/HZC5mDnXMAAi6WQ.jpg",
+        "https://pbs.twimg.com/media/HZC5mu9WIAEmDHw.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 79,
+      "category": "editing",
+      "slug": "use-nano-banana-3-in-an-intelligence-workflow-u069",
+      "source": "https://x.com/Intelligence_ai/status/2130405887844164092",
+      "author": "https://x.com/Intelligence_ai",
+      "handle": "Intelligence_ai",
+      "preview": "assets/previews/u069.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130405238914117632/img/1t0jtTM_Fa-ISDcA.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130405238914117632/vid/avc1/498x360/rUCFJuasTKx9oJJr.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 80,
+      "category": "editing",
+      "slug": "recolour-a-motorcycle-update-a-headline-and-split-layers-u123",
+      "source": "https://x.com/direkturcrypto/status/2130371686025638301",
+      "author": "https://x.com/direkturcrypto",
+      "handle": "direkturcrypto",
+      "preview": "assets/previews/u123.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130371657122635776/img/P5eeJ0Nv7Dqdyvr8.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130371657122635776/vid/avc1/480x600/69WNJ_tXNFuFkNB2.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 81,
+      "category": "editing",
+      "slug": "track-the-same-face-through-a-spanish-editing-tutorial-u136",
+      "source": "https://x.com/jasp/status/2130367122408980655",
+      "author": "https://x.com/jasp",
+      "handle": "jasp",
+      "preview": "assets/previews/u136.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130366580089384960/img/1IDCjfaPH12qQUaE.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130366580089384960/vid/avc1/480x852/eP2pY9wZM_-rnhoX.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 82,
+      "category": "editing",
+      "slug": "explore-documented-creation-edit-and-export-workflows-u139",
+      "source": "https://x.com/crlaze/status/2130365831267979384",
+      "author": "https://x.com/crlaze",
+      "handle": "crlaze",
+      "preview": "assets/previews/u139.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130363960197066752/img/NZLK9RpBiDcqEjIa.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130363960197066752/vid/avc1/480x600/6jWHpO9--heQh7c4.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 83,
+      "category": "editing",
+      "slug": "iterate-on-image-generation-with-an-agent-u151",
+      "source": "https://x.com/thtbee_/status/2130361362824167559",
+      "author": "https://x.com/thtbee_",
+      "handle": "thtbee_",
+      "preview": "https://pbs.twimg.com/media/HZCO2g9a4AE3dBz.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCO2g9a4AE3dBz.jpg",
+        "https://pbs.twimg.com/media/HZCO5kKaQAAIUIg.jpg",
+        "https://pbs.twimg.com/media/HZCO77hakAEplmb.jpg",
+        "https://pbs.twimg.com/media/HZCO93lagAAYCoN.jpg",
+        "https://pbs.twimg.com/media/HZCPENabEAEpZGm.jpg",
+        "https://pbs.twimg.com/media/HZCPFlpbQAEVkLw.jpg",
+        "https://pbs.twimg.com/media/HZCPHe-bMAAYN3w.jpg",
+        "https://pbs.twimg.com/media/HZCPJ9iaIAAG9AQ.jpg",
+        "https://pbs.twimg.com/media/HZCPNeNacAAYNpe.jpg"
+      ],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 84,
+      "category": "editing",
+      "slug": "move-and-recolour-elements-in-google-flow-u164",
+      "source": "https://x.com/FlowbyGoogle/status/2130357266599797197",
+      "author": "https://x.com/FlowbyGoogle",
+      "handle": "FlowbyGoogle",
+      "preview": "assets/previews/u164.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130355548608671744/img/83taqFYHHe6bRzku.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130355548608671744/vid/avc1/640x360/X4mx45egdgPArRVW.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 85,
+      "category": "editing",
+      "slug": "explore-masking-layering-svg-and-upscaling-u168",
+      "source": "https://x.com/rpnickson/status/2130356596458860683",
+      "author": "https://x.com/rpnickson",
+      "handle": "rpnickson",
+      "preview": "assets/previews/u168.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130355323240054784/img/V__FCSpsZuWdagpY.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130355323240054784/vid/avc1/480x1042/dEyZHNPdXRShPgtk.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 86,
+      "category": "editing",
+      "slug": "test-japanese-text-illustration-and-reference-style-u242",
+      "source": "https://x.com/studio_yebisu/status/2130346703836569890",
+      "author": "https://x.com/studio_yebisu",
+      "handle": "studio_yebisu",
+      "preview": "https://pbs.twimg.com/media/HZCA8feaQAA3YE1.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCA8feaQAA3YE1.jpg",
+        "https://pbs.twimg.com/media/HZCA_EGagAAZeHZ.jpg",
+        "https://pbs.twimg.com/media/HZCA_mtbEAIMfMy.jpg",
+        "https://pbs.twimg.com/media/HZCBAbEaUAAs_hR.jpg",
+        "https://pbs.twimg.com/media/HZCBD5-bYAAUejf.jpg",
+        "https://pbs.twimg.com/media/HZCBFqyaAAA73sB.jpg",
+        "https://pbs.twimg.com/media/HZCBGaWaUAEmqXe.jpg",
+        "https://pbs.twimg.com/media/HZCBcMqbgAA6b5i.jpg",
+        "https://pbs.twimg.com/media/HZCCUtAbkAAQDOl.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 87,
+      "category": "spatial",
+      "slug": "relight-a-single-image-scene-in-the-browser-c002",
+      "source": "https://x.com/xikhar/status/2130402094209499223",
+      "author": "https://x.com/xikhar",
+      "handle": "xikhar",
+      "preview": "assets/previews/c002.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130400743576543232/img/xGMFmJjC_e2UgwSF.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130400743576543232/vid/avc1/630x360/8fXYE7vvAXR0eKAV.mp4"
+        },
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130500536571183104/img/NnBbDFvWKNlbbgW4.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130500536571183104/vid/avc1/640x360/1oQyPSR4wC_Bcw3L.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 88,
+      "category": "spatial",
+      "slug": "build-a-transparent-sprite-tool-from-a-reference-image-c005",
+      "source": "https://x.com/fofrAI/status/2130387363301879969",
+      "author": "https://x.com/fofrAI",
+      "handle": "fofrAI",
+      "preview": "assets/previews/c005.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130387091045425152/img/MJ0f38NKdl-byLXU.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130387091045425152/vid/avc1/582x360/0yh07H7jl9Hmix8T.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 89,
+      "category": "spatial",
+      "slug": "draw-a-pixel-art-cat-over-a-skeleton-rig-c008",
+      "source": "https://x.com/gtanczyk/status/2130382657250886054",
+      "author": "https://x.com/gtanczyk",
+      "handle": "gtanczyk",
+      "preview": "assets/previews/c008.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130381648835309568/img/SMvGMA16bH-sX5Cg.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130381648835309568/vid/avc1/640x360/y7B4S6Xr94JmRxAE.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 90,
+      "category": "spatial",
+      "slug": "prototype-a-playable-game-from-one-picture-c024",
+      "source": "https://x.com/henrik_gombos/status/2130388006540628048",
+      "author": "https://x.com/henrik_gombos",
+      "handle": "henrik_gombos",
+      "preview": "assets/previews/c024.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130387826088742912/img/CHs16EzW1Qnj7RWh.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130387826088742912/vid/avc1/640x360/D-I1GgR3ywQzLR6v.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 91,
+      "category": "spatial",
+      "slug": "prototype-a-pbr-texture-generator-c025",
+      "source": "https://x.com/Ben__Springer/status/2130447604563788169",
+      "author": "https://x.com/Ben__Springer",
+      "handle": "Ben__Springer",
+      "preview": "assets/previews/c025.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130446584580055040/img/l2iyhdWIkXupLnQ1.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130446584580055040/vid/avc1/658x360/zwyJKl_rRgv9PPpO.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 92,
+      "category": "spatial",
+      "slug": "turn-generated-three-view-drawings-into-a-tripo-model-c026",
+      "source": "https://x.com/de_nier_ai/status/2130436164620616150",
+      "author": "https://x.com/de_nier_ai",
+      "handle": "de_nier_ai",
+      "preview": "https://pbs.twimg.com/media/HZDTfzCbgAA3531.png",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDTfzCbgAA3531.png",
+        "https://pbs.twimg.com/media/HZDT8HcaYAADb4o.png",
+        "https://pbs.twimg.com/media/HZDUAbtaQAAxRyf.png"
+      ],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 93,
+      "category": "spatial",
+      "slug": "send-four-character-views-to-tripo-multiview-c027",
+      "source": "https://x.com/OdinLovis/status/2130424945025106326",
+      "author": "https://x.com/OdinLovis",
+      "handle": "OdinLovis",
+      "preview": "assets/previews/c027.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130424613922611200/img/9uedhC501-4TxyJu.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130424613922611200/vid/avc1/640x360/4g2BX2Z93qTznqUq.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 94,
+      "category": "spatial",
+      "slug": "split-a-photograph-for-scroll-driven-parallax-c028",
+      "source": "https://x.com/nateherk/status/2130460840231121108",
+      "author": "https://x.com/nateherk",
+      "handle": "nateherk",
+      "preview": "assets/previews/c028.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130460739060027392/img/XGFXEC0j3XSJBqR_.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130460739060027392/vid/avc1/640x360/fRwO6dOfcK-3q_q-.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 95,
+      "category": "spatial",
+      "slug": "build-an-interactive-site-from-a-browser-concept-c029",
+      "source": "https://x.com/Layton_Gott/status/2130424968366211390",
+      "author": "https://x.com/Layton_Gott",
+      "handle": "Layton_Gott",
+      "preview": "assets/previews/c029.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130423336895139840/img/utCI-zOWbrmjL_FT.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130423336895139840/vid/avc1/494x360/wI-X-5gu_dMvdG7z.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 96,
+      "category": "spatial",
+      "slug": "build-scroll-parallax-from-transparent-assets-c030",
+      "source": "https://x.com/genevieve__h/status/2130348417347948565",
+      "author": "https://x.com/genevieve__h",
+      "handle": "genevieve__h",
+      "preview": "assets/previews/c030.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130343944542208000/img/fHi5BR2yQ0r0XMdy.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130343944542208000/vid/avc1/638x360/tvC821404F0hTsVy.mp4"
+        },
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130352472547807232/img/94UnSJ4qZaKpiJPi.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130352472547807232/vid/avc1/640x360/k-8wBS_eJLVxEVPP.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 97,
+      "category": "spatial",
+      "slug": "build-twelve-interactive-web-scenes-c031",
+      "source": "https://x.com/boringmarketer/status/2130480842837250258",
+      "author": "https://x.com/boringmarketer",
+      "handle": "boringmarketer",
+      "preview": "assets/previews/c031.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130478961582870528/img/WhTIIp2e-8eacOFo.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130478961582870528/vid/avc1/640x360/aZcPtzqQ2EmNourS.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 98,
+      "category": "spatial",
+      "slug": "rig-generated-assets-in-plain-html-and-javascript-c032",
+      "source": "https://x.com/dextune/status/2130475013635784715",
+      "author": "https://x.com/dextune",
+      "handle": "dextune",
+      "preview": "assets/previews/c032.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130473181513502720/img/KwDNyJ48BPdcOMRZ.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130473181513502720/vid/avc1/638x360/LKqRIdlFJ9Hk0qNR.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 99,
+      "category": "spatial",
+      "slug": "animate-a-browser-scene-with-three-js-c033",
+      "source": "https://x.com/SnooptyX/status/2130458148544921681",
+      "author": "https://x.com/SnooptyX",
+      "handle": "SnooptyX",
+      "preview": "assets/previews/c033.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130455620255952896/img/lsh64GFfjAQH0LiS.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130455620255952896/vid/avc1/640x360/-VtQKz3eJMjDoE5_.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 100,
+      "category": "spatial",
+      "slug": "generate-depth-normal-and-gloss-maps-c034",
+      "source": "https://x.com/NathanielRedmon/status/2130441459430305890",
+      "author": "https://x.com/NathanielRedmon",
+      "handle": "NathanielRedmon",
+      "preview": "assets/previews/c034.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130441005052907520/img/P989ErANBUTls-Ja.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130441005052907520/vid/avc1/640x360/T891EkjrmmE1OrdA.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 101,
+      "category": "spatial",
+      "slug": "use-generated-maps-for-real-time-relighting-c035",
+      "source": "https://x.com/sunset_evm/status/2130439988055609756",
+      "author": "https://x.com/sunset_evm",
+      "handle": "sunset_evm",
+      "preview": "assets/previews/c035.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130439941708509185/img/RSUZhoa22QBVyOZR.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130439941708509185/vid/avc1/640x360/qs32JmUa04_B3M2-.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 102,
+      "category": "spatial",
+      "slug": "fill-a-grid-with-voxel-models-c036",
+      "source": "https://x.com/Angaisb_/status/2130391095682941208",
+      "author": "https://x.com/Angaisb_",
+      "handle": "Angaisb_",
+      "preview": "https://pbs.twimg.com/media/HZCrRXaWEAAQUNB.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCrRXaWEAAQUNB.jpg",
+        "https://pbs.twimg.com/media/HZCrSTHWEAAM7o5.jpg"
+      ],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 103,
+      "category": "spatial",
+      "slug": "estimate-depth-and-normals-from-a-photograph-c037",
+      "source": "https://x.com/WrongNebula/status/2130388479624511808",
+      "author": "https://x.com/WrongNebula",
+      "handle": "WrongNebula",
+      "preview": "https://pbs.twimg.com/media/HZCozWWbEAAXcHv.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCozWWbEAAXcHv.jpg",
+        "https://pbs.twimg.com/media/HZCo__raMAENd-E.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 104,
+      "category": "spatial",
+      "slug": "view-a-generated-panorama-in-a-browser-c038",
+      "source": "https://x.com/Angaisb_/status/2130385962081624127",
+      "author": "https://x.com/Angaisb_",
+      "handle": "Angaisb_",
+      "preview": "assets/previews/c038.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130385772515573760/img/9XrOTOg9qhimokeq.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130385772515573760/vid/avc1/640x360/BD5FfxnADNjbJW0Z.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 105,
+      "category": "spatial",
+      "slug": "build-the-cyber-steel-game-prototype-c039",
+      "source": "https://x.com/LyalinDotCom/status/2130384421673123843",
+      "author": "https://x.com/LyalinDotCom",
+      "handle": "LyalinDotCom",
+      "preview": "https://pbs.twimg.com/media/HZClCduWkAAdJNG.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZClCduWkAAdJNG.jpg",
+        "https://pbs.twimg.com/media/HZClCddXkAI82_I.jpg",
+        "https://pbs.twimg.com/media/HZClCddWUAAoGhw.jpg"
+      ],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 106,
+      "category": "spatial",
+      "slug": "use-an-agent-to-implement-a-generated-webpage-concept-c040",
+      "source": "https://x.com/Voxyz_ai/status/2130377748552003651",
+      "author": "https://x.com/Voxyz_ai",
+      "handle": "Voxyz_ai",
+      "preview": "https://pbs.twimg.com/media/HZCfQ8tX0AELdL3.png",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCfQ8tX0AELdL3.png"
+      ],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 107,
+      "category": "spatial",
+      "slug": "try-pixel-art-animation-frames-and-three-view-layouts-c041",
+      "source": "https://x.com/nayuengin/status/2130364474066673982",
+      "author": "https://x.com/nayuengin",
+      "handle": "nayuengin",
+      "preview": "assets/previews/c041.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/tweet_video_thumb/HZCTKCpbgAAMqnU.jpg",
+          "playable_video_url": "https://video.twimg.com/tweet_video/HZCTKCpbgAAMqnU.mp4"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZCTHaWbcAANDIg.jpg",
+        "https://pbs.twimg.com/media/HZCTLwIa4AAhe6Y.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 108,
+      "category": "spatial",
+      "slug": "explore-a-public-game-art-experiment-library-c042",
+      "source": "https://x.com/photonstorm/status/2130348942789390559",
+      "author": "https://x.com/photonstorm",
+      "handle": "photonstorm",
+      "preview": "assets/previews/c042.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130347138626281472/img/24KNBg6i6lf3RgUA.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130347138626281472/vid/avc1/640x360/_u-rLx6hpq7Bb9bD.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 109,
+      "category": "spatial",
+      "slug": "turn-a-pastry-illustration-into-an-interactive-webpage-u004",
+      "source": "https://x.com/viktoroddy/status/2130488528811548980",
+      "author": "https://x.com/viktoroddy",
+      "handle": "viktoroddy",
+      "preview": "assets/previews/u004.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130488467541159936/img/Fygdk50YFf5_hBe3.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130488467541159936/vid/avc1/640x360/PtT8FciJQ0X7XmD6.mp4"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZEEvFhb0AA5fDc.jpg"
+      ],
+      "type": "Integration",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 110,
+      "category": "spatial",
+      "slug": "develop-game-assets-in-google-antigravity-u015",
+      "source": "https://x.com/kevinhou22/status/2130462517659041851",
+      "author": "https://x.com/kevinhou22",
+      "handle": "kevinhou22",
+      "preview": "assets/previews/u015.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130462439288496128/img/kKqq0s0jBnrfUCMy.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130462439288496128/vid/avc1/640x360/Qe09hYKRpY6_q9A3.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 111,
+      "category": "spatial",
+      "slug": "use-nano-banana-3-transparency-through-the-ai-sdk-u065",
+      "source": "https://x.com/aisdk/status/2130408540271726957",
+      "author": "https://x.com/aisdk",
+      "handle": "aisdk",
+      "preview": "https://pbs.twimg.com/media/HZC7RyRaMAAGTFZ.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZC7RyRaMAAGTFZ.jpg"
+      ],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 112,
+      "category": "spatial",
+      "slug": "build-an-interactive-interior-from-a-flat-image-u081",
+      "source": "https://x.com/Angaisb_/status/2130399198181052534",
+      "author": "https://x.com/Angaisb_",
+      "handle": "Angaisb_",
+      "preview": "assets/previews/u081.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130399124033847296/img/qzL8GwXubejt7OiF.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130399124033847296/vid/avc1/640x360/YaxP0wOZrm-PYvwU.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 113,
+      "category": "spatial",
+      "slug": "iterate-on-a-webpage-inside-antigravity-u093",
+      "source": "https://x.com/thtbee_/status/2130385636813377705",
+      "author": "https://x.com/thtbee_",
+      "handle": "thtbee_",
+      "preview": "assets/previews/u093.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130383220827140096/img/nBBtrnrauHqF4GC3.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130383220827140096/vid/avc1/640x360/xl6lSH3-OQXueDcn.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 114,
+      "category": "spatial",
+      "slug": "open-nano-banana-3-workflows-in-comfyui-u109",
+      "source": "https://x.com/ComfyUI/status/2130377828873240878",
+      "author": "https://x.com/ComfyUI",
+      "handle": "ComfyUI",
+      "preview": "assets/previews/u109.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130377802356805632/img/hQHPJ-rSonRNNSJb.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130377802356805632/vid/avc1/640x360/xS5-4wBXJdp-isTi.mp4?tag=16"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 115,
+      "category": "spatial",
+      "slug": "build-a-scroll-driven-page-using-the-parallax-skill-u113",
+      "source": "https://x.com/woleswoosh/status/2130376155081687098",
+      "author": "https://x.com/woleswoosh",
+      "handle": "woleswoosh",
+      "preview": "assets/previews/u113.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130375259216125952/img/nOOptIve7PkMLEYg.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130375259216125952/vid/avc1/708x360/wVq0jfId5-KIqNJG.mp4"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZCdcOEa4AAW1g4.png"
+      ],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 116,
+      "category": "spatial",
+      "slug": "build-an-interactive-advent-calendar-u124",
+      "source": "https://x.com/fofrAI/status/2130371654861615476",
+      "author": "https://x.com/fofrAI",
+      "handle": "fofrAI",
+      "preview": "assets/previews/u124.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130371010423656449/img/alg9ebi4tdCQPbh6.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130371010423656449/vid/avc1/626x360/p5JfwfXAN6qUG5oL.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 117,
+      "category": "spatial",
+      "slug": "decode-a-generated-metric-depth-map-into-a-point-cloud-u158",
+      "source": "https://x.com/vgabeur/status/2130358820664918338",
+      "author": "https://x.com/vgabeur",
+      "handle": "vgabeur",
+      "preview": "assets/previews/u158.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130348079664779264/img/-VteJao-SR031XBr.jpg",
+          "playable_video_url": "https://video-s.twimg.com/amplify_video/2130348079664779264/vid/avc1/960x720/5qQJ39lFl9IO9x_k.mp4?tag=14"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZCBd6tbsAAQlgO.jpg"
+      ],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 118,
+      "category": "spatial",
+      "slug": "inspect-an-animated-gif-made-from-an-image-workflow-u178",
+      "source": "https://x.com/nayuengin/status/2130354254741381363",
+      "author": "https://x.com/nayuengin",
+      "handle": "nayuengin",
+      "preview": "assets/previews/u178.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/tweet_video_thumb/HZCJ2BpbkAAJNl7.jpg",
+          "playable_video_url": "https://video.twimg.com/tweet_video/HZCJ2BpbkAAJNl7.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 119,
+      "category": "spatial",
+      "slug": "turn-a-lamp-sketch-into-a-3d-printed-object-u233",
+      "source": "https://x.com/googledevs/status/2130347734054170655",
+      "author": "https://x.com/googledevs",
+      "handle": "googledevs",
+      "preview": "assets/previews/u233.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130345530769408000/img/yoFWKfCsNflapj-h.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130345530769408000/vid/avc1/640x360/g62gm2GyBznRG1q6.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 120,
+      "category": "design",
+      "slug": "direct-a-new-year-photo-shoot-in-figma-weave-c009",
+      "source": "https://x.com/gizakdag/status/2130371543054049599",
+      "author": "https://x.com/gizakdag",
+      "handle": "gizakdag",
+      "preview": "assets/previews/c009.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130370402618671104/img/IojDrN3ZIcgJokWK.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130370402618671104/vid/avc1/480x852/XCmPktiNKjYwBESn.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 121,
+      "category": "design",
+      "slug": "test-dense-typography-in-an-explanatory-graphic-c065",
+      "source": "https://x.com/Majin_AppSheet/status/2130444242925617457",
+      "author": "https://x.com/Majin_AppSheet",
+      "handle": "Majin_AppSheet",
+      "preview": "https://pbs.twimg.com/media/HZDbv19aIAAqc9X.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDbv19aIAAqc9X.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 122,
+      "category": "design",
+      "slug": "create-consistent-line-stickers-across-follow-up-edits-c066",
+      "source": "https://x.com/tetumemo/status/2130434653433802875",
+      "author": "https://x.com/tetumemo",
+      "handle": "tetumemo",
+      "preview": "https://pbs.twimg.com/media/HZDSjLxb0AAZkRA.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDSjLxb0AAZkRA.jpg",
+        "https://pbs.twimg.com/media/HZDSrw9aEAAykaM.jpg",
+        "https://pbs.twimg.com/media/HZDS0BlakAAGOgJ.jpg",
+        "https://pbs.twimg.com/media/HZDS7hdaMAAeMmk.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 123,
+      "category": "design",
+      "slug": "turn-an-ancient-debate-into-a-five-panel-comic-c067",
+      "source": "https://x.com/joshwoodward/status/2130411009047490569",
+      "author": "https://x.com/joshwoodward",
+      "handle": "joshwoodward",
+      "preview": "https://pbs.twimg.com/media/HZC9P55bcAEHFqQ.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZC9P55bcAEHFqQ.jpg"
+      ],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 124,
+      "category": "design",
+      "slug": "hide-an-avatar-in-a-search-and-find-illustration-c068",
+      "source": "https://x.com/alvarombt/status/2130405092457103368",
+      "author": "https://x.com/alvarombt",
+      "handle": "alvarombt",
+      "preview": "https://pbs.twimg.com/media/HZC36d8WIAADKxb.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZC36d8WIAADKxb.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 125,
+      "category": "design",
+      "slug": "test-camera-and-film-stock-treatments-c070",
+      "source": "https://x.com/azed_ai/status/2130397796704329802",
+      "author": "https://x.com/azed_ai",
+      "handle": "azed_ai",
+      "preview": "https://pbs.twimg.com/media/HZCxdD8WsAAPB-f.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCxdD8WsAAPB-f.jpg",
+        "https://pbs.twimg.com/media/HZCxdn4WAAE-cpK.jpg",
+        "https://pbs.twimg.com/media/HZCxeKxW8AAJZCu.jpg",
+        "https://pbs.twimg.com/media/HZCxew4WkAA5f4Y.jpg",
+        "https://pbs.twimg.com/media/HZCxfSCXAAEgs76.jpg",
+        "https://pbs.twimg.com/media/HZCxfv3XAAAo7Hb.jpg",
+        "https://pbs.twimg.com/media/HZCxgMVXAAAoTbc.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 126,
+      "category": "design",
+      "slug": "inspect-fabric-texture-at-4k-c073",
+      "source": "https://x.com/ayaboch/status/2130379819732836354",
+      "author": "https://x.com/ayaboch",
+      "handle": "ayaboch",
+      "preview": "https://pbs.twimg.com/media/HZCe3vVXQAANnuG.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCe3vVXQAANnuG.jpg",
+        "https://pbs.twimg.com/media/HZCfIn-XAAAobJ5.jpg",
+        "https://pbs.twimg.com/media/HZCf1vJWoAAq6Fi.jpg",
+        "https://pbs.twimg.com/media/HZCgXWlWEAAxen4.jpg",
+        "https://pbs.twimg.com/media/HZCgmRqW4AA1ZpG.jpg",
+        "https://pbs.twimg.com/media/HZCgzNUWwAAfrpc.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 127,
+      "category": "design",
+      "slug": "generate-different-optical-illusions-c074",
+      "source": "https://x.com/dingchilling/status/2130375460483932162",
+      "author": "https://x.com/dingchilling",
+      "handle": "dingchilling",
+      "preview": "https://pbs.twimg.com/media/HZCXYG7bsAA6S4A.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCXYG7bsAA6S4A.jpg",
+        "https://pbs.twimg.com/media/HZCZ06abEAANwWO.jpg",
+        "https://pbs.twimg.com/media/HZCaH5jbYAAwHNE.jpg",
+        "https://pbs.twimg.com/media/HZCaMv5bQAAdzb4.jpg",
+        "https://pbs.twimg.com/media/HZCaPPhbwAAuwc4.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 128,
+      "category": "design",
+      "slug": "design-an-imaginary-tokyo-headquarters-c077",
+      "source": "https://x.com/AnikaCodes/status/2130356998655115436",
+      "author": "https://x.com/AnikaCodes",
+      "handle": "AnikaCodes",
+      "preview": "https://pbs.twimg.com/media/HZCMZBIaoAAD5Ps.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCMZBIaoAAD5Ps.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 129,
+      "category": "design",
+      "slug": "test-small-type-signage-and-transparent-assets-c079",
+      "source": "https://x.com/nayuengin/status/2130354119412167057",
+      "author": "https://x.com/nayuengin",
+      "handle": "nayuengin",
+      "preview": "https://pbs.twimg.com/media/HZCJZLNaYAAFFD6.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCJZLNaYAAFFD6.jpg",
+        "https://pbs.twimg.com/media/HZCJbWnawAAMqKF.jpg",
+        "https://pbs.twimg.com/media/HZCJdYaawAAJr4M.jpg",
+        "https://pbs.twimg.com/media/HZCJfyQbwAEx_6K.jpg",
+        "https://pbs.twimg.com/media/HZCJg0xaYAAb--J.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 130,
+      "category": "design",
+      "slug": "combine-several-drawings-in-one-composition-u046",
+      "source": "https://x.com/mushi_mushi_ex/status/2130425353743319120",
+      "author": "https://x.com/mushi_mushi_ex",
+      "handle": "mushi_mushi_ex",
+      "preview": "https://pbs.twimg.com/media/HZDKeCXboAALqzD.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDKeCXboAALqzD.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 131,
+      "category": "design",
+      "slug": "inspect-an-8k-sample-made-in-magnific-u056",
+      "source": "https://x.com/jerrod_lew/status/2130416239139078480",
+      "author": "https://x.com/jerrod_lew",
+      "handle": "jerrod_lew",
+      "preview": "https://pbs.twimg.com/media/HZDCJV9bEAAWepT.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDCJV9bEAAWepT.jpg",
+        "https://pbs.twimg.com/media/HZDCJV9bIAALxNQ.jpg",
+        "https://pbs.twimg.com/media/HZDCJWBbcAA3kgM.jpg",
+        "https://pbs.twimg.com/media/HZDCJV-asAAqu_M.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 132,
+      "category": "design",
+      "slug": "generate-samples-in-three-styles-u101",
+      "source": "https://x.com/orcdev/status/2130381373022355563",
+      "author": "https://x.com/orcdev",
+      "handle": "orcdev",
+      "preview": "https://pbs.twimg.com/media/HZChmUaXAAAxOGb.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZChmUaXAAAxOGb.jpg",
+        "https://pbs.twimg.com/media/HZChnFkX0AEr6vV.jpg",
+        "https://pbs.twimg.com/media/HZChn1-WkAAcw3t.jpg",
+        "https://pbs.twimg.com/media/HZChpQzWwAADW5K.jpg",
+        "https://pbs.twimg.com/media/HZChqDSXAAA8sCs.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 133,
+      "category": "design",
+      "slug": "test-creative-controls-for-a-fashion-image-u189",
+      "source": "https://x.com/thebuggeddev/status/2130352585639112768",
+      "author": "https://x.com/thebuggeddev",
+      "handle": "thebuggeddev",
+      "preview": "assets/previews/u189.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130351597410758656/img/RTKPyVOTE761n5Mv.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130351597410758656/vid/avc1/640x360/VvCeD3nhqo7eay66.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 134,
+      "category": "design",
+      "slug": "turn-notebook-notes-into-editable-comic-panels-u190",
+      "source": "https://x.com/Gemini_Notebook/status/2130352308068524537",
+      "author": "https://x.com/Gemini_Notebook",
+      "handle": "Gemini_Notebook",
+      "preview": "assets/previews/u190.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130352031370182656/img/vmtZQR-FBOIwR5-w.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130352031370182656/vid/avc1/640x360/0LgaL1LBRiwcKq_E.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 135,
+      "category": "design",
+      "slug": "use-a-layered-design-canvas-in-figma-weave-u197",
+      "source": "https://x.com/figmaweave/status/2130350798777282808",
+      "author": "https://x.com/figmaweave",
+      "handle": "figmaweave",
+      "preview": "assets/previews/u197.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130350755185836032/img/dgj_CLZgDy3vV2sC.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130350755185836032/vid/avc1/640x360/-mlqJe8byNnrkGpP.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 136,
+      "category": "design",
+      "slug": "turn-the-launch-blog-into-a-visual-summary-u222",
+      "source": "https://x.com/fofrAI/status/2130348639533092909",
+      "author": "https://x.com/fofrAI",
+      "handle": "fofrAI",
+      "preview": "https://pbs.twimg.com/media/HZCEX5EX0AAeixY.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCEX5EX0AAeixY.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 137,
+      "category": "comparisons",
+      "slug": "check-a-rubiks-cube-reflection-c004",
+      "source": "https://x.com/AcerFur/status/2130396217389859326",
+      "author": "https://x.com/AcerFur",
+      "handle": "AcerFur",
+      "preview": "https://pbs.twimg.com/media/HZCwBMrXQAAsOrD.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCwBMrXQAAsOrD.jpg"
+      ],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 138,
+      "category": "comparisons",
+      "slug": "solve-the-same-maze-in-two-image-models-c010",
+      "source": "https://x.com/ishuagra02/status/2130358937799082340",
+      "author": "https://x.com/ishuagra02",
+      "handle": "ishuagra02",
+      "preview": "https://pbs.twimg.com/media/HZCMzwcW4AAKpMd.png",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCMzwcW4AAKpMd.png",
+        "https://pbs.twimg.com/media/HZCM1hvXYAAEGXf.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 139,
+      "category": "comparisons",
+      "slug": "compare-portrait-details-across-two-image-models-c012",
+      "source": "https://x.com/masahirochaen/status/2130494258587328866",
+      "author": "https://x.com/masahirochaen",
+      "handle": "masahirochaen",
+      "preview": "https://pbs.twimg.com/media/HZEJOxIbAAEuB9s.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZEJOxIbAAEuB9s.jpg",
+        "https://pbs.twimg.com/media/HZEJPIWacAAhZDz.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 140,
+      "category": "comparisons",
+      "slug": "evaluate-segmentation-masks-on-a-vision-benchmark-c047",
+      "source": "https://x.com/skalskip92/status/2130449930921844847",
+      "author": "https://x.com/skalskip92",
+      "handle": "skalskip92",
+      "preview": "https://pbs.twimg.com/media/HZDe8bFXsAAX4eM.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDe8bFXsAAX4eM.jpg"
+      ],
+      "type": "Benchmark",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 141,
+      "category": "comparisons",
+      "slug": "compare-iterative-editing-with-gpt-image-sunburst-c054",
+      "source": "https://x.com/relferreira/status/2130372925157212496",
+      "author": "https://x.com/relferreira",
+      "handle": "relferreira",
+      "preview": "assets/previews/c054.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130372457785638912/img/KDvp5fP1REN0PvpN.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130372457785638912/vid/avc1/452x360/0x4wEkF9jfVTXuaL.mp4"
+        },
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130435803482349569/img/yafonmu24ALzrcp-.jpg",
+          "playable_video_url": "https://video-s.twimg.com/amplify_video/2130435803482349569/vid/avc1/1066x850/dP4VeZ2xNjP6UM5g.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 142,
+      "category": "comparisons",
+      "slug": "compare-manga-colouring-against-the-original-drawing-c080",
+      "source": "https://x.com/amjustadam/status/2130352934609437093",
+      "author": "https://x.com/amjustadam",
+      "handle": "amjustadam",
+      "preview": "https://pbs.twimg.com/media/HZCItCSXcAApnnd.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCItCSXcAApnnd.jpg",
+        "https://pbs.twimg.com/media/HZCIta5WcAEdVfM.jpg",
+        "https://pbs.twimg.com/media/HZCItoZWoAA5R6l.jpg",
+        "https://pbs.twimg.com/media/HZCIt2QWwAAExcP.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 143,
+      "category": "comparisons",
+      "slug": "test-style-retention-with-an-sdxl-reference-c083",
+      "source": "https://x.com/funifuni365/status/2130494540087964049",
+      "author": "https://x.com/funifuni365",
+      "handle": "funifuni365",
+      "preview": "https://pbs.twimg.com/media/HZEIykqbgAA7p0j.png",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZEIykqbgAA7p0j.png",
+        "https://pbs.twimg.com/media/HZEI12oagAArp9J.jpg",
+        "https://pbs.twimg.com/media/HZEI3wAawAMgq6P.jpg",
+        "https://pbs.twimg.com/media/HZEI-hOaQAAoIsR.png"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 144,
+      "category": "comparisons",
+      "slug": "give-two-models-the-same-character-sheet-and-instruction-c084",
+      "source": "https://x.com/dokken92047824/status/2130493229909066077",
+      "author": "https://x.com/dokken92047824",
+      "handle": "dokken92047824",
+      "preview": "https://pbs.twimg.com/media/HZEIHlxagAA9q3C.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZEIHlxagAA9q3C.jpg",
+        "https://pbs.twimg.com/media/HZEIJJNbEAA4ir7.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 145,
+      "category": "comparisons",
+      "slug": "compare-two-nano-banana-versions-and-grok-c087",
+      "source": "https://x.com/rhedak1/status/2130458328312787375",
+      "author": "https://x.com/rhedak1",
+      "handle": "rhedak1",
+      "preview": "https://pbs.twimg.com/media/HZDoZJkaMAAfBxt.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDoZJkaMAAfBxt.jpg",
+        "https://pbs.twimg.com/media/HZDobyKbEAADFW7.jpg",
+        "https://pbs.twimg.com/media/HZDoe59asAAU7tv.jpg",
+        "https://pbs.twimg.com/media/HZDq3iVagAE3Hos.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 146,
+      "category": "comparisons",
+      "slug": "compare-nano-banana-2-lite-2-1-and-3-on-one-illustration-c088",
+      "source": "https://x.com/tsukiakari_girl/status/2130430248881979482",
+      "author": "https://x.com/tsukiakari_girl",
+      "handle": "tsukiakari_girl",
+      "preview": "https://pbs.twimg.com/media/HZDO_WEb0AAmZze.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDO_WEb0AAmZze.jpg",
+        "https://pbs.twimg.com/media/HZDPACbawAAXbQn.jpg",
+        "https://pbs.twimg.com/media/HZDPAf7bAAAIeU5.jpg",
+        "https://pbs.twimg.com/media/HZDPBEibEAAgMmB.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 147,
+      "category": "comparisons",
+      "slug": "compare-three-nano-banana-versions-on-style-adherence-c089",
+      "source": "https://x.com/barz076/status/2130410562228285634",
+      "author": "https://x.com/barz076",
+      "handle": "barz076",
+      "preview": "https://pbs.twimg.com/media/HZC8gi5bIAAhx0P.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZC8gi5bIAAhx0P.jpg",
+        "https://pbs.twimg.com/media/HZC8hi9bkAAPw-Z.jpg",
+        "https://pbs.twimg.com/media/HZC8ij1acAAgnGb.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 148,
+      "category": "comparisons",
+      "slug": "repeat-a-fixed-prompt-in-the-first-and-third-generations-c090",
+      "source": "https://x.com/ObsceneSelene/status/2130398114737729857",
+      "author": "https://x.com/ObsceneSelene",
+      "handle": "ObsceneSelene",
+      "preview": "https://pbs.twimg.com/media/HZCxfBka4AAiuIr.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCxfBka4AAiuIr.jpg",
+        "https://pbs.twimg.com/media/HZCxfBmaIAEWBWa.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 149,
+      "category": "comparisons",
+      "slug": "compare-the-same-neon-pixel-art-task-c091",
+      "source": "https://x.com/blueemi99/status/2130383465271177640",
+      "author": "https://x.com/blueemi99",
+      "handle": "blueemi99",
+      "preview": "https://pbs.twimg.com/media/HZCkdcAWgAA6anT.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCkdcAWgAA6anT.jpg",
+        "https://pbs.twimg.com/media/HZCkdbyWEAEidBv.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 150,
+      "category": "comparisons",
+      "slug": "compare-image-models-on-five-difficult-prompts-c096",
+      "source": "https://x.com/leploutos/status/2130361366263329103",
+      "author": "https://x.com/leploutos",
+      "handle": "leploutos",
+      "preview": "https://pbs.twimg.com/media/HZCQTvEWYAA9Y-z.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCQTvEWYAA9Y-z.jpg",
+        "https://pbs.twimg.com/media/HZCQUPbWAAAQQd8.jpg",
+        "https://pbs.twimg.com/media/HZCQU4MWwAAzhZT.jpg",
+        "https://pbs.twimg.com/media/HZCQVcbW4AAKveh.jpg",
+        "https://pbs.twimg.com/media/HZCQV-ZWEAEUNzS.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 151,
+      "category": "comparisons",
+      "slug": "compare-two-image-models-at-4k-and-high-reasoning-c097",
+      "source": "https://x.com/notjazii/status/2130359890904559800",
+      "author": "https://x.com/notjazii",
+      "handle": "notjazii",
+      "preview": "https://pbs.twimg.com/media/HZCM1ECXsAAHkQb.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCM1ECXsAAHkQb.jpg",
+        "https://pbs.twimg.com/media/HZCM3yRWsAAAZ5y.jpg",
+        "https://pbs.twimg.com/media/HZCM4PlXAAAhEGg.jpg",
+        "https://pbs.twimg.com/media/HZCM47JXMAE9TfZ.jpg",
+        "https://pbs.twimg.com/media/HZCTrp4aAAAJy1W.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 152,
+      "category": "comparisons",
+      "slug": "watch-a-100-prompt-image-model-comparison-c098",
+      "source": "https://x.com/devdivygoyal/status/2130350466924167429",
+      "author": "https://x.com/devdivygoyal",
+      "handle": "devdivygoyal",
+      "preview": "assets/previews/c098.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130350368689414144/img/GhrWTOkad0GyUeMG.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130350368689414144/vid/avc1/640x360/uKGwXLaWZOOCeoG4.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 153,
+      "category": "comparisons",
+      "slug": "test-pixel-art-against-the-same-reference-grid-c104",
+      "source": "https://x.com/Angaisb_/status/2130334067002372222",
+      "author": "https://x.com/Angaisb_",
+      "handle": "Angaisb_",
+      "preview": "https://pbs.twimg.com/media/HZB3iuDW4AAyFcn.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZB3iuDW4AAyFcn.jpg",
+        "https://pbs.twimg.com/media/HZB3iuBW4AM8Z2J.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 154,
+      "category": "comparisons",
+      "slug": "give-two-image-models-one-shared-prompt-u022",
+      "source": "https://x.com/jasonugc/status/2130454584988737640",
+      "author": "https://x.com/jasonugc",
+      "handle": "jasonugc",
+      "preview": "https://pbs.twimg.com/media/HZDlFrtbQAAw3-I.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDlFrtbQAAw3-I.jpg",
+        "https://pbs.twimg.com/media/HZDlHVBaYAAWqbI.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 155,
+      "category": "comparisons",
+      "slug": "compare-photorealistic-output-with-local-editing-u024",
+      "source": "https://x.com/xiangning0/status/2130448589558104279",
+      "author": "https://x.com/xiangning0",
+      "handle": "xiangning0",
+      "preview": "https://pbs.twimg.com/media/HZDWTqcbsAAYP0n.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDWTqcbsAAYP0n.jpg",
+        "https://pbs.twimg.com/media/HZDWTqTaIAAbgNe.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 156,
+      "category": "comparisons",
+      "slug": "compare-perceived-texture-across-versions-u055",
+      "source": "https://x.com/VOID_SwimAIART/status/2130417711570432247",
+      "author": "https://x.com/VOID_SwimAIART",
+      "handle": "VOID_SwimAIART",
+      "preview": "https://pbs.twimg.com/media/HZDDnV9aYAAE3EW.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZDDnV9aYAAE3EW.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 157,
+      "category": "comparisons",
+      "slug": "inspect-a-same-prompt-image-pair-u077",
+      "source": "https://x.com/sab8a/status/2130400786631066040",
+      "author": "https://x.com/sab8a",
+      "handle": "sab8a",
+      "preview": "https://pbs.twimg.com/media/HZC0OBnbQAAy9GL.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZC0OBnbQAAy9GL.jpg",
+        "https://pbs.twimg.com/media/HZC0OYuaEAAyEFV.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 158,
+      "category": "comparisons",
+      "slug": "compare-visual-interpretation-of-a-shared-prompt-u079",
+      "source": "https://x.com/gingerpreneur1/status/2130400129177788587",
+      "author": "https://x.com/gingerpreneur1",
+      "handle": "gingerpreneur1",
+      "preview": "https://pbs.twimg.com/media/HZCzWXxWkAAJTS5.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCzWXxWkAAJTS5.jpg",
+        "https://pbs.twimg.com/media/HZCzm8FWYAAbdcF.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 159,
+      "category": "comparisons",
+      "slug": "test-animal-cell-labels-and-spatial-reasoning-u082",
+      "source": "https://x.com/pigeon__s/status/2130397877679833210",
+      "author": "https://x.com/pigeon__s",
+      "handle": "pigeon__s",
+      "preview": "https://pbs.twimg.com/media/HZCxZe_aEAAT6aL.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCxZe_aEAAT6aL.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 160,
+      "category": "comparisons",
+      "slug": "compare-realism-and-colour-tint-u083",
+      "source": "https://x.com/Octoberry/status/2130397464070959228",
+      "author": "https://x.com/Octoberry",
+      "handle": "Octoberry",
+      "preview": "https://pbs.twimg.com/media/HZCxJV5WUAAofDn.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCxJV5WUAAofDn.jpg",
+        "https://pbs.twimg.com/media/HZCxManWUAA-AuP.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 161,
+      "category": "comparisons",
+      "slug": "inspect-photorealism-in-a-two-model-comparison-u108",
+      "source": "https://x.com/NovaXCode/status/2130377846258593982",
+      "author": "https://x.com/NovaXCode",
+      "handle": "NovaXCode",
+      "preview": "https://pbs.twimg.com/media/HZCfSBrakAAB1Mw.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCfSBrakAAB1Mw.jpg",
+        "https://pbs.twimg.com/media/HZCfSoeaMAIKwKz.jpg",
+        "https://pbs.twimg.com/media/HZCfTOHaMAAmkLd.jpg",
+        "https://pbs.twimg.com/media/HZCfT1FbsAAeepg.jpg",
+        "https://pbs.twimg.com/media/HZCfUUWa4AAZHMw.jpg",
+        "https://pbs.twimg.com/media/HZCfUyibgAA-WOu.jpg",
+        "https://pbs.twimg.com/media/HZCfVPLagAAy6re.jpg",
+        "https://pbs.twimg.com/media/HZCfVtBaYAAHEMB.jpg",
+        "https://pbs.twimg.com/media/HZCfWMYbIAEOARH.jpg",
+        "https://pbs.twimg.com/media/HZCfW1pakAA4kFU.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 162,
+      "category": "comparisons",
+      "slug": "test-counting-and-turkish-lettering-in-an-istanbul-scene-u122",
+      "source": "https://x.com/hakki_alkan/status/2130372124871209330",
+      "author": "https://x.com/hakki_alkan",
+      "handle": "hakki_alkan",
+      "preview": "assets/previews/u122.gif",
+      "videos": [
+        {
+          "poster_url": "https://pbs.twimg.com/amplify_video_thumb/2130371530723057664/img/eHpMxNL3pzfcKK0e.jpg",
+          "playable_video_url": "https://video.twimg.com/amplify_video/2130371530723057664/vid/avc1/480x852/qS2csuelL5RPe-AQ.mp4"
+        }
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/HZCeVl2WkAAXUgD.jpg",
+        "https://pbs.twimg.com/media/HZCeVl2XsAA65ua.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 163,
+      "category": "comparisons",
+      "slug": "repeat-a-page-illustration-benchmark-u130",
+      "source": "https://x.com/daromeon/status/2130369663637029190",
+      "author": "https://x.com/daromeon",
+      "handle": "daromeon",
+      "preview": "https://pbs.twimg.com/media/HZCXWP3bwAAJueI.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCXWP3bwAAJueI.jpg",
+        "https://pbs.twimg.com/media/HZCXe1PasAAawia.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 164,
+      "category": "comparisons",
+      "slug": "compare-preferences-on-realism-u144",
+      "source": "https://x.com/ash_twtz/status/2130363511192854981",
+      "author": "https://x.com/ash_twtz",
+      "handle": "ash_twtz",
+      "preview": "https://pbs.twimg.com/media/HZCST6tboAAKcxW.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCST6tboAAKcxW.jpg",
+        "https://pbs.twimg.com/media/HZCSUcHaMAAhSvJ.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 165,
+      "category": "comparisons",
+      "slug": "put-the-new-output-beside-an-earlier-2-1-image-u148",
+      "source": "https://x.com/daveeyyy_/status/2130361503006007743",
+      "author": "https://x.com/daveeyyy_",
+      "handle": "daveeyyy_",
+      "preview": "https://pbs.twimg.com/media/HZCQd8vXkAA7ftL.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCQd8vXkAA7ftL.jpg",
+        "https://pbs.twimg.com/media/HZCQfEKW4AAwcJ5.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 166,
+      "category": "comparisons",
+      "slug": "compare-stylistic-choices-with-one-prompt-u247",
+      "source": "https://x.com/LuminaBench/status/2130346171570814993",
+      "author": "https://x.com/LuminaBench",
+      "handle": "LuminaBench",
+      "preview": "https://pbs.twimg.com/media/HZCBS3cWUAACiGl.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZCBS3cWUAACiGl.jpg",
+        "https://pbs.twimg.com/media/HZCCYgZWUAAsnRs.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 167,
+      "category": "comparisons",
+      "slug": "compare-two-4k-outputs-with-author-labels-u256",
+      "source": "https://x.com/Angaisb_/status/2130343259314504170",
+      "author": "https://x.com/Angaisb_",
+      "handle": "Angaisb_",
+      "preview": "https://pbs.twimg.com/media/HZB_x1SW4AArGY0.png",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZB_x1SW4AArGY0.png",
+        "https://pbs.twimg.com/media/HZB_zs3XsAApxZR.png"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 168,
+      "category": "comparisons",
+      "slug": "inspect-an-8k-upscale-beside-gpt-image-sunburst-u259",
+      "source": "https://x.com/pankajkumar_dev/status/2130341485304504698",
+      "author": "https://x.com/pankajkumar_dev",
+      "handle": "pankajkumar_dev",
+      "preview": "https://pbs.twimg.com/media/HZB92D9aEAAO6Dh.jpg",
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZB92D9aEAAO6Dh.jpg",
+        "https://pbs.twimg.com/media/HZB-QnkaAAMIzaU.jpg"
+      ],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    }
+  ]
+}

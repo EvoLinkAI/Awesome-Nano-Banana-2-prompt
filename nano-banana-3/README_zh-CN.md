@@ -1,30 +1,74 @@
-# Nano Banana 3 提示词与案例画廊
+<div align="center">
 
-[English](README.md) · 简体中文 · [Nano Banana 2 提示词库](../README_zh-CN.md)
+<a href="https://evolink.ai/changelog?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompt-library&amp;utm_content=banner#2026-12-08-nano-banana-3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/banner/nano-banana-3-6ee9b6a285006ada.webp" alt="Nano Banana 3 Prompts &amp; Use Cases" width="760"></a>
 
-从公开的作者原帖查看图像生成、拆层、局部编辑、深度估计与交互制作。每个案例页标明来源、创作者和可用素材。
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](../LICENSE)
+[![Try Nano Banana 3 in Browser](https://img.shields.io/badge/Try_in_Browser-EvoLink-black)](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=badge#playground)
+
+[![🇺🇸 English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-Default_Source-111111)](../README.md)
+[![🇪🇸 Español](https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Espa%C3%B1ol-Ver-ffb703)](../README_es.md)
+[![🇵🇹 Português](https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9_Portugu%C3%AAs-Ver-2a9d8f)](../README_pt.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A1%A8%E7%A4%BA-52b788)](../README_ja.md)
+[![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4ea8de)](../README_ko.md)
+[![🇩🇪 Deutsch](https://img.shields.io/badge/%F0%9F%87%A9%F0%9F%87%AA_Deutsch-Ansehen-f4a261)](../README_de.md)
+[![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7_Fran%C3%A7ais-Voir-e76f51)](../README_fr.md)
+[![🇹🇷 Türkçe](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%B7_T%C3%BCrk%C3%A7e-G%C3%B6r%C3%BCnt%C3%BCle-d62828)](../README_tr.md)
+[![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-8338ec)](../README_zh-TW.md)
+[![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-ef476f)](../README_zh-CN.md)
+[![🇷🇺 Русский](https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-577590)](../README_ru.md)
+
+</div>
+
+<a id="intro"></a>
+
+## 🍌 简介
+
+**浏览 168 个 Nano Banana 3 案例，涵盖图像生成、编辑、设计与模型对比，其中 36 个附有原作者公开的提示词。**
+
+画廊语言：[English](README.md) · [简体中文](README_zh-CN.md)
+
+<a id="overview"></a>
 
 ## 📊 概览
 
 收录 168 个案例，其中 36 个附作者公开的原始模型指令。工作流案例说明了图像模型与其他工具分别负责的步骤。
 
+<a id="quick-start"></a>
+
 ## ⚡ 快速开始
 
-在画廊打开案例详情，对照输入条件和实际结果，再复用有原词的指令。可以在 [Gemini](https://gemini.google.com/) 试用，并在 [Google DeepMind 模型页](https://deepmind.google/models/nano-banana/nano-banana-3/) 查看模型能力。
+打开[Nano Banana 3 试用页](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=gallery_quickstart_try#playground)，粘贴提示词，并按需要添加参考图。
+
+API 示例见[完整快速开始](../README_zh-CN.md#quick-start)。
+
+<a id="news"></a>
+
+## 📰 更新动态
+
+- **December 9, 2026:** 新增 Nano Banana 3 案例画廊，收录 168 个案例，其中 36 个附原始提示词。
+
+<a id="menu"></a>
 
 ## 📑 目录
 
-- [有原始提示词的案例](#prompts) (36)
-- [拆层与可编辑输出](#layers) (25)
-- [局部修改与多轮编辑](#editing) (25)
-- [游戏美术、三维与网页工作流](#spatial) (33)
-- [视觉设计与内容制作](#design) (17)
-- [对照与局限](#comparisons) (32)
-- [相关资料](#related-repositories)
-- [致谢](#acknowledge)
+- [🍌 简介](#intro)
+- [📊 概览](#overview)
+- [⚡ 快速开始](#quick-start)
+- [📰 更新动态](#news)
+- [📑 目录](#menu)
+
+- [✍️ 有原始提示词的案例](#prompts) (36)
+- [🧩 拆层与可编辑输出](#layers) (25)
+- [🛠️ 局部修改与多轮编辑](#editing) (25)
+- [🕹️ 游戏美术、三维与网页工作流](#spatial) (33)
+- [🎨 视觉设计与内容制作](#design) (17)
+- [🧪 对照与局限](#comparisons) (32)
+- [🔗 相关资料](#related-repositories)
+- [🙏 致谢](#acknowledge)
+- [⭐ Star 历史](#star-history)
 
 <a id="prompts"></a>
-## 有原始提示词的案例
+## ✍️ 有原始提示词的案例
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-1"></a><a href="usecases/zh-CN/art-direct-a-macro-product-photograph-c011.md"><img src="https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg" alt="替换品牌或商品，重做广告摄影布景" width="100%"></a><br><a href="https://x.com/AmirMushich/status/2130427864667615647"><b>替换品牌或商品，重做广告摄影布景</b></a><br><sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · <a href="usecases/zh-CN/art-direct-a-macro-product-photograph-c011.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-2"></a><a href="usecases/zh-CN/split-a-character-and-create-replacement-outfits-c013.md"><img src="assets/previews/c013.gif" alt="给同一人物换衣服，保留被遮住的身体轮廓" width="100%"></a><br><a href="https://x.com/notoro_ai/status/2130477526321618957"><b>给同一人物换衣服，保留被遮住的身体轮廓</b></a><br><sub><a href="https://x.com/notoro_ai">@notoro_ai</a> · <a href="usecases/zh-CN/split-a-character-and-create-replacement-outfits-c013.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-3"></a><a href="usecases/zh-CN/extract-pose-depth-clothes-and-background-c017.md"><img src="https://pbs.twimg.com/media/HZDu-OyaAAA0c_l.jpg" alt="从人物图分出姿态、景深和服饰" width="100%"></a><br><a href="https://x.com/riddi0908/status/2130465534869410204"><b>从人物图分出姿态、景深和服饰</b></a><br><sub><a href="https://x.com/riddi0908">@riddi0908</a> · <a href="usecases/zh-CN/extract-pose-depth-clothes-and-background-c017.md">案例详情</a></sub></td></tr>
@@ -42,7 +86,7 @@
 </table>
 
 <a id="layers"></a>
-## 拆层与可编辑输出
+## 🧩 拆层与可编辑输出
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-37"></a><a href="usecases/zh-CN/rig-an-illustration-as-a-live2d-style-avatar-c001.md"><img src="assets/previews/c001.gif" alt="让一张插画里的角色动起来" width="100%"></a><br><a href="https://x.com/de_nier_ai/status/2130450398960091426"><b>让一张插画里的角色动起来</b></a><br><sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · <a href="usecases/zh-CN/rig-an-illustration-as-a-live2d-style-avatar-c001.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-38"></a><a href="usecases/zh-CN/extract-seventeen-character-layers-in-two-requests-c003.md"><img src="assets/previews/c003.gif" alt="把一个角色拆成 17 层要多少钱？" width="100%"></a><br><a href="https://x.com/rickye55/status/2130463088210047455"><b>把一个角色拆成 17 层要多少钱？</b></a><br><sub><a href="https://x.com/rickye55">@rickye55</a> · <a href="usecases/zh-CN/extract-seventeen-character-layers-in-two-requests-c003.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-39"></a><a href="usecases/zh-CN/export-editable-svg-text-and-effects-c006.md"><img src="assets/previews/c006.gif" alt="导出文字和效果仍可编辑的 SVG" width="100%"></a><br><a href="https://x.com/cobley_ben/status/2130371720196321429"><b>导出文字和效果仍可编辑的 SVG</b></a><br><sub><a href="https://x.com/cobley_ben">@cobley_ben</a> · <a href="usecases/zh-CN/export-editable-svg-text-and-effects-c006.md">案例详情</a></sub></td></tr>
@@ -57,7 +101,7 @@
 </table>
 
 <a id="editing"></a>
-## 局部修改与多轮编辑
+## 🛠️ 局部修改与多轮编辑
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-62"></a><a href="usecases/zh-CN/edit-audio-indirectly-through-a-spectrogram-c007.md"><img src="assets/previews/c007.gif" alt="把音频转成频谱图交给图像模型编辑" width="100%"></a><br><a href="https://x.com/rikard_io/status/2130413584966365362"><b>把音频转成频谱图交给图像模型编辑</b></a><br><sub><a href="https://x.com/rikard_io">@rikard_io</a> · <a href="usecases/zh-CN/edit-audio-indirectly-through-a-spectrogram-c007.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-63"></a><a href="usecases/zh-CN/compare-fifty-consecutive-edits-against-nano-banana-2-1-c043.md"><img src="assets/previews/c043.gif" alt="把上一次输出作为输入，连续编辑 50 次" width="100%"></a><br><a href="https://x.com/alecwilcock/status/2130426007827980574"><b>把上一次输出作为输入，连续编辑 50 次</b></a><br><sub><a href="https://x.com/alecwilcock">@alecwilcock</a> · <a href="usecases/zh-CN/compare-fifty-consecutive-edits-against-nano-banana-2-1-c043.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-64"></a><a href="usecases/zh-CN/inspect-a-targeted-change-on-a-chart-c044.md"><img src="https://pbs.twimg.com/media/HZCWgZyXMAAx9ek.jpg" alt="改图表时，指定区域之外会不会变？" width="100%"></a><br><a href="https://x.com/AdamHoltererer/status/2130368112289632351"><b>改图表时，指定区域之外会不会变？</b></a><br><sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · <a href="usecases/zh-CN/inspect-a-targeted-change-on-a-chart-c044.md">案例详情</a></sub></td></tr>
@@ -72,7 +116,7 @@
 </table>
 
 <a id="spatial"></a>
-## 游戏美术、三维与网页工作流
+## 🕹️ 游戏美术、三维与网页工作流
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-87"></a><a href="usecases/zh-CN/relight-a-single-image-scene-in-the-browser-c002.md"><img src="assets/previews/c002.gif" alt="单图变成可重打光的场景，再加入彩弹与发光球" width="100%"></a><br><a href="https://x.com/xikhar/status/2130402094209499223"><b>单图变成可重打光的场景，再加入彩弹与发光球</b></a><br><sub><a href="https://x.com/xikhar">@xikhar</a> · <a href="usecases/zh-CN/relight-a-single-image-scene-in-the-browser-c002.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-88"></a><a href="usecases/zh-CN/build-a-transparent-sprite-tool-from-a-reference-image-c005.md"><img src="assets/previews/c005.gif" alt="从参考图制作透明游戏精灵" width="100%"></a><br><a href="https://x.com/fofrAI/status/2130387363301879969"><b>从参考图制作透明游戏精灵</b></a><br><sub><a href="https://x.com/fofrAI">@fofrAI</a> · <a href="usecases/zh-CN/build-a-transparent-sprite-tool-from-a-reference-image-c005.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-89"></a><a href="usecases/zh-CN/draw-a-pixel-art-cat-over-a-skeleton-rig-c008.md"><img src="assets/previews/c008.gif" alt="从骨架草图生成像素猫" width="100%"></a><br><a href="https://x.com/gtanczyk/status/2130382657250886054"><b>从骨架草图生成像素猫</b></a><br><sub><a href="https://x.com/gtanczyk">@gtanczyk</a> · <a href="usecases/zh-CN/draw-a-pixel-art-cat-over-a-skeleton-rig-c008.md">案例详情</a></sub></td></tr>
@@ -89,7 +133,7 @@
 </table>
 
 <a id="design"></a>
-## 视觉设计与内容制作
+## 🎨 视觉设计与内容制作
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-120"></a><a href="usecases/zh-CN/direct-a-new-year-photo-shoot-in-figma-weave-c009.md"><img src="assets/previews/c009.gif" alt="用 Figma Weave 完成新年主题拍摄" width="100%"></a><br><a href="https://x.com/gizakdag/status/2130371543054049599"><b>用 Figma Weave 完成新年主题拍摄</b></a><br><sub><a href="https://x.com/gizakdag">@gizakdag</a> · <a href="usecases/zh-CN/direct-a-new-year-photo-shoot-in-figma-weave-c009.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-121"></a><a href="usecases/zh-CN/test-dense-typography-in-an-explanatory-graphic-c065.md"><img src="https://pbs.twimg.com/media/HZDbv19aIAAqc9X.jpg" alt="用密集文字测试说明图排版" width="100%"></a><br><a href="https://x.com/Majin_AppSheet/status/2130444242925617457"><b>用密集文字测试说明图排版</b></a><br><sub><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · <a href="usecases/zh-CN/test-dense-typography-in-an-explanatory-graphic-c065.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-122"></a><a href="usecases/zh-CN/create-consistent-line-stickers-across-follow-up-edits-c066.md"><img src="https://pbs.twimg.com/media/HZDSjLxb0AAZkRA.jpg" alt="同一套角色连续制作 LINE 贴纸" width="100%"></a><br><a href="https://x.com/tetumemo/status/2130434653433802875"><b>同一套角色连续制作 LINE 贴纸</b></a><br><sub><a href="https://x.com/tetumemo">@tetumemo</a> · <a href="usecases/zh-CN/create-consistent-line-stickers-across-follow-up-edits-c066.md">案例详情</a></sub></td></tr>
@@ -101,7 +145,7 @@
 </table>
 
 <a id="comparisons"></a>
-## 对照与局限
+## 🧪 对照与局限
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-137"></a><a href="usecases/zh-CN/check-a-rubiks-cube-reflection-c004.md"><img src="https://pbs.twimg.com/media/HZCwBMrXQAAsOrD.jpg" alt="魔方的镜中倒影能否成立？" width="100%"></a><br><a href="https://x.com/AcerFur/status/2130396217389859326"><b>魔方的镜中倒影能否成立？</b></a><br><sub><a href="https://x.com/AcerFur">@AcerFur</a> · <a href="usecases/zh-CN/check-a-rubiks-cube-reflection-c004.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-138"></a><a href="usecases/zh-CN/solve-the-same-maze-in-two-image-models-c010.md"><img src="https://pbs.twimg.com/media/HZCMzwcW4AAKpMd.png" alt="给两个模型同一张未解迷宫" width="100%"></a><br><a href="https://x.com/ishuagra02/status/2130358937799082340"><b>给两个模型同一张未解迷宫</b></a><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · <a href="usecases/zh-CN/solve-the-same-maze-in-two-image-models-c010.md">案例详情</a></sub></td><td width="33%" valign="top"><a id="case-139"></a><a href="usecases/zh-CN/compare-portrait-details-across-two-image-models-c012.md"><img src="https://pbs.twimg.com/media/HZEJOxIbAAEuB9s.jpg" alt="人像对比：眼镜、腕表和衣料能还原多少？" width="100%"></a><br><a href="https://x.com/masahirochaen/status/2130494258587328866"><b>人像对比：眼镜、腕表和衣料能还原多少？</b></a><br><sub><a href="https://x.com/masahirochaen">@masahirochaen</a> · <a href="usecases/zh-CN/compare-portrait-details-across-two-image-models-c012.md">案例详情</a></sub></td></tr>
@@ -118,11 +162,19 @@
 </table>
 
 <a id="related-repositories"></a>
-## 相关资料
+## 🔗 相关资料
 
 - [Nano Banana 2 提示词库](../README_zh-CN.md)
 
 <a id="acknowledge"></a>
-## 致谢
+## 🙏 致谢
 
 [@AmirMushich](https://x.com/AmirMushich), [@notoro_ai](https://x.com/notoro_ai), [@riddi0908](https://x.com/riddi0908), [@tetumemo](https://x.com/tetumemo), [@fofrAI](https://x.com/fofrAI), [@venturetwins](https://x.com/venturetwins), [@xulijian1994](https://x.com/xulijian1994), [@wanxubo](https://x.com/wanxubo), [@ZondarkAI](https://x.com/ZondarkAI), [@simonecanciello](https://x.com/simonecanciello), [@Just_sharon7](https://x.com/Just_sharon7), [@DavidRunsAds](https://x.com/DavidRunsAds), [@Angaisb_](https://x.com/Angaisb_), [@ozansihay](https://x.com/ozansihay), [@Inmerson](https://x.com/Inmerson), [@m4lkxx](https://x.com/m4lkxx), [@Picsart](https://x.com/Picsart), [@blueemi99](https://x.com/blueemi99), [@sulfursz](https://x.com/sulfursz), [@maxxmalist](https://x.com/maxxmalist), [@Octoberry](https://x.com/Octoberry), [@katedeyneka](https://x.com/katedeyneka), [@ximanuki](https://x.com/ximanuki), [@Bhavani_00007](https://x.com/Bhavani_00007), [@RezAIT00](https://x.com/RezAIT00), [@SahilPanhotra](https://x.com/SahilPanhotra), [@nmatares](https://x.com/nmatares), [@chetaslua](https://x.com/chetaslua), [@de_nier_ai](https://x.com/de_nier_ai), [@rickye55](https://x.com/rickye55), [@cobley_ben](https://x.com/cobley_ben), [@Majin_AppSheet](https://x.com/Majin_AppSheet), [@GianMattya](https://x.com/GianMattya), [@nemumusitocha](https://x.com/nemumusitocha), [@grmchn4ai](https://x.com/grmchn4ai), [@npressoworks](https://x.com/npressoworks), [@88probs](https://x.com/88probs), [@yugen_matuni](https://x.com/yugen_matuni), [@vexsrol](https://x.com/vexsrol), [@onofumi_AI](https://x.com/onofumi_AI), [@gizakdag](https://x.com/gizakdag), [@nikhilbhima](https://x.com/nikhilbhima), [@kristofcreative](https://x.com/kristofcreative), [@midori_tatsuta](https://x.com/midori_tatsuta), [@lloydhightower](https://x.com/lloydhightower), [@ai_for_success](https://x.com/ai_for_success), [@timourxyz](https://x.com/timourxyz), [@TheMattBerman](https://x.com/TheMattBerman), [@icreatelife](https://x.com/icreatelife), [@AI_masaou](https://x.com/AI_masaou), [@kazuya_bros](https://x.com/kazuya_bros), [@DynamicWebPaige](https://x.com/DynamicWebPaige), [@rikard_io](https://x.com/rikard_io), [@alecwilcock](https://x.com/alecwilcock), [@AdamHoltererer](https://x.com/AdamHoltererer), [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru), [@guilippert_v4](https://x.com/guilippert_v4), [@DatBo0i_](https://x.com/DatBo0i_), [@studiomasakaki](https://x.com/studiomasakaki), [@alexmichael](https://x.com/alexmichael), [@cfryant](https://x.com/cfryant), [@kimmonismus](https://x.com/kimmonismus), [@iriomote_ai](https://x.com/iriomote_ai), [@ctgptlb](https://x.com/ctgptlb), [@juliencdt](https://x.com/juliencdt), [@egeberkina](https://x.com/egeberkina), [@Intelligence_ai](https://x.com/Intelligence_ai), [@direkturcrypto](https://x.com/direkturcrypto), [@jasp](https://x.com/jasp), [@crlaze](https://x.com/crlaze), [@thtbee_](https://x.com/thtbee_), [@FlowbyGoogle](https://x.com/FlowbyGoogle), [@rpnickson](https://x.com/rpnickson), [@studio_yebisu](https://x.com/studio_yebisu), [@xikhar](https://x.com/xikhar), [@gtanczyk](https://x.com/gtanczyk), [@henrik_gombos](https://x.com/henrik_gombos), [@Ben__Springer](https://x.com/Ben__Springer), [@OdinLovis](https://x.com/OdinLovis), [@nateherk](https://x.com/nateherk), [@Layton_Gott](https://x.com/Layton_Gott), [@genevieve__h](https://x.com/genevieve__h), [@boringmarketer](https://x.com/boringmarketer), [@dextune](https://x.com/dextune), [@SnooptyX](https://x.com/SnooptyX), [@NathanielRedmon](https://x.com/NathanielRedmon), [@sunset_evm](https://x.com/sunset_evm), [@WrongNebula](https://x.com/WrongNebula), [@LyalinDotCom](https://x.com/LyalinDotCom), [@Voxyz_ai](https://x.com/Voxyz_ai), [@nayuengin](https://x.com/nayuengin), [@photonstorm](https://x.com/photonstorm), [@viktoroddy](https://x.com/viktoroddy), [@kevinhou22](https://x.com/kevinhou22), [@aisdk](https://x.com/aisdk), [@ComfyUI](https://x.com/ComfyUI), [@woleswoosh](https://x.com/woleswoosh), [@vgabeur](https://x.com/vgabeur), [@googledevs](https://x.com/googledevs), [@joshwoodward](https://x.com/joshwoodward), [@alvarombt](https://x.com/alvarombt), [@azed_ai](https://x.com/azed_ai), [@ayaboch](https://x.com/ayaboch), [@dingchilling](https://x.com/dingchilling), [@AnikaCodes](https://x.com/AnikaCodes), [@mushi_mushi_ex](https://x.com/mushi_mushi_ex), [@jerrod_lew](https://x.com/jerrod_lew), [@orcdev](https://x.com/orcdev), [@thebuggeddev](https://x.com/thebuggeddev), [@Gemini_Notebook](https://x.com/Gemini_Notebook), [@figmaweave](https://x.com/figmaweave), [@AcerFur](https://x.com/AcerFur), [@ishuagra02](https://x.com/ishuagra02), [@masahirochaen](https://x.com/masahirochaen), [@skalskip92](https://x.com/skalskip92), [@relferreira](https://x.com/relferreira), [@amjustadam](https://x.com/amjustadam), [@funifuni365](https://x.com/funifuni365), [@dokken92047824](https://x.com/dokken92047824), [@rhedak1](https://x.com/rhedak1), [@tsukiakari_girl](https://x.com/tsukiakari_girl), [@barz076](https://x.com/barz076), [@ObsceneSelene](https://x.com/ObsceneSelene), [@leploutos](https://x.com/leploutos), [@notjazii](https://x.com/notjazii), [@devdivygoyal](https://x.com/devdivygoyal), [@jasonugc](https://x.com/jasonugc), [@xiangning0](https://x.com/xiangning0), [@VOID_SwimAIART](https://x.com/VOID_SwimAIART), [@sab8a](https://x.com/sab8a), [@gingerpreneur1](https://x.com/gingerpreneur1), [@pigeon__s](https://x.com/pigeon__s), [@NovaXCode](https://x.com/NovaXCode), [@hakki_alkan](https://x.com/hakki_alkan), [@daromeon](https://x.com/daromeon), [@ash_twtz](https://x.com/ash_twtz), [@daveeyyy_](https://x.com/daveeyyy_), [@LuminaBench](https://x.com/LuminaBench), [@pankajkumar_dev](https://x.com/pankajkumar_dev)
+
+如有署名需要更正，请在 Issue 中附上原始来源。
+
+<a id="star-history"></a>
+
+## ⭐ Star 历史
+
+[![Star History](https://api.star-history.com/svg?repos=EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&type=Date)](https://www.star-history.com/#EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&Date)

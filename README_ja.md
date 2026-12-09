@@ -1,25 +1,89 @@
-# Nano Banana 2 プロンプト集 🍌
+<div align="center">
 
-> Nano Banana 3 · [プロンプトと活用事例（英語）](nano-banana-3/README.md)
+<a href="https://evolink.ai/changelog?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-nano-banana-3-prompt-library&amp;utm_content=banner#2026-12-08-nano-banana-3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/banner/nano-banana-3-6ee9b6a285006ada.webp" alt="Nano Banana 3 Prompts &amp; Use Cases" width="760"></a>
 
-[English](README.md) | [简体中文](README_zh-CN.md) | [繁體中文](README_zh-TW.md) | [Español](README_es.md) | [Português](README_pt.md) | 日本語 | [한국어](README_ko.md) | [Français](README_fr.md) | [Deutsch](README_de.md) | [Türkçe](README_tr.md) | [Русский](README_ru.md)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+[![Try Nano Banana 3 in Browser](https://img.shields.io/badge/Try_in_Browser-EvoLink-black)](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=badge#playground)
+
+[![🇺🇸 English](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%B8_English-Default_Source-111111)](README.md)
+[![🇪🇸 Español](https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8_Espa%C3%B1ol-Ver-ffb703)](README_es.md)
+[![🇵🇹 Português](https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9_Portugu%C3%AAs-Ver-2a9d8f)](README_pt.md)
+[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A1%A8%E7%A4%BA-52b788)](README_ja.md)
+[![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4ea8de)](README_ko.md)
+[![🇩🇪 Deutsch](https://img.shields.io/badge/%F0%9F%87%A9%F0%9F%87%AA_Deutsch-Ansehen-f4a261)](README_de.md)
+[![🇫🇷 Français](https://img.shields.io/badge/%F0%9F%87%AB%F0%9F%87%B7_Fran%C3%A7ais-Voir-e76f51)](README_fr.md)
+[![🇹🇷 Türkçe](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%B7_T%C3%BCrk%C3%A7e-G%C3%B6r%C3%BCnt%C3%BCle-d62828)](README_tr.md)
+[![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-8338ec)](README_zh-TW.md)
+[![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-ef476f)](README_zh-CN.md)
+[![🇷🇺 Русский](https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-577590)](README_ru.md)
+
+</div>
+
+<a id="intro"></a>
 
 ## 🍌 概要
 
-商品撮影、人物写真、画像編集などに使える Nano Banana 2 コレクションのプロンプトを96件収録しています。プロンプトは原文のまま掲載しています。
+**Nano Banana 3 ギャラリーでは、公開時のプロンプトと実際の制作ワークフローを紹介しています。**このリポジトリには、Nano Banana 2 コレクションのプロンプト96件も原文のまま収録しています。
+
+[ギャラリーを見る](nano-banana-3/README.md)
 
 <a id="quick-start"></a>
 
-## 🚀 クイックスタート
+## ⚡ クイックスタート
 
-下のプロンプトをコピーして [EvoLink の Nano Banana 2](https://evolink.ai/nano-banana-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-2-prompt&utm_content=quickstart_model) を開き、指定があれば参照画像を追加してください。
+[Nano Banana 3 プレイグラウンド](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground)を開いてプロンプトを貼り付け、必要に応じて参照画像を追加します。
+
+API を使う場合は、[EvoLink API キーを作成](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys)し、環境変数 `EVOLINK_API_KEY` として設定してから、最初の画像生成タスクを送信します。
+
+```bash
+(
+set -o pipefail
+: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
+task_id=$(
+  curl --fail-with-body --silent --show-error --request POST \
+    'https://api.evolink.ai/v1/images/generations' \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
+    --header 'Content-Type: application/json' \
+    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
+    jq --exit-status --raw-output '.id'
+) || exit 1
+
+for attempt in $(seq 1 60); do
+  task=$(curl --fail-with-body --silent --show-error --request GET \
+    "https://api.evolink.ai/v1/tasks/${task_id}" \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
+  case $(printf '%s' "$task" | jq --raw-output '.status') in
+    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
+    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
+  esac
+  sleep 3
+done
+printf 'Task still pending: %s\n' "$task_id" >&2
+exit 1
+)
+```
+
+スクリプトはタスクが完了するまで状態を確認します。返された画像 URL は早めに保存してください。
+
+<a id="news"></a>
+
+## 📰 更新情報
+
+- **December 9, 2026:** 元のプロンプト付き36件を含む、168件の活用事例を収録した Nano Banana 3 ギャラリーを追加しました。
+
+<a id="menu"></a>
 
 ## 📑 目次
 
-- [商品撮影](#category-1)
+- [🍌 概要](#intro)
+- [⚡ クイックスタート](#quick-start)
+- [📰 更新情報](#news)
+- [📑 目次](#menu)
+- [🎬 Nano Banana 3 ギャラリー](#nano-banana-3-gallery)
+- [📸 Nano Banana 2 · 商品撮影](#category-1)
   - [ケース 1: オレンジジュースの商品写真](#prompt-case-1)
   - [ケース 2: 高級品の商品撮影](#prompt-case-2)
-- [フォトリアル・ポートレート](#category-2)
+- [👤 Nano Banana 2 · フォトリアル・ポートレート](#category-2)
   - [ケース 3: まん丸でかわいい動物](#prompt-case-3)
   - [ケース 4: ニードルフェルトのミニチュア](#prompt-case-4)
   - [ケース 5: 街角の自然なポートレート](#prompt-case-5)
@@ -28,7 +92,7 @@
   - [ケース 8: 男性とライオンの絆を描く肖像](#prompt-case-8)
   - [ケース 9: 柔らかな光の自撮り鏡写真](#prompt-case-9)
   - [ケース 10: モスクで祈る親子](#prompt-case-10)
-- [ストリート・ドキュメンタリー](#category-3)
+- [🏙️ Nano Banana 2 · ストリート・ドキュメンタリー](#category-3)
   - [ケース 11: 都市を走る自転車のモノクロ写真](#prompt-case-11)
   - [ケース 12: 疾走する白馬](#prompt-case-12)
   - [ケース 13: ミニマルなオレンジ色の壁](#prompt-case-13)
@@ -37,22 +101,22 @@
   - [ケース 16: 薄暮のバスケットボールコート](#prompt-case-16)
   - [ケース 17: ヴィンテージ風の室内ポートレート](#prompt-case-17)
   - [ケース 18: iPhone の鏡越し自撮り](#prompt-case-18)
-- [パノラマ・風景](#category-4)
+- [🏞️ Nano Banana 2 · パノラマ・風景](#category-4)
   - [ケース 19: 火星探査車のパノラマ](#prompt-case-19)
   - [ケース 20: バルコニーからの川の眺め](#prompt-case-20)
   - [ケース 21: ジャングルの小屋と夕焼けのパノラマ](#prompt-case-21)
   - [ケース 22: エンケラドスの氷上パノラマ](#prompt-case-22)
   - [ケース 23: 夜明けのユキヒョウ](#prompt-case-23)
-- [3D・ジオラマ](#category-5)
+- [🧊 Nano Banana 2 · 3D・ジオラマ](#category-5)
   - [ケース 24: 超写実的な都市のジオラマ](#prompt-case-24)
   - [ケース 25: 上海・外灘の等角投影](#prompt-case-25)
   - [ケース 26: バイオハザード風ガラスキューブ](#prompt-case-26)
-- [創作・アート](#category-6)
+- [🎨 Nano Banana 2 · 創作・アート](#category-6)
   - [ケース 27: トゥルリティス灯台のスケッチ](#prompt-case-27)
   - [ケース 28: レコード店のフラッシュスナップ](#prompt-case-28)
   - [ケース 29: ジブリ風マルゲリータのレシピ図解](#prompt-case-29)
   - [ケース 30: 映画風ファッションポートレート（スペイン語）](#prompt-case-30)
-- [ファッション・ライフスタイル](#category-7)
+- [👗 Nano Banana 2 · ファッション・ライフスタイル](#category-7)
   - [ケース 31: 超写実的な群像の構図](#prompt-case-31)
   - [ケース 32: 2000年代の鏡越し自撮り](#prompt-case-32)
   - [ケース 33: ヴィクトリアズ・シークレット風撮影](#prompt-case-33)
@@ -64,7 +128,7 @@
   - [ケース 39: コンパクトカメラの液晶表示](#prompt-case-39)
   - [ケース 40: 雑誌表紙のポートレート](#prompt-case-40)
   - [ケース 41: 雪の中で子犬と撮るポートレート](#prompt-case-41)
-- [文字・タイポグラフィ](#category-8)
+- [🔤 Nano Banana 2 · 文字・タイポグラフィ](#category-8)
   - [ケース 42: スター・ウォーズ版『ウォーリーをさがせ！』](#prompt-case-42)
   - [ケース 43: 年月を重ねた姿](#prompt-case-43)
   - [ケース 44: 入れ子状のイメージ](#prompt-case-44)
@@ -85,7 +149,7 @@
   - [ケース 59: クリスマス飾りの3Dキャラクター](#prompt-case-59)
   - [ケース 60: アイロンでしわを伸ばす](#prompt-case-60)
   - [ケース 61: 完全な等角投影に見える写真](#prompt-case-61)
-- [写真編集・修復](#category-9)
+- [🛠️ Nano Banana 2 · 写真編集・修復](#category-9)
   - [ケース 62: ショーウィンドウに映る漫画風の姿](#prompt-case-62)
   - [ケース 63: 街中の3D LEDディスプレイ](#prompt-case-63)
   - [ケース 64: 自然な写真の範囲拡張](#prompt-case-64)
@@ -94,7 +158,7 @@
   - [ケース 67: 概念を可視化するインフォグラフィック](#prompt-case-67)
   - [ケース 68: 子どものクレヨン旅行日記](#prompt-case-68)
   - [ケース 69: 財務サンキー図](#prompt-case-69)
-- [EC・マーケティング](#category-10)
+- [🛍️ Nano Banana 2 · EC・マーケティング](#category-10)
   - [ケース 70: モデルのバーチャル試着](#prompt-case-70)
   - [ケース 71: プロ向けの商品写真](#prompt-case-71)
   - [ケース 72: ちびキャラ風の3Dブランドショップ](#prompt-case-72)
@@ -122,35 +186,51 @@
   - [ケース 94: 超広角とスマートフォン画面の編集](#prompt-case-94)
   - [ケース 95: 超写実的なアニメ風ポートレート](#prompt-case-95)
   - [ケース 96: 黒板に描いたアニメのチョーク画（別案）](#prompt-case-96)
+- [📚 参考資料](#resources)
+- [🤝 コントリビュート](#contributing)
+- [🔗 関連リポジトリ](#related-repositories)
+- [📄 ライセンス](#license)
+- [🙏 謝辞](#acknowledge)
+- [⭐ スター履歴](#star-history)
+
+<a id="nano-banana-3-gallery"></a>
+
+## 🎬 Nano Banana 3 ギャラリー
+
+画像生成、編集、デザイン、モデル比較を含む Nano Banana 3 の活用事例168件を閲覧できます。そのうち36件には元のプロンプトが付いています。
+
+[ギャラリーを見る](nano-banana-3/README.md)
+
+以下の事例は Nano Banana 2 コレクションに収録されていたものです。
 
 <a id="category-1"></a>
 
-## 1. 商品撮影
+## 📸 Nano Banana 2 · 商品撮影
 
 <a id="prompt-case-1"></a>
 ### ケース 1: [オレンジジュースの商品写真](https://x.com/kane_120/status/2027298049211367884) (投稿者 [@kane_120](https://x.com/kane_120))
 
 *綿密な色合わせとスタジオ照明で仕上げる単色調の商品写真。*
 
-| 出力 |
-| :--- |
-| <img alt="オレンジジュースの商品写真" width="400" src="https://pbs.twimg.com/media/HCJo0_IXMAEl4-W.jpg" /> |
+<img alt="オレンジジュースの商品写真" width="400" src="https://pbs.twimg.com/media/HCJo0_IXMAEl4-W.jpg" />
 
 **プロンプト:**
+
 ```
 A photorealistic product shot of a person holding a slim, light orange can of kane orange juice. The person is wearing a dark orange, fuzzy fleece zip-up hoodie patterned with light orange four-leaf clovers. Both hands are holding the can centrally in front of their torso, displaying perfectly manicured nails painted in a glossy orange polish. The can features an illustration of a sliced orange with green leaves. The background is a solid, moody dark orange, creating a striking monochromatic orange aesthetic. Soft, professional studio lighting, highly detailed.
 ```
+
+---
 
 <a id="prompt-case-2"></a>
 ### ケース 2: [高級品の商品撮影](https://x.com/AmirMushich/status/1974767431714304456) (投稿者 [@AmirMushich](https://x.com/AmirMushich))
 
 *花と上品な照明を添え、暗い水面に商品を浮かべた高級感のある写真。*
 
-| 出力 |
-| :--- |
-| <img alt="高級品の商品撮影" width="400" src="https://pbs.twimg.com/media/G2fIgYqWMAA2e_P?format=jpg&name=large" /> |
+<img alt="高級品の商品撮影" width="400" src="https://pbs.twimg.com/media/G2fIgYqWMAA2e_P?format=jpg&name=large" />
 
 **プロンプト:**
+
 ```
 Product:
 [BRAND] [PRODUCT NAME] - [bottle shape], [label description], [liquid color]
@@ -165,34 +245,42 @@ Mood & Style:
 "fresh and clean"], high-end commercial photography, [camera angle], shallow depth of field with soft bokeh background
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="category-2"></a>
 
-## 2. フォトリアル・ポートレート
+## 👤 Nano Banana 2 · フォトリアル・ポートレート
 
 <a id="prompt-case-3"></a>
 ### ケース 3: [まん丸でかわいい動物](https://x.com/NanoBanana/status/2027298143134478451) (投稿者 [@NanoBanana](https://x.com/NanoBanana))
 
 *どんな動物も、大きな目のかわいい球体キャラクターに変身させる。*
 
-| 出力 |
-| :--- |
-| <img alt="まん丸でかわいい動物" width="400" src="https://pbs.twimg.com/media/HCJoZvHW0AAGMHB.jpg" /> |
+<img alt="まん丸でかわいい動物" width="400" src="https://pbs.twimg.com/media/HCJoZvHW0AAGMHB.jpg" />
 
 **プロンプト:**
+
 ```
 Make a photo of a cute ball-shaped version of a [animal], with big adorable over-sized eyes, it has no head, instead its face is part of the ball, its head and body are one. They are in their usual habitat. Must be almost spherical and cartoonishly cute. Its eyes are looking up in the most adorable cheeky fashion.
 ```
+
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
 
 <a id="prompt-case-4"></a>
 ### ケース 4: [ニードルフェルトのミニチュア](https://x.com/firatbilal/status/2027298605216739483) (投稿者 [@firatbilal](https://x.com/firatbilal))
 
 *手作りの羊毛フェルトのミニチュアキャラクターを作る構造化 JSON プロンプト。*
 
-| 出力 |
-| :--- |
-| <img alt="ニードルフェルトのミニチュア" width="400" src="https://pbs.twimg.com/media/HCJovThXkAAHgvH.jpg" /> |
+<img alt="ニードルフェルトのミニチュア" width="400" src="https://pbs.twimg.com/media/HCJovThXkAAHgvH.jpg" />
 
 **プロンプト:**
+
 ```
 {
   "target_style": "Handcrafted needle-felted wool miniature",
@@ -217,61 +305,70 @@ Make a photo of a cute ball-shaped version of a [animal], with big adorable over
 }
 ```
 
+---
+
 <a id="prompt-case-5"></a>
 ### ケース 5: [街角の自然なポートレート](https://x.com/babymemexx/status/2027299162148983166) (投稿者 [@babymemexx](https://x.com/babymemexx/status/2027299162148983166))
 
 *ドキュメンタリー調の構図と自然光で撮る写実的なスナップポートレート。*
 
-| 出力 |
-| :--- |
-| <img alt="街角の自然なポートレート" width="400" src="https://pbs.twimg.com/media/HCHgy0AbQAAsQGO.jpg" /> |
+<img alt="街角の自然なポートレート" width="400" src="https://pbs.twimg.com/media/HCHgy0AbQAAsQGO.jpg" />
 
 **プロンプト:**
+
 ```
 Photorealistic candid street photography portrait of an elderly woman, expressive eyes looking directly at the camera, covering her mouth and nose with a tissue. She stands on a sun drenched coastal promenade with a wide angle lens distortion. Sharp foreground detail on her textured skin, windswept short blonde hair, and gold rings on her fingers, with a subtle zebra-patterned strap visible. A slightly blurred crowd of people walks behind her, creating a sense of spontaneous urban movement. Natural daylight illuminates her with cool sky tones contrasting with warm skin tones, at f/4, ISO 320. The composition captures raw emotional realism, an intimate human moment in a gritty documentary style, shot with a 28mm lens. Masterpiece candid composition with high clarity and natural color grading.
 ```
+
+---
 
 <a id="prompt-case-6"></a>
 ### ケース 6: [ドット絵のゲーム敵キャラクター](https://x.com/ProperPrompter/status/2027131849643028921) (投稿者 [@ProperPrompter](https://x.com/ProperPrompter))
 
 *ファンタジーアクション RPG 向けに描き込んだドット絵のキャラクターデザイン。*
 
-| 出力 |
-| :--- |
-| <img alt="ドット絵のゲーム敵キャラクター" width="400" src="https://pbs.twimg.com/media/HCHRq-la8AAijWu.jpg" /> |
+<img alt="ドット絵のゲーム敵キャラクター" width="400" src="https://pbs.twimg.com/media/HCHRq-la8AAijWu.jpg" />
 
 **プロンプト:**
+
 ```
 create a highly-detailed pixel art top-down view directly front facing view of a complex evil dual banana-wielding monkey designed enemy for a fantasy arpg game, isolated on a plain white background
 ```
+
+---
 
 <a id="prompt-case-7"></a>
 ### ケース 7: [超写実的な2色照明ポートレート](https://x.com/ChillaiKalan__/status/2027193329692356909) (投稿者 [@ChillaiKalan__](https://x.com/ChillaiKalan__))
 
 *コントラストの強い2色のスタジオ照明で、広告向けのファッション写真を演出する。*
 
-| 出力 |
-| :--- |
-| <img alt="超写実的な2色照明ポートレート" width="400" src="https://pbs.twimg.com/media/HCIJljHbgAEYjwF.jpg" /> |
+<img alt="超写実的な2色照明ポートレート" width="400" src="https://pbs.twimg.com/media/HCIJljHbgAEYjwF.jpg" />
 
 **プロンプト:**
+
 ```
 Hyper-realistic, cinematic portrait of a stylish person in a cool side-profile pose, looking back over their shoulder. One hand is raised, gripping the lapel near the chest. The image features dramatic, dual-tone studio lighting: an intense blue rim light outlining the back and arm, contrasting with a red edge light highlighting the face and sunglasses. The background is pitch black, creating high contrast. The style is commercial fashion photography with 8K resolution.
 ```
+
+---
 
 <a id="prompt-case-8"></a>
 ### ケース 8: [男性とライオンの絆を描く肖像](https://x.com/iamrealsnow/status/2027193518708662672) (投稿者 [@iamrealsnow](https://x.com/iamrealsnow))
 
 *男性とライオンの深い絆を、荒々しく写実的な肖像で描く。*
 
-| 出力 |
-| :--- |
-| <img alt="男性とライオンの絆を描く肖像" width="400" src="https://pbs.twimg.com/media/HCIJwJebkAAbsi4.jpg" /> |
+<img alt="男性とライオンの絆を描く肖像" width="400" src="https://pbs.twimg.com/media/HCIJwJebkAAbsi4.jpg" />
 
 **プロンプト:**
+
 ```
 A gritty, intense portrait of a man, a friend of real lion, captured in a raw, hyper-realistic style. The background is a textured, neutral concrete wall, keeping the environment simple and industrial. Lighting is soft and diffuse, provided by a large octagon softbox, mimicking overcast daylight. The camera is a Canon EOS R5 with an 85mm f/1.2 lens. The subject, with the [face from reference image], is forehead-to-forehead with the lion, displaying a deep bond. He wears a distressed leather motorcycle jacket and a white t-shirt, embracing a classic rebel aesthetic. The 8K image captures the pores on his skin and the coarse individual hairs of the lion's mane. The HDR aesthetic ensures vibrant colors and deep shadows, making the image feel three-dimensional and alive.
 ```
+
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
 
 <a id="prompt-case-9"></a>
 ### ケース 9: [柔らかな光の自撮り鏡写真](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-9) (投稿者 [@Zainabfat2728](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-9))
@@ -280,11 +377,10 @@ A gritty, intense portrait of a man, a friend of real lion, captured in a raw, h
 
 *暖色の環境光がおしゃれな鏡越しの自撮りを演出する、構造化 JSON プロンプト。*
 
-| 出力 |
-| :--- |
-| — |
+
 
 **プロンプト:**
+
 ```
 {
   "title": "Soft Glow Mirror Selfie",
@@ -324,16 +420,17 @@ A gritty, intense portrait of a man, a friend of real lion, captured in a raw, h
 }
 ```
 
+---
+
 <a id="prompt-case-10"></a>
 ### ケース 10: [モスクで祈る親子](https://x.com/auqibhabib/status/2027187999163953206) (投稿者 [@auqibhabib](https://x.com/auqibhabib))
 
 *優美なイスラム建築を背景に、父と息子が静かに祈る場面。*
 
-| 出力 |
-| :--- |
-| <img alt="モスクで祈る親子" width="400" src="https://pbs.twimg.com/media/HCIEu9dbIAANYc9.jpg" /> |
+<img alt="モスクで祈る親子" width="400" src="https://pbs.twimg.com/media/HCIEu9dbIAANYc9.jpg" />
 
 **プロンプト:**
+
 ```
 Inside a majestic mosque with elegant Islamic architecture and soft warm lighting, a father and his young son stand side by side offering salah. The camera angle is from behind, capturing a peaceful spiritual moment. Both face the qibla in still devotion.
 The father wears a black hoodie with the hood up, black trousers, and stands barefoot on the soft green patterned prayer carpet. The child stands beside him, small and attentive in prayer.
@@ -342,78 +439,83 @@ Soft natural light filters through the windows, creating a calm, sacred, and emo
 Add these tags: ultra-realistic, cinematic lighting, spiritual atmosphere, soft shadows, symmetrical composition, depth of field, 4K detail
 ```
 
+---
+
 <a id="category-3"></a>
 
-## 3. ストリート・ドキュメンタリー
+## 🏙️ Nano Banana 2 · ストリート・ドキュメンタリー
 
 <a id="prompt-case-11"></a>
 ### ケース 11: [都市を走る自転車のモノクロ写真](https://x.com/babymemexx/status/2027131358636822718) (投稿者 [@babymemexx](https://x.com/babymemexx/status/2027131358636822718))
 
 *被写体ブレとブルータリズム建築を取り入れた、高コントラストのモノクロ都市写真。*
 
-| 出力 |
-| :--- |
-| <img alt="都市を走る自転車のモノクロ写真" width="400" src="https://pbs.twimg.com/media/HCHQ57Sa0AAgNtK.jpg" /> |
+<img alt="都市を走る自転車のモノクロ写真" width="400" src="https://pbs.twimg.com/media/HCHQ57Sa0AAgNtK.jpg" />
 
 **プロンプト:**
+
 ```
 Black and white cinematic urban photograph of a cyclist riding down a curved concrete ramp inside an underground tunnel, motion blur on the rider to show speed, graffiti covered concrete walls, strong directional light entering from the upper left creating high contrast shadows, brutalist architecture, wide angle lens perspective, dramatic composition, gritty texture, moody atmosphere, deep shadows, leading lines from handrails, documentary street photography style, high dynamic range, sharp architectural detail with soft motion blur on subject, film grain, 35mm photography, f/2.8, ISO 800, high contrast monochrome, artistic urban realism, masterpiece composition.
 ```
+
+---
 
 <a id="prompt-case-12"></a>
 ### ケース 12: [疾走する白馬](https://x.com/michal_gren/status/2027139544789774514) (投稿者 [@michal_gren](https://x.com/michal_gren))
 
 *暗闇の中のむき出しのスピード感を長時間露光で捉えた実験的な写真。*
 
-| 出力 |
-| :--- |
-| <img alt="疾走する白馬" width="400" src="https://pbs.twimg.com/media/HCHYgoDagAAUm0K.jpg" /> |
+<img alt="疾走する白馬" width="400" src="https://pbs.twimg.com/media/HCHYgoDagAAUm0K.jpg" />
 
 **プロンプト:**
+
 ```
 A white horse sprinting at full speed through darkness, extreme motion blur capturing raw velocity, long-exposure photography aesthetic, abstracted anatomy with smeared limbs and trailing light, cinematic night atmosphere, deep blacks and cold blue highlights, high contrast, soft glow edges, heavy analog film grain, ISO noise texture, imperfect focus, dynamic panning shot, experimental photography, emotional intensity, sense of acceleration and instability, minimalist background, blurred ground streaks, modern fine art, visceral movement, organic chaos, poetic realism, editorial art photography
 ```
+
+---
 
 <a id="prompt-case-13"></a>
 ### ケース 13: [ミニマルなオレンジ色の壁](https://x.com/auqibhabib/status/2027251173246529808) (投稿者 [@auqibhabib](https://x.com/auqibhabib))
 
 *強い色の対比と幾何学的な影を生かした、ミニマルな街角の風景。*
 
-| 出力 |
-| :--- |
-| <img alt="ミニマルなオレンジ色の壁" width="400" src="https://pbs.twimg.com/media/HCI-KlsagAArkwL.jpg" /> |
+<img alt="ミニマルなオレンジ色の壁" width="400" src="https://pbs.twimg.com/media/HCI-KlsagAArkwL.jpg" />
 
 **プロンプト:**
+
 ```
 A minimalist urban street scene with a large textured orange wall dominating the background. A man sits alone on a black metal bench placed against the wall, creating a strong contrast between dark elements and the vibrant orange surface. He is casually dressed, wearing a cap, jacket, trousers, and sneakers, and is relaxed while reading an open newspaper. Bright sunlight casts sharp shadows on the wall and pavement, emphasizing geometry and texture. A small cloth or bag rests beside him on the bench. The ground features warm-toned tiles, adding to the balanced composition.
 Style tags (optional):
 minimalism, street photography, vibrant contrast, strong shadows, urban solitude, symmetry, cinematic framing, high detail
 ```
 
+---
+
 <a id="prompt-case-14"></a>
 ### ケース 14: [ブルーアワーの子どもと猫](https://x.com/rovvmut_/status/2027256604199199162) (投稿者 [@rovvmut_](https://x.com/rovvmut_))
 
 *ブルーアワーの子どもと猫を、映画のようなアナモルフィック撮影で描く。*
 
-| 出力 |
-| :--- |
-| <img alt="ブルーアワーの子どもと猫" width="400" src="https://pbs.twimg.com/media/HCJDIsobAAAYZud.jpg" /> |
+<img alt="ブルーアワーの子どもと猫" width="400" src="https://pbs.twimg.com/media/HCJDIsobAAAYZud.jpg" />
 
 **プロンプト:**
+
 ```
 Close-up, slightly low angle of a child crouched on a cobblestone street at blue hour, reaching out toward a calm white cat under soft shop lighting, narrow European street falling into cool blue shadows, anamorphic photography, gentle lens flares, dreamy atmosphere, cinematic, shot on a Hasselblad, 35mm lens, depth of field, blue and pink color grading.
 ```
+
+---
 
 <a id="prompt-case-15"></a>
 ### ケース 15: [ゴールデンアワーの散歩](https://x.com/saniaspeaks_/status/2027248447057801406) (投稿者 [@saniaspeaks_](https://x.com/saniaspeaks_))
 
 *日が低い時間帯のライフスタイル写真を映画風に仕立てる構造化 JSON プロンプト。*
 
-| 出力 |
-| :--- |
-| <img alt="ゴールデンアワーの散歩" width="400" src="https://pbs.twimg.com/media/HCI7s4OaAAAIml1.jpg" /> |
+<img alt="ゴールデンアワーの散歩" width="400" src="https://pbs.twimg.com/media/HCI7s4OaAAAIml1.jpg" />
 
 **プロンプト:**
+
 ```
 {
   "image_generation": {
@@ -475,140 +577,154 @@ Close-up, slightly low angle of a child crouched on a cobblestone street at blue
 }
 ```
 
+---
+
 <a id="prompt-case-16"></a>
 ### ケース 16: [薄暮のバスケットボールコート](https://x.com/hckinz/status/2027279574145626425) (投稿者 [@hckinz](https://x.com/hckinz))
 
 *色あせたコートで日暮れに撮る、粒子感のあるスマートフォン風ポートレート。*
 
-| 出力 |
-| :--- |
-| <img alt="薄暮のバスケットボールコート" width="400" src="https://pbs.twimg.com/media/HCJYBqwbUAASqdT.jpg" /> |
+<img alt="薄暮のバスケットボールコート" width="400" src="https://pbs.twimg.com/media/HCJYBqwbUAASqdT.jpg" />
 
 **プロンプト:**
+
 ```
 Standing on a faded outdoor basketball court at twilight. She holds a basketball under her arm, wearing an oversized jersey as a dress and knee-high socks with sneakers. The sky is deep blue/purple. The court lights are just turning on, creating a mixed lighting situation, Grainy, smartphone style
 ```
+
+---
 
 <a id="prompt-case-17"></a>
 ### ケース 17: [ヴィンテージ風の室内ポートレート](https://x.com/ZaraIrahh/status/2027233824262820027) (投稿者 [@ZaraIrahh](https://x.com/ZaraIrahh))
 
 *古いアート作品のある居心地のよい室内で撮った自然なポートレート。*
 
-| 出力 |
-| :--- |
-| <img alt="ヴィンテージ風の室内ポートレート" width="400" src="https://pbs.twimg.com/media/HCIuaQWXAAAmt-Q.jpg" /> |
+<img alt="ヴィンテージ風の室内ポートレート" width="400" src="https://pbs.twimg.com/media/HCIuaQWXAAAmt-Q.jpg" />
 
 **プロンプト:**
+
 ```
 Portrait of a young woman with long wavy dark brown hair wearing a simple white short-sleeve dress, standing indoors beside a wall decorated with framed vintage artwork and a large framed mirror reflecting a white brick wall. She is slightly leaning back with her hands behind her, head tilted gently upward, giving a soft confident smile. Natural makeup, fair skin, soft ambient indoor lighting, cozy aesthetic interior, neutral tones, shallow depth of field, high detail, realistic photography, 50mm lens, vertical composition.
 ```
+
+---
 
 <a id="prompt-case-18"></a>
 ### ケース 18: [iPhone の鏡越し自撮り](https://x.com/daaaaanc/status/2027272824218702093) (投稿者 [@daaaaanc](https://x.com/daaaaanc))
 
 *撮影設定の指定も使って、加工していないような iPhone の鏡越し自撮りを再現する。*
 
-| 出力 |
-| :--- |
-| <img alt="iPhone の鏡越し自撮り" width="400" src="https://pbs.twimg.com/media/HCJR4fQb0AAgwAQ.jpg" /> |
+<img alt="iPhone の鏡越し自撮り" width="400" src="https://pbs.twimg.com/media/HCJR4fQb0AAgwAQ.jpg" />
 
 **プロンプト:**
+
 ```
 (9:16). Raw iPhone 17 Pro, 35mm, f/5.6 sharp, digital grain. Identity Lock Reference A: absolute facial/hair geometry inheritance. Bio-Fidelity: micro-pores, vellus hair, satin hydration, epidermal physics on décolletage. Expression Lock Reference B: mirror-selfie geometry, partially obscured face, neutral tension. Outfit: Technical long-sleeve black floral-lace maxi-dress, architectural sweetheart neckline, eyelash-lace trim, high-tensile nude underlay, red nails. Hyper-defined S-curve, 20% bust/waist-to-hip emphasis. Pose: standing frontal mirror-selfie holding beige smartphone with skin-on-object physics. Lighting: neutral indoor ambient, soft bedside lamp glow, ray-traced shadows. Environment: pixel-perfect arched gold-framed mirror, white wall, grey floor-to-ceiling drapes, dark wood nightstand.
 ```
 
+---
+
 <a id="category-4"></a>
 
-## 4. パノラマ・風景
+## 🏞️ Nano Banana 2 · パノラマ・風景
 
 <a id="prompt-case-19"></a>
 ### ケース 19: [火星探査車のパノラマ](https://x.com/old_pgmrs_will/status/2027160553861558344) (投稿者 [@old_pgmrs_will](https://x.com/old_pgmrs_will))
 
 *探査車オポチュニティが写る、4対1の火星パノラマ写真。*
 
-| 出力 |
-| :--- |
-| <img alt="火星探査車のパノラマ" width="400" src="https://pbs.twimg.com/media/HCHrZQlaQAAE933.jpg" /> |
+<img alt="火星探査車のパノラマ" width="400" src="https://pbs.twimg.com/media/HCHrZQlaQAAE933.jpg" />
 
 **プロンプト:**
+
 ```
 A 4:1 panoramic photo captured on Mars by NASA's Opportunity rover, showing a vast and towering Martian landscape stretching to the horizon, dramatic cliffs, rocky plains, layered red dust terrain, cinematic scale, ultra-detailed surface textures, natural sunlight, realistic atmospheric haze, with part of the Opportunity rover itself visible in the frame, including its solar panels and mast, as if reflected in or compositionally included within the shot, authentic space photography, scientifically plausible, high-resolution, stitched ultra-wide panoramic perspective, subtle edge curvature typical of rover panorama stitching, slight barrel distortion at the far edges, gently curved horizon from panoramic projection, expansive 160-degree field of view, immersive equirectangular-style panoramic rendering, ultra-wide lens feel, spatial compression and peripheral distortion characteristic of panoramic capture
 ```
+
+---
 
 <a id="prompt-case-20"></a>
 ### ケース 20: [バルコニーからの川の眺め](https://x.com/NyaiiBubu/status/2027252130923577706) (投稿者 [@NyaiiBubu](https://x.com/NyaiiBubu))
 
 *バルコニーからスマートフォンで気軽に撮る川のパノラマ。*
 
-| 出力 |
-| :--- |
-| <img alt="バルコニーからの川の眺め" width="400" src="https://pbs.twimg.com/media/HCI_EBMasAAOUs0.jpg" /> |
+<img alt="バルコニーからの川の眺め" width="400" src="https://pbs.twimg.com/media/HCI_EBMasAAOUs0.jpg" />
 
 **プロンプト:**
+
 ```
 A 4:1 panoramic photo I took on my phone show river view from my balcon.
 ```
+
+---
 
 <a id="prompt-case-21"></a>
 ### ケース 21: [ジャングルの小屋と夕焼けのパノラマ](https://x.com/NanoBanana/status/2027062140419334147) (投稿者 [@NanoBanana](https://x.com/NanoBanana))
 
 *緑豊かなジャングルと、巻積雲が浮かぶ劇的な夕景の2種類のパノラマを作る。*
 
-| 出力 |
-| :--- |
-| <img alt="ジャングルの小屋と夕焼けのパノラマ" width="400" src="https://pbs.twimg.com/media/HCGSBdkaoAAB3EG.jpg" /> |
+<img alt="ジャングルの小屋と夕焼けのパノラマ" width="400" src="https://pbs.twimg.com/media/HCGSBdkaoAAB3EG.jpg" />
 
 **プロンプト:**
+
 ```
 1. A 4:1 panoramic photo I took on my phone, showing the luscious jungle view from my cabin
 2. A 4:1 panoramic photo I took on my phone, showing the view from my apartment, when the sunset looked perfect with rows of deep red cirrocumulus
 ```
+
+---
 
 <a id="prompt-case-22"></a>
 ### ケース 22: [エンケラドスの氷上パノラマ](https://x.com/old_pgmrs_will/status/2027165993223757947) (投稿者 [@old_pgmrs_will](https://x.com/old_pgmrs_will))
 
 *土星の衛星エンケラドスの氷の表面を科学的に無理のない描写で見渡す。*
 
-| 出力 |
-| :--- |
-| <img alt="エンケラドスの氷上パノラマ" width="400" src="https://pbs.twimg.com/media/HCHwhsLbsAAF1sh.jpg" /> |
+<img alt="エンケラドスの氷上パノラマ" width="400" src="https://pbs.twimg.com/media/HCHwhsLbsAAF1sh.jpg" />
 
 **プロンプト:**
+
 ```
 A 4:1 panoramic photo captured from the icy surface of Enceladus, showing a vast frozen landscape of bright fractured ice, crystalline ridges, shallow crevasses, and smooth snow-like plains under stark sunlight, with Saturn dominating the sky at enormous scale, its pale golden disk filling a large portion of the horizon, its rings clearly visible at a noticeable diagonal angle, appearing as a brilliant tilted arc sweeping across the sky, elegantly slanted rather than edge-on, revealing the layered structure and breadth of the rings, high contrast black space above, faint stars barely visible, cold bluish-white reflected light on the ice, subtle long shadows, scientifically plausible Saturn-system astronomy, authentic space photography, ultra-detailed surface textures, realistic exposure, natural wide panoramic distortion, stitched ultra-wide rover-style panorama, slight edge curvature, immersive 160-degree field of view, high-resolution
 ```
+
+---
 
 <a id="prompt-case-23"></a>
 ### ケース 23: [夜明けのユキヒョウ](https://x.com/daaaaanc/status/2027203679804428507) (投稿者 [@daaaaanc](https://x.com/daaaaanc))
 
 *夜明けのヒマラヤにいるユキヒョウを超写実的に撮影した風景。*
 
-| 出力 |
-| :--- |
-| <img alt="夜明けのユキヒョウ" width="400" src="https://pbs.twimg.com/media/HCIS_qmbcAILOtX?format=jpg&name=large" /> |
+<img alt="夜明けのユキヒョウ" width="400" src="https://pbs.twimg.com/media/HCIS_qmbcAILOtX?format=jpg&name=large" />
 
 **プロンプト:**
+
 ```
 A hyper-realistic photograph of a majestic snow leopard resting on a rocky outcrop in the Himalayas at dawn. The scene is bathed in the soft, blue light of early morning, with the first rays of the rising sun casting a gentle glow on the distant peaks. The snow leopard's thick, spotted coat is illuminated by the ambient light, creating a striking contrast against the rugged, snow-covered terrain. The atmosphere is serene yet powerful, evoking a sense of the raw beauty and majesty of the high mountains. The composition emphasizes the leopard's commanding presence, with the vast, untouched landscape serving as a dramatic backdrop. The lighting is soft and diffused, with a shallow depth of field that keeps the focus on the leopard while gently blurring the distant mountains. The overall mood is awe-inspiring and contemplative, capturing the essence of a rare and elusive predator in its natural habitat.
 ```
 
+---
+
 <a id="category-5"></a>
 
-## 5. 3D・ジオラマ
+## 🧊 Nano Banana 2 · 3D・ジオラマ
 
 <a id="prompt-case-24"></a>
 ### ケース 24: [超写実的な都市のジオラマ](https://x.com/Sheldon056/status/2027239150966231299) (投稿者 [@Sheldon056](https://x.com/Sheldon056))
 
 *地層の断面と遊び心のある街並みを見せる、正方形の3Dジオラマ。*
 
-| 出力 |
-| :--- |
-| <img alt="超写実的な都市のジオラマ" width="400" src="https://pbs.twimg.com/media/HCIzPxUbgAANsLz.jpg" /> |
+<img alt="超写実的な都市のジオラマ" width="400" src="https://pbs.twimg.com/media/HCIzPxUbgAANsLz.jpg" />
 
 **プロンプト:**
+
 ```
 Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-section beneath showing rocks, roots, and earth layers. Above: whimsical fairytale cityscape featuring iconic landmarks, architecture, and cultural elements of [CITY]. Modern white "CITY" label integrated naturally. Pure white studio background with soft natural lighting. DSLR photograph quality - crisp, vibrant, magical realism style. 1080x1080 dimensions.
 ```
+
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
 
 <a id="prompt-case-25"></a>
 ### ケース 25: [上海・外灘の等角投影](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-25) (投稿者 [@sen41742553](https://x.com/sen41742553))
@@ -617,25 +733,25 @@ Hyper-realistic 3D square diorama of [CITY], carved out with exposed soil cross-
 
 *上海の外灘を、中国語の文字を含む等角投影の3Dミニチュアで表現する。*
 
-| 出力 |
-| :--- |
-| <img alt="上海・外灘の等角投影" width="400" src="https://pbs.twimg.com/media/HCI9uhzaQAAYAyS.jpg" /> |
+<img alt="上海・外灘の等角投影" width="400" src="https://pbs.twimg.com/media/HCI9uhzaQAAYAyS.jpg" />
 
 **プロンプト:**
+
 ```
 3D isometric micro-cityscape of Shanghai Bund, miniature tilt-shift photography style, highly detailed architecture including Oriental Pearl Tower, soft studio lighting, clay and resin material, a large 3D stylized Chinese character "外滩" integrated into the city center
 ```
+
+---
 
 <a id="prompt-case-26"></a>
 ### ケース 26: [バイオハザード風ガラスキューブ](https://x.com/ImperfectEngel/status/2027214398473879613) (投稿者 [@ImperfectEngel](https://x.com/ImperfectEngel/status/2027214398473879613))
 
 *精細な透明3Dキューブの中に、ホラーゲームの没入感を凝縮する。*
 
-| 出力 |
-| :--- |
-| <img alt="バイオハザード風ガラスキューブ" width="400" src="https://pbs.twimg.com/media/HCIcwHabEAE3iNb.jpg" /> |
+<img alt="バイオハザード風ガラスキューブ" width="400" src="https://pbs.twimg.com/media/HCIcwHabEAE3iNb.jpg" />
 
 **プロンプト:**
+
 ```
 hyper-detailed 3D rendered transparent glass cube vibe box encapsulating intense Resident Evil Requiem PS5 gamer horror immersion, cubic enclosure with thick black metal frame etched in biohazard symbols and Raccoon City cracks, interior miniature dimly lit gamer den fused with Rhodes Hill Chronic Care Center decay: grimy cracked white tile walls dripping blood veins and flickering red "RESIDENT EVIL" holographic signs, rusted hospital gurneys as shelves holding zombie props, Leon and Grace figurines, scattered Monster cans and ammo clips.
 
@@ -646,34 +762,36 @@ PS5 console disc tray open with Requiem disc, glowing blue LED, DualSense contro
 Atmosphere: moody low-key cinematic lighting from screen glow and emergency reds illuminating floating blood particles inside cube, hyper-realistic textures -- pores on mini Grace figurine, fabric tears, glossy blood slicks, controller wear
 ```
 
+---
+
 <a id="category-6"></a>
 
-## 6. 創作・アート
+## 🎨 Nano Banana 2 · 創作・アート
 
 <a id="prompt-case-27"></a>
 ### ケース 27: [トゥルリティス灯台のスケッチ](https://x.com/MadalynSklar/status/2027224942182297794) (投稿者 [@MadalynSklar](https://x.com/MadalynSklar))
 
 *実在する名所を色鉛筆のスケッチで描く。*
 
-| 出力 |
-| :--- |
-| <img alt="トゥルリティス灯台のスケッチ" width="400" src="https://pbs.twimg.com/media/HCIlu4lXUAAfXXJ.jpg" /> |
+<img alt="トゥルリティス灯台のスケッチ" width="400" src="https://pbs.twimg.com/media/HCIlu4lXUAAfXXJ.jpg" />
 
 **プロンプト:**
+
 ```
 An image of Tourlitis lighthouse in Greece in the style of a colored pencil sketch. Use real world knowledge. Only show the lighthouse. 1:1 aspect ratio
 ```
+
+---
 
 <a id="prompt-case-28"></a>
 ### ケース 28: [レコード店のフラッシュスナップ](https://x.com/IslaSterling/status/2027176467403297157) (投稿者 [@IslaSterling](https://x.com/IslaSterling))
 
 *古いレコード店で自然なフラッシュ写真を撮ったように仕上げる構造化 JSON プロンプト。*
 
-| 出力 |
-| :--- |
-| <img alt="レコード店のフラッシュスナップ" width="400" src="https://pbs.twimg.com/media/HCH6P6Ua0AAn64H.jpg" /> |
+<img alt="レコード店のフラッシュスナップ" width="400" src="https://pbs.twimg.com/media/HCH6P6Ua0AAn64H.jpg" />
 
 **プロンプト:**
+
 ```
 {
   "prompt_description": {
@@ -700,30 +818,32 @@ An image of Tourlitis lighthouse in Greece in the style of a colored pencil sket
 }
 ```
 
+---
+
 <a id="prompt-case-29"></a>
 ### ケース 29: [ジブリ風マルゲリータのレシピ図解](https://x.com/azed_ai/status/2027140890247246017) (投稿者 [@azed_ai](https://x.com/azed_ai))
 
 *スタジオジブリ風のイラストでピザのレシピを図解する。*
 
-| 出力 |
-| :--- |
-| <img alt="ジブリ風マルゲリータのレシピ図解" width="400" src="https://pbs.twimg.com/media/HCHZ46PbYAEHjPx.jpg" /> |
+<img alt="ジブリ風マルゲリータのレシピ図解" width="400" src="https://pbs.twimg.com/media/HCHZ46PbYAEHjPx.jpg" />
 
 **プロンプト:**
+
 ```
 margherita pizza recipe infographic, Studio Ghibli inspired illustration, traditional Italian kitchen setting, warm golden sunset light, whole pizza in center with bubbling cheese, ingredients illustrated around in cute containers, dough ball, tomato sauce 150g, mozzarella 200g, fresh basil leaves, olive oil drizzle, handwritten notebook style labels, soft pastel tones, painterly textures, gentle steam and magical glow, whimsical cozy feeling, clean organized layout, readable text, high detail
 ```
+
+---
 
 <a id="prompt-case-30"></a>
 ### ケース 30: [映画風ファッションポートレート（スペイン語）](https://x.com/Nona_xai/status/2024199202537079252) (投稿者 [@Nona_xai](https://x.com/Nona_xai))
 
 *スペイン語のプロンプトで、赤い劇的な照明の超写実的なファッション写真を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="映画風ファッションポートレート（スペイン語）" width="400" src="https://pbs.twimg.com/media/HBdmcARacAEO8gm.jpg" /> |
+<img alt="映画風ファッションポートレート（スペイン語）" width="400" src="https://pbs.twimg.com/media/HBdmcARacAEO8gm.jpg" />
 
 **プロンプト:**
+
 ```
 Un retrato de moda cinematográfico hiperrealista basado directamente en la foto subida.
 Mantén a la misma persona, con los mismos rasgos faciales y proporciones que en la imagen.
@@ -736,20 +856,21 @@ Composición cinematográfica: elegante, moderna, realista y vanguardista.
 Parámetros de la toma: lente de 85 mm, apertura f/2, ISO 200, 1/200 s, enfoque nítido en el sujeto, fondo en contraste dramático profundo.
 ```
 
+---
+
 <a id="category-7"></a>
 
-## 7. ファッション・ライフスタイル
+## 👗 Nano Banana 2 · ファッション・ライフスタイル
 
 <a id="prompt-case-31"></a>
 ### ケース 31: [超写実的な群像の構図](https://x.com/SebJefferies/status/1991531687147360728) (投稿者 [@SebJefferies](https://x.com/SebJefferies))
 
 *何人もの著名人の顔と指定の照明を一枚に収め、複雑な群像を組み立てる。*
 
-| 出力 |
-| :--- |
-| <img alt="超写実的な群像の構図" width="400" src="https://github.com/user-attachments/assets/3a056a8d-904e-4b3e-b0d2-b5122758b7f5" /> |
+<img alt="超写実的な群像の構図" width="400" src="https://github.com/user-attachments/assets/3a056a8d-904e-4b3e-b0d2-b5122758b7f5" />
 
 **プロンプト:**
+
 ```
 Create a hyper-realistic, ultra-sharp, full-color large-format image featuring a massive group of celebrities from different eras, all standing together in a single wide cinematic frame. The image must look like a perfectly photographed editorial cover with impeccable lighting, lifelike skin texture, micro-details of hair, pores, reflections, and fabric fibers.
 
@@ -758,16 +879,17 @@ GENERAL STYLE & MOOD: Photorealistic, 8k, shallow depth of field, soft natural f
 THE ENVIRONMENT: A luxurious open-air rooftop terrace at sunset overlooking a modern city skyline. Elements include: Warm golden light wrapping around silhouettes. Polished marble.
 ```
 
+---
+
 <a id="prompt-case-32"></a>
 ### ケース 32: [2000年代の鏡越し自撮り](https://x.com/ZaraIrahh/status/1991681614368436468) (投稿者 [@ZaraIrahh](https://x.com/ZaraIrahh))
 
 *2000年代初頭ならではの見た目を再現する構造化 JSON プロンプト。*
 
-| 出力 |
-| :--- |
-| <img alt="2000年代の鏡越し自撮り" width="300" height="400" src="https://github.com/user-attachments/assets/b71755dc-ff33-4872-8161-3f5066e0ccb6" /> |
+<img alt="2000年代の鏡越し自撮り" width="300" height="400" src="https://github.com/user-attachments/assets/b71755dc-ff33-4872-8161-3f5066e0ccb6" />
 
 **プロンプト:**
+
 ```
 Create a 2000s Mirror Selfie of yourself using Gemini Nano Banana.
 
@@ -827,60 +949,64 @@ Create a 2000s Mirror Selfie of yourself using Gemini Nano Banana.
 }
 ```
 
+---
+
 <a id="prompt-case-33"></a>
 ### ケース 33: [ヴィクトリアズ・シークレット風撮影](https://x.com/NanoBanana_labs/status/1991947916479762788) (投稿者 [@NanoBanana_labs](https://x.com/NanoBanana_labs))
 
 *細部にこだわった、華やかな舞台裏風のファッション写真。*
 
-| 出力 |
-| :--- |
-| <img alt="ヴィクトリアズ・シークレット風撮影" width="300" height="400" src="https://github.com/user-attachments/assets/963c0a46-cf86-4604-8782-524b94afc51d" /> |
+<img alt="ヴィクトリアズ・シークレット風撮影" width="300" height="400" src="https://github.com/user-attachments/assets/963c0a46-cf86-4604-8782-524b94afc51d" />
 
 **プロンプト:**
+
 ```
 Create a glamorous photoshoot in the style of Victoria's Secret. A young woman attached in the uploaded reference image ( Keep the face of the person 100% accurate from the reference image ) stands almost sideways, slightly bent forward, during the final preparation for the show. Makeup artists apply lipstick to her (only her hands are visible in the frame). She is wearing a corset decorated with beaded embroidery and crystals with a short fluffy skirt, as well as large feather wings. The image has a "backstage" effect.
 
 The background is a darkly lit room, probably under the podium. The main emphasis is on the girl's face and the details of her costume. Emphasize the expressiveness of the gaze and the luxurious look of the outfit. The photo is lit by a flash from the camera, which emphasizes the shine of the beads and crystals on the corset, as well as the girl's shiny skin. Victoria's Secret style: sensuality, luxury, glamour. Very detailed. Important: do not change the face.
 ```
 
+---
+
 <a id="prompt-case-34"></a>
 ### ケース 34: [1990年代のカメラ風ポートレート](https://x.com/kingofdairyque/status/1991780760030961768) (投稿者 [@kingofdairyque](https://x.com/kingofdairyque))
 
 *フィルムの質感やフラッシュ、当時の雰囲気を再現する。*
 
-| 出力 |
-| :--- |
-| <img alt="1990年代のカメラ風ポートレート" width="400" src="https://github.com/user-attachments/assets/eca5066b-1bf6-4a97-8b81-63e9e7435050" /> |
+<img alt="1990年代のカメラ風ポートレート" width="400" src="https://github.com/user-attachments/assets/eca5066b-1bf6-4a97-8b81-63e9e7435050" />
 
 **プロンプト:**
+
 ```
 Without changing her original face, create a portrait of a beautiful young woman with porcelain-white skin, captured with a 1990s-style camera using a direct front flash. Her messy dark brown hair is tied up, posing with a calm yet playful smile. She wears a modern oversized cream sweater. The background is a dark white wall covered with aesthetic magazine posters and stickers, evoking a cozy bedroom or personal room atmosphere under dim lighting. The 35mm lens flash creates a nostalgic glow.
 ```
+
+---
 
 <a id="prompt-case-35"></a>
 ### ケース 35: [仕事用プロフィール写真](https://x.com/PavolRusnak/status/1994097306526994558) (投稿者 [@PavolRusnak](https://x.com/PavolRusnak))
 
 *自撮りから仕事向けのプロフィール写真を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="仕事用プロフィール写真" width="400" src="https://pbs.twimg.com/media/G6x00O_XIAASY0r?format=jpg&name=900x900" /> |
+<img alt="仕事用プロフィール写真" width="400" src="https://pbs.twimg.com/media/G6x00O_XIAASY0r?format=jpg&name=900x900" />
 
 **プロンプト:**
+
 ```
 "A professional, high-resolution profile photo, maintaining the exact facial structure, identity, and key features of the person in the input image. The subject is framed from the chest up, with ample headroom. The person looks directly at the camera. They are styled for a professional photo studio shoot, wearing a premium smart casual blazer in a subtle charcoal gray. The background is a solid '#562226' neutral studio color. Shot from a high angle with bright and airy soft, diffused studio lighting, gently illuminating the face and creating a subtle catchlight in the eyes, conveying a sense of clarity. Captured on an 85mm f/1.8 lens with a shallow depth of field, exquisite focus on the eyes, and beautiful, soft bokeh. Observe crisp detail on the fabric texture of the blazer, individual strands of hair, and natural, realistic skin texture. The atmosphere exudes confidence, professionalism, and approachability. Clean and bright cinematic color grading with subtle warmth and balanced tones, ensuring a polished and contemporary feel."
 ```
+
+---
 
 <a id="prompt-case-36"></a>
 ### ケース 36: [映画の登場人物との魚眼自撮り](https://x.com/Arminn_Ai/status/1996285140893622391) (投稿者 [@Arminn_Ai](https://x.com/Arminn_Ai))
 
 *魚眼レンズを使い、映画の登場人物と360度のセルフィーを作る。*
 
-| 出力 |
-| :--- |
-| <img alt="映画の登場人物との魚眼自撮り" width="400" src="https://pbs.twimg.com/media/G7Q6stnXIAAe7Vz?format=jpg&name=small" /> |
+<img alt="映画の登場人物との魚眼自撮り" width="400" src="https://pbs.twimg.com/media/G7Q6stnXIAAe7Vz?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 A film-like fisheye wide-angle 360-degree selfie without any camera or phone visible in the subject's hands. A real and exaggerated selfie of [person from uploaded image] with [CHARACTERS]. They are making faces at the camera.
 
@@ -890,32 +1016,40 @@ Subject & Action: A close-up, distorted group photo featuring [Person From Uploa
 Lighting & Texture: Harsh, direct on-camera flash lighting that creates hard shadows behind the subjects. Authentic film grain, slight motion blur on the edges, and chromatic aberration. It looks like a candid, amateur snapshot as if captured during a chaotic behind-the-scenes moment, not a studio photo.
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="prompt-case-37"></a>
 ### ケース 37: [顔立ちを保った共演セルフィー](https://x.com/rohanpaul_ai/status/1995641282056925680) (投稿者 [@rohanpaul_ai](https://x.com/rohanpaul_ai))
 
 *自分の特徴を保ちながら、映画の登場人物と自撮りを作る。*
 
-| 出力 |
-| :--- |
-| <img alt="顔立ちを保った共演セルフィー" width="400" src="https://pbs.twimg.com/media/G7HwgjGaYAAgJ67?format=jpg&name=small" /> |
+<img alt="顔立ちを保った共演セルフィー" width="400" src="https://pbs.twimg.com/media/G7HwgjGaYAAgJ67?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 "I'm taking a selfie with [movie character] on the set of [movie name].
 
 Keep the person exactly as shown in the reference image with 100% identical facial features, bone structure, skin tone, facial expression, pose, and appearance. 1:1 aspect ratio, 4K detail."
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="prompt-case-38"></a>
 ### ケース 38: [美術館の展示作品との自撮り](https://x.com/brad_zhang2024/status/1996072707348201827) (投稿者 [@brad_zhang2024](https://x.com/brad_zhang2024/status/1996072707348201827))
 
 *古典的な油彩肖像画になった自分と一緒に、商用水準の写真を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="美術館の展示作品との自撮り" width="400" src="https://pbs.twimg.com/media/G7N2KUIbMAAspf6?format=jpg&name=900x900" /> |
+<img alt="美術館の展示作品との自撮り" width="400" src="https://pbs.twimg.com/media/G7N2KUIbMAAspf6?format=jpg&name=900x900" />
 
 **プロンプト:**
+
 ```
 A commercial grade photograph of [uploaded reference image] posing inside a high-end museum exhibition space.
 [the character Source: Based strictly on the uploaded reference image.
@@ -928,16 +1062,20 @@ Masterpiece, ultra-detailed, cinematic lighting, strong contrast, dramatic shado
 , professional photography.
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="prompt-case-39"></a>
 ### ケース 39: [コンパクトカメラの液晶表示](https://x.com/kingofdairyque/status/1996033217795903655) (投稿者 [@kingofdairyque](https://x.com/kingofdairyque))
 
 *懐かしい雰囲気の写真をコンパクトデジカメの画面に表示する。*
 
-| 出力 |
-| :--- |
-| <img alt="コンパクトカメラの液晶表示" width="400" src="https://pbs.twimg.com/media/G7NVohbbgAcUFBe?format=jpg&name=900x900" /> |
+<img alt="コンパクトカメラの液晶表示" width="400" src="https://pbs.twimg.com/media/G7NVohbbgAcUFBe?format=jpg&name=900x900" />
 
 **プロンプト:**
+
 ```
 Use facial feature of attached photo. A close-up shot of a young woman displayed on the screen of a compact Canon digital camera. The camera body surrounds the image with its buttons, dials, and textured surface visible, including the FUNC/SET wheel, DISP button, and the "IMAGE STABILIZER" label along the side. The photo on the screen shows the woman indoors at night, illuminated by a bright built-in flash that creates sharp highlights on her face and hair. She has long dark hair falling across part of her face in loose strands, with a soft, slightly open-lip expression. The flash accentuates her features against a dim, cluttered kitchen background with appliances, shelves, and metallic surfaces softly blurred. The mood is candid, raw, nostalgic, and reminiscent of early 2000s digital camera snapshots. Colors are slightly muted with cool undertones, strong flash contrast, and natural grain from the display. No text, no logos inside the photo preview itself.
 
@@ -953,16 +1091,17 @@ Lighting: harsh direct flash on subject, ambient low light in the background
 Color grading: nostalgic digital-camera tones, high contrast flash, subtle display grain, authentic screen glow.
 ```
 
+---
+
 <a id="prompt-case-40"></a>
 ### ケース 40: [雑誌表紙のポートレート](https://x.com/NanoBanana/status/1996262496802361675) (投稿者 [@NanoBanana](https://x.com/NanoBanana))
 
 *躍動感のあるポートレートを使い、光沢感のある雑誌表紙を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="雑誌表紙のポートレート" width="400" src="https://pbs.twimg.com/media/G7QmCFcXoAAwaet?format=jpg&name=large" /> |
+<img alt="雑誌表紙のポートレート" width="400" src="https://pbs.twimg.com/media/G7QmCFcXoAAwaet?format=jpg&name=large" />
 
 **プロンプト:**
+
 ```
 A photo of a glossy magazine cover, the cover has the large bold words "Nano Banana Pro". The text is in a serif font, black on white, and fills the view. No other text.
 
@@ -971,16 +1110,17 @@ In front of the text there is a dynamic portrait of a person in green and banana
 Put the issue number and today's date in the corner along with a barcode and a price. The magazine is on a white shelf against a wall.
 ```
 
+---
+
 <a id="prompt-case-41"></a>
 ### ケース 41: [雪の中で子犬と撮るポートレート](https://x.com/ZaraIrahh/status/1993560252319776812) (投稿者 [@ZaraIrahh](https://x.com/ZaraIrahh))
 
 *顔立ちを保ちつつ、雪の中で子犬と写る冬らしいポートレートを作る。*
 
-| 出力 |
-| :--- |
-| <img alt="雪の中で子犬と撮るポートレート" width="400" src="https://pbs.twimg.com/media/G6qMd2abwAA-hAi?format=jpg&name=900x900" /> |
+<img alt="雪の中で子犬と撮るポートレート" width="400" src="https://pbs.twimg.com/media/G6qMd2abwAA-hAi?format=jpg&name=900x900" />
 
 **プロンプト:**
+
 ```
 {
   "image_description": {
@@ -1017,134 +1157,148 @@ Put the issue number and today's date in the corner along with a barcode and a p
 }
 ```
 
+---
+
 <a id="category-8"></a>
 
-## 8. 文字・タイポグラフィ
+## 🔤 Nano Banana 2 · 文字・タイポグラフィ
 
 <a id="prompt-case-42"></a>
 ### ケース 42: [スター・ウォーズ版『ウォーリーをさがせ！』](https://x.com/creacas/status/1991585587548348513) (投稿者 [@creacas](https://x.com/creacas))
 
 *入り組んだ群衆と特定の登場人物の認識を試す複雑なプロンプト。*
 
-| 出力 |
-| :--- |
-| <img alt="スター・ウォーズ版『ウォーリーをさがせ！』" width="400" src="https://github.com/user-attachments/assets/439317c2-4be8-4b28-803f-36427ecca31e" /> |
+<img alt="スター・ウォーズ版『ウォーリーをさがせ！』" width="400" src="https://github.com/user-attachments/assets/439317c2-4be8-4b28-803f-36427ecca31e" />
 
 **プロンプト:**
+
 ```
 A where is waldo image showing all Star Wars characters on Tatooine
 
 First one to pull this off. First take. Even Waldo is there.
 ```
 
+---
+
 <a id="prompt-case-43"></a>
 ### ケース 43: [年月を重ねた姿](https://x.com/dr_cintas/status/1991888364099035581) (投稿者 [@dr_cintas](https://x.com/dr_cintas))
 
 *同じ人物の一貫性を保ちながら、年齢による見た目の変化を表現する。*
 
-| 出力 |
-| :--- |
-| <img alt="年月を重ねた姿" width="400" src="https://github.com/user-attachments/assets/74fced67-0715-46d3-b788-d9ed9e98873b" /> |
+<img alt="年月を重ねた姿" width="400" src="https://github.com/user-attachments/assets/74fced67-0715-46d3-b788-d9ed9e98873b" />
 
 **プロンプト:**
+
 ```
 "Generate the holiday photo of this person through the ages up to 80 years old"
 ```
+
+---
 
 <a id="prompt-case-44"></a>
 ### ケース 44: [入れ子状のイメージ](https://x.com/venturetwins/status/1993174445515772086) (投稿者 [@venturetwins](https://x.com/venturetwins))
 
 *画面内で絵が無限に繰り返されるドロステ効果を表現する。*
 
-| 出力 |
-| :--- |
-| <img alt="入れ子状のイメージ" width="400" src="https://github.com/user-attachments/assets/f7ef5a84-e2bf-4d4e-a93e-38a23a21b9ef" /> |
+<img alt="入れ子状のイメージ" width="400" src="https://github.com/user-attachments/assets/f7ef5a84-e2bf-4d4e-a93e-38a23a21b9ef" />
 
 **プロンプト:**
+
 ```
 recursive image of an orange cat sitting in an office chair holding up an iPad. On the iPad is the same cat in the same scene holding up the same iPad. Repeated on each iPad.
 ```
+
+---
 
 <a id="prompt-case-45"></a>
 ### ケース 45: [座標から場所を可視化](https://replicate.com/) (投稿者 [@Replicate](https://replicate.com/))
 
 *座標だけを頼りに、指定の場所と時間帯の風景を生成する。*
 
-| 出力 |
-| :--- |
-| <img alt="座標から場所を可視化" width="400" src="https://github.com/user-attachments/assets/8629b88a-b872-43e2-a19e-855542702ac2" /> |
+<img alt="座標から場所を可視化" width="400" src="https://github.com/user-attachments/assets/8629b88a-b872-43e2-a19e-855542702ac2" />
 
 **プロンプト:**
+
 ```
 35.6586° N, 139.7454° E at 19:00
 ```
+
+---
 
 <a id="prompt-case-46"></a>
 ### ケース 46: [概念の可視化](https://replicate.com/) (投稿者 [@Replicate](https://replicate.com/))
 
 *あるランドマークを技術者がどう思い描くか、イメージとして表現する。*
 
-| 出力 |
-| :--- |
-| <img alt="概念の可視化" width="400" src="https://github.com/user-attachments/assets/761380fe-0850-49e2-8589-797f10b7cb8d" /> |
+<img alt="概念の可視化" width="400" src="https://github.com/user-attachments/assets/761380fe-0850-49e2-8589-797f10b7cb8d" />
 
 **プロンプト:**
+
 ```
 How engineers see the San Francisco Bridge
 ```
+
+---
 
 <a id="prompt-case-47"></a>
 ### ケース 47: [字義どおりのイメージ化](https://replicate.com/) (投稿者 [@Replicate](https://replicate.com/))
 
 *ファイル名の言葉をそのまま画像の題材として解釈する。*
 
-| 出力 |
-| :--- |
-| <img alt="字義どおりのイメージ化" width="400" src="https://replicate.delivery/xezq/piAS0s9DshbqMFXJvIfw9feWaEaNsejlRifhVgMSflvZJzzaF/tmp3u2ym4f_.jpeg" /> |
+<img alt="字義どおりのイメージ化" width="400" src="https://replicate.delivery/xezq/piAS0s9DshbqMFXJvIfw9feWaEaNsejlRifhVgMSflvZJzzaF/tmp3u2ym4f_.jpeg" />
 
 **プロンプト:**
+
 ```
 rare.jpg
 ```
+
+---
 
 <a id="prompt-case-48"></a>
 ### ケース 48: [複数人物の合成写真](https://replicate.com/) (投稿者 [@Replicate](https://replicate.com/))
 
 *別々のポートレートを、一枚の自然な集合写真に合成する。*
 
-| 参照画像 | 出力 |
-| :--- | :--- |
-| <img alt="参照画像" width="100" src="https://replicate.delivery/pbxt/O61OKYNMCfhPTvuTf6SdRVwNlIpoKMeQPQw5WygFtvDwhWgh/guy.webp" /> <img alt="参照画像" width="100" src="https://replicate.delivery/pbxt/O61OK9ETMHHJO5m0qlCkGLhr5lcmbZ08U42C8PWLd4uszDQr/bob-ross.png" /> | <img alt="複数人物の合成写真" width="400" src="https://github.com/user-attachments/assets/54e2a2eb-1ab4-4f2b-86a2-7a59856e615f" /> |
+<table>
+<tr>
+<td width="50%" valign="top"><strong>入力:</strong><br><img alt="参照画像" width="100" src="https://replicate.delivery/pbxt/O61OKYNMCfhPTvuTf6SdRVwNlIpoKMeQPQw5WygFtvDwhWgh/guy.webp" /> <img alt="参照画像" width="100" src="https://replicate.delivery/pbxt/O61OK9ETMHHJO5m0qlCkGLhr5lcmbZ08U42C8PWLd4uszDQr/bob-ross.png" /></td>
+<td width="50%" valign="top"><strong>出力:</strong><br><img alt="複数人物の合成写真" width="400" src="https://github.com/user-attachments/assets/54e2a2eb-1ab4-4f2b-86a2-7a59856e615f" /></td>
+</tr>
+</table>
 
 **プロンプト:**
+
 ```
 an office team photo, everyone making a silly face
 ```
+
+---
 
 <a id="prompt-case-49"></a>
 ### ケース 49: [ホワイトボードマーカーのアート](https://x.com/nicdunz/status/1991556910106177849) (投稿者 [@nicdunz](https://x.com/nicdunz))
 
 *ガラス面に特定の画材で描いたような質感を再現する。*
 
-| 出力 |
-| :--- |
-| <img alt="ホワイトボードマーカーのアート" width="400" src="https://github.com/user-attachments/assets/b399c4d9-151b-4e15-9a40-f092f7a892b9" /> |
+<img alt="ホワイトボードマーカーのアート" width="400" src="https://github.com/user-attachments/assets/b399c4d9-151b-4e15-9a40-f092f7a892b9" />
 
 **プロンプト:**
+
 ```
 Create a photo of vagabonds musashi praying drawn on a glass whiteboard in a slightly faded green marker
 ```
+
+---
 
 <a id="prompt-case-50"></a>
 ### ケース 50: [左右で表現を分けた3Dレンダリング](https://x.com/michalmalewicz/status/1995910758169752059) (投稿者 [@michalmalewicz](https://x.com/michalmalewicz))
 
 *左半分を写実的に、右半分をワイヤーフレームでレンダリングする。*
 
-| 出力 |
-| :--- |
-| <img alt="左右で表現を分けた3Dレンダリング" width="400" src="https://pbs.twimg.com/media/G7LmGCQWYAAfp47?format=jpg&name=small" /> |
+<img alt="左右で表現を分けた3Dレンダリング" width="400" src="https://pbs.twimg.com/media/G7LmGCQWYAAfp47?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 Create a high-quality, realistic 3D render of exactly one instance of the object: [Orange iPhone 17 Pro].
 The object must float freely in mid-air and be gently tilted and rotated in 3D space (not front-facing).
@@ -1173,44 +1327,47 @@ Use soft, neutral global illumination and no shadows under the object.
 No extra props, no text, no labels unless explicitly requested.
 ```
 
+---
+
 <a id="prompt-case-51"></a>
 ### ケース 51: [米国のランドマークの3Dジオラマ](https://x.com/DataExec/status/1995876348879937648) (投稿者 [@DataExec](https://x.com/DataExec))
 
 *米国を代表するランドマークを等角投影の3Dジオラマにまとめる。*
 
-| 出力 |
-| :--- |
-| <img alt="米国のランドマークの3Dジオラマ" width="400" src="https://pbs.twimg.com/media/G7LGpq0XAAAxcIP?format=jpg&name=medium" /> |
+<img alt="米国のランドマークの3Dジオラマ" width="400" src="https://pbs.twimg.com/media/G7LGpq0XAAAxcIP?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 Create a high-detail 3D isometric diorama of the entire United States, where each state is represented as its own miniature platform. Inside each state, place a stylized, small-scale 3D model of that state's most iconic landmark. Use the same visual style as a cute, polished 3D city diorama: soft pastel colors, clean materials, smooth rounded forms, gentle shadows, and subtle reflections. Each landmark should look like a miniature model, charming, simplified, but clearly recognizable. Arrange the states in accurate geographical layout, with consistent lighting and perspective. Include state labels and landmark labels in a clean, modern font, floating above or near each model.
 ```
+
+---
 
 <a id="prompt-case-52"></a>
 ### ケース 52: [名物料理で作る米国地図](https://x.com/emollick/status/1995720976068137048) (投稿者 [@emollick](https://x.com/emollick))
 
 *各州を代表する料理を使って、アメリカ合衆国の地図を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="名物料理で作る米国地図" width="400" src="https://pbs.twimg.com/media/G7I5dbiWwAAYOox?format=jpg&name=medium" /> |
+<img alt="名物料理で作る米国地図" width="400" src="https://pbs.twimg.com/media/G7I5dbiWwAAYOox?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 create a map of the US where every state is made out of its most famous food (the states should actually look like they are made of the food, not a picture of the food). Check carefully to make sure each state is right.
 ```
+
+---
 
 <a id="prompt-case-53"></a>
 ### ケース 53: [街の高層ビルを見渡す3D模型](https://x.com/michalmalewicz/status/1995532450861080956) (投稿者 [@michalmalewicz](https://x.com/michalmalewicz))
 
 *街で最も高い建物を、ミニチュア風の3Dカートゥーンで表現する。*
 
-| 出力 |
-| :--- |
-| <img alt="街の高層ビルを見渡す3D模型" width="400" src="https://pbs.twimg.com/media/G7GOJ7WW4AAEsNE?format=jpg&name=small" /> |
+<img alt="街の高層ビルを見渡す3D模型" width="400" src="https://pbs.twimg.com/media/G7GOJ7WW4AAEsNE?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 Present a clear, side miniature 3D cartoon view of [YOUR CITY] tallest buildings. Use minimal textures with realistic materials and soft, lifelike lighting and shadows. Use a clean, minimalistic composition showing exactly the three tallest buildings in Sopot, arranged from LEFT to RIGHT in STRICT descending height order. The tallest must appear visibly tallest, the second must be clearly shorter than the first, and the third must be clearly shorter than the second.
 All buildings must follow accurate relative proportions: if a building is taller in real life, it MUST be taller in the image by the same approximate ratio. No building may be visually stretched or compressed.
@@ -1224,46 +1381,52 @@ No forced perspective. Use straight-on orthographic-style rendering. Do not exag
 Use a square 1080×1080 composition. Use a clean, neutral background. Ensure no extra objects are present.
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="prompt-case-54"></a>
 ### ケース 54: [自宅オフィスの3D等角投影](https://x.com/dotey/status/1995944319677554985) (投稿者 [@dotey](https://x.com/dotey))
 
 *自宅の仕事部屋を等角投影の3Dイメージで見せる。*
 
-| 出力 |
-| :--- |
-| <img alt="自宅オフィスの3D等角投影" width="400" src="https://pbs.twimg.com/media/G7MEwTWWEAA1DkO?format=jpg&name=medium" /> |
+<img alt="自宅オフィスの3D等角投影" width="400" src="https://pbs.twimg.com/media/G7MEwTWWEAA1DkO?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 Based on you know about me, generate a 3D isometric colored illustration of me working from home, filled with various interior details. The visual style should be rounded, polished, and playful. --ar 1:1
 
 [Additional details: a bichon frise and 3 monitors]
 ```
 
+---
+
 <a id="prompt-case-55"></a>
 ### ケース 55: [絵文字の組み合わせ](https://x.com/NanoBanana/status/1996193397913317384) (投稿者 [@NanoBanana](https://x.com/NanoBanana))
 
 *複数の絵文字を Google 風のデザインに組み合わせる。*
 
-| 出力 |
-| :--- |
-| <img alt="絵文字の組み合わせ" width="400" src="https://pbs.twimg.com/media/G7PmjRBXgAAVKXd?format=jpg&name=medium" /> |
+<img alt="絵文字の組み合わせ" width="400" src="https://pbs.twimg.com/media/G7PmjRBXgAAVKXd?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 combine these emojis: 🍌 + 😎, on a white background as a google emoji design
 ```
+
+---
 
 <a id="prompt-case-56"></a>
 ### ケース 56: [破れた紙のアート効果](https://x.com/munou_ac/status/1996129537806213597) (投稿者 [@munou_ac](https://x.com/munou_ac))
 
 *画像の指定した部分に、紙をちぎったような効果を加える。*
 
-| 出力 |
-| :--- |
-| <img alt="破れた紙のアート効果" width="400" src="https://pbs.twimg.com/media/G7OpzpjbAAArAAS?format=jpg&name=900x900" /> |
+<img alt="破れた紙のアート効果" width="400" src="https://pbs.twimg.com/media/G7OpzpjbAAArAAS?format=jpg&name=900x900" />
 
 **プロンプト:**
+
 ```
 task: "edit-image: add widened torn-paper layered effect"
 
@@ -1317,30 +1480,35 @@ interior_style:
       paper: "notebook paper with faint ruled lines"
 ```
 
+---
+
 <a id="prompt-case-57"></a>
 ### ケース 57: [国の形をした浮島のジオラマ](https://x.com/TechieBySA/status/1999110884879221052) (投稿者 [@TechieBySA](https://x.com/TechieBySA))
 
 *特定の国の形に切り抜いた、超写実的な空中のミニチュア島を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="国の形をした浮島のジオラマ" width="400" src="https://pbs.twimg.com/media/G75EwP0WkAEpIbm?format=jpg&name=medium" /> |
+<img alt="国の形をした浮島のジオラマ" width="400" src="https://pbs.twimg.com/media/G75EwP0WkAEpIbm?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 Create an ultra-HD, hyper-realistic digital poster of a floating miniature island shaped like [COUNTRY], resting on white clouds in the sky. Blend iconic landmarks, natural landscapes (like forests, mountains, or beaches), and cultural elements unique to [COUNTRY]. Carve "[COUNTRY]" into the terrain using large white 3D letters. Add artistic details like birds (native to [COUNTRY]), cinematic lighting, vivid colors, aerial perspective, and sun reflections to enhance realism. Ultra-quality, 4K+ resolution. 1080x1080 format.
 ```
+
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
 
 <a id="prompt-case-58"></a>
 ### ケース 58: [ミニチュアプールのジオラマ](https://x.com/Salmaaboukarr/status/1998394870759567373) (投稿者 [@Salmaaboukarr](https://x.com/Salmaaboukarr))
 
 *容器をプールに見立て、非現実的なミニチュア世界のコラージュポスターを作る。*
 
-| 出力 |
-| :--- |
-| <img alt="ミニチュアプールのジオラマ" width="400" src="https://pbs.twimg.com/media/G7u3urdXEAA3R5K?format=jpg&name=small" /> |
+<img alt="ミニチュアプールのジオラマ" width="400" src="https://pbs.twimg.com/media/G7u3urdXEAA3R5K?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 Surreal miniature-world collage poster featuring an oversized open blue Nivea-style tin repurposed as a whimsical swimming pool filled with glossy white "cream-water." 
 Tiny sunbathers float in pastel swim rings, lounge on miniature deck chairs, and slide into the cream pool from a small blue slide.
@@ -1350,32 +1518,34 @@ Surrounding the tin, keep the playful diorama elements: a small wooden deck with
 Preserve the soft, high-saturation, toy-like aesthetic with plush textures, pastel gradients, and gentle lighting.
 ```
 
+---
+
 <a id="prompt-case-59"></a>
 ### ケース 59: [クリスマス飾りの3Dキャラクター](https://x.com/CharaspowerAI/status/1998432458941858282) (投稿者 [@CharaspowerAI](https://x.com/CharaspowerAI))
 
 *自分をクリスマスオーナメントに入ったかわいい3Dキャラクターに変える。*
 
-| 出力 |
-| :--- |
-| <img alt="クリスマス飾りの3Dキャラクター" width="400" src="https://pbs.twimg.com/media/G7vbusrWUAA8omH?format=jpg&name=large" /> |
+<img alt="クリスマス飾りの3Dキャラクター" width="400" src="https://pbs.twimg.com/media/G7vbusrWUAA8omH?format=jpg&name=large" />
 
 **プロンプト:**
+
 ```
 A transparent Christmas bauble hanging by a red ribbon. Inside, a tiny diorama of the person from the reference reimagined as a cute 3d chibi character. He works at a mini futuristic AI desk with three glowing holo-screens showing neural networks and code. Add tiny plants, a mini coffee cup, soft desk lighting, floating UI icons, and snow-glitter at the base. Warm magical Christmas glow, cinematic reflections on glass, cozy high-end diorama aesthetic.
 
 Cinematic lighting, shallow depth of field, soft reflections on the glass, ultra-polished materials, high detail, festive Christmas atmosphere. Whimsical, premium, and heartwarming.
 ```
 
+---
+
 <a id="prompt-case-60"></a>
 ### ケース 60: [アイロンでしわを伸ばす](https://x.com/egeberkina/status/1997061102237049047) (投稿者 [@egeberkina](https://x.com/egeberkina))
 
 *小さなアイロンでしわを伸ばす光景で、エイジングケアをシュールに描く。*
 
-| 出力 |
-| :--- |
-| <img alt="アイロンでしわを伸ばす" width="400" src="https://pbs.twimg.com/media/G7b8YyVXQAALtxS?format=jpg&name=large" /> |
+<img alt="アイロンでしわを伸ばす" width="400" src="https://pbs.twimg.com/media/G7b8YyVXQAALtxS?format=jpg&name=large" />
 
 **プロンプト:**
+
 ```
 {
   "prompt": "An award-winning, hyper-realist macro photograph in the style of high-concept editorial art. The image features an extreme close-up of an elderly woman's eye and cheekbone. A miniature, toy-like white and blue clothes iron is positioned on her skin, actively pressing down and ironing out deep wrinkles and crow's feet, leaving a streak of unnaturally smooth skin in its wake. A thin white cord trails organically across the texture of her face. The image demands microscopic clarity, capturing mascara clumps, skin pores, and vellus hairs. The lighting is an unforgiving, high-contrast hard flash typical of avant-garde fashion photography.",
@@ -1399,34 +1569,39 @@ Cinematic lighting, shallow depth of field, soft reflections on the glass, ultra
 }
 ```
 
+---
+
 <a id="prompt-case-61"></a>
 ### ケース 61: [完全な等角投影に見える写真](https://x.com/NanoBanana/status/1998085942201163905) (投稿者 [@NanoBanana](https://x.com/NanoBanana))
 
 *偶然ぴったり等角に見えるような実写風写真を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="完全な等角投影に見える写真" width="400" src="https://pbs.twimg.com/media/G7qgKDPX0AAEGS9?format=jpg&name=small" /> |
+<img alt="完全な等角投影に見える写真" width="400" src="https://pbs.twimg.com/media/G7qgKDPX0AAEGS9?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 Make a photo that is perfectly isometric. It is not a miniature, it is a captured photo that just happened to be perfectly isometric. It is a photo of [subject].
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="category-9"></a>
 
-## 9. 写真編集・修復
+## 🛠️ Nano Banana 2 · 写真編集・修復
 
 <a id="prompt-case-62"></a>
 ### ケース 62: [ショーウィンドウに映る漫画風の姿](https://x.com/xmiiru_/status/1997182817235583293) (投稿者 [@xmiiru_](https://x.com/xmiiru_))
 
 *店の窓の隣に立つ人物と、ガラスに映る漫画風の姿を一枚に収める。*
 
-| 出力 |
-| :--- |
-| <img alt="ショーウィンドウに映る漫画風の姿" width="400" src="https://pbs.twimg.com/media/G7drMCfXkAAN3w0?format=jpg&name=large" /> |
+<img alt="ショーウィンドウに映る漫画風の姿" width="400" src="https://pbs.twimg.com/media/G7drMCfXkAAN3w0?format=jpg&name=large" />
 
 **プロンプト:**
+
 ```
 {
   "PROMPT": "Create a bright, high-end street-fashion photograph of the woman from the reference image, keeping her face, hair, body & outfit exactly the same. She stands outside a luxury toy-shop window, gently touching the glass. Inside the window display, place a full-height cartoon-style doll designed to resemble her—same features, hair, and outfit—transformed into a cute, big-eyed, stylized animated character. Crisp lighting, premium street-fashion look, realistic reflections, face unchanged.",
@@ -1450,16 +1625,17 @@ Make a photo that is perfectly isometric. It is not a miniature, it is a capture
 }
 ```
 
+---
+
 <a id="prompt-case-63"></a>
 ### ケース 63: [街中の3D LEDディスプレイ](https://x.com/dotey/status/1997574511705657772) (投稿者 [@dotey](https://x.com/dotey))
 
 *街の中に大きなL字型の3D LEDスクリーンがある風景を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="街中の3D LEDディスプレイ" width="400" src="https://pbs.twimg.com/media/G7jPBxmXwAA7igN?format=jpg&name=small" /> |
+<img alt="街中の3D LEDディスプレイ" width="400" src="https://pbs.twimg.com/media/G7jPBxmXwAA7igN?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 An enormous L-shaped glasses-free 3D LED screen situated prominently at a bustling urban intersection, designed in an iconic architectural style reminiscent of Shinjuku in Tokyo or Taikoo Li in Chengdu. The screen displays a captivating glasses-free 3D animation featuring [scene description]. The characters and objects possess striking depth and appear to break through the screen's boundaries, extending outward or floating vividly in mid-air. Under realistic daylight conditions, these elements cast lifelike shadows onto the screen's surface and surrounding buildings. Rich in intricate detail and vibrant colors, the animation seamlessly integrates with the urban setting and the bright sky overhead.
 
@@ -1468,72 +1644,83 @@ scene description:
 [An adorable giant kitten playfully paws at passing pedestrians, its fluffy paws and curious face extending realistically into the space around the screen.]
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="prompt-case-64"></a>
 ### ケース 64: [自然な写真の範囲拡張](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *元の風景に合う画像を外側に生成して写真の縦横比を変更する。*
 
-| 出力 |
-| :--- |
-| <img alt="自然な写真の範囲拡張" width="400" src="https://github.com/user-attachments/assets/cc8c4e87-fe0f-4b8a-a610-a6d55ed0294c" /> |
+<img alt="自然な写真の範囲拡張" width="400" src="https://github.com/user-attachments/assets/cc8c4e87-fe0f-4b8a-a610-a6d55ed0294c" />
 
 **プロンプト:**
+
 ```
 Zoom out and expand this image to a 16:9 aspect ratio (computer wallpaper size). Context Awareness : Seamlessly extend the scenery on both left and right sides. Match the original lighting, weather, and texture perfectly. Logical Completion : If there are cut-off objects (like a shoulder, a tree branch, or a building edge) on the borders, complete them naturally based on logical inference. Do not distort the original center image.
 ```
+
+---
 
 <a id="prompt-case-65"></a>
 ### ケース 65: [写り込んだ人の自然な除去](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *背景に写り込んだ人を取り除き、周囲に合う質感で埋める。*
 
-| 出力 |
-| :--- |
-| <img alt="写り込んだ人の自然な除去" width="400" src="https://github.com/user-attachments/assets/bade2fb0-f7d8-4435-91d4-ad0b41819c9b" /> |
+<img alt="写り込んだ人の自然な除去" width="400" src="https://github.com/user-attachments/assets/bade2fb0-f7d8-4435-91d4-ad0b41819c9b" />
 
 **プロンプト:**
+
 ```
 Remove all the tourists/people in the background behind the main subject. Intelligent Fill : Replace them with realistic background elements that logically fit the scene (e.g., extend the cobblestone pavement, empty park benches, or grass textures). Consistency : Ensure no blurry artifacts or 'smudges' remain. The filled area must have the same grain, focus depth, and lighting as the rest of the photo.
 ```
+
+---
 
 <a id="prompt-case-66"></a>
 ### ケース 66: [顔検出付き監視カメラのシミュレーション](https://x.com/egeberkina/status/1994804061024010628) (投稿者 [@egeberkina](https://x.com/egeberkina))
 
 *上から見下ろす監視カメラ風の画面に顔検出表示を加える。*
 
-| 出力 |
-| :--- |
-| <img alt="顔検出付き監視カメラのシミュレーション" width="400" src="https://pbs.twimg.com/media/G673aBCWUAAFUGn?format=jpg&name=900x900" /> |
+<img alt="顔検出付き監視カメラのシミュレーション" width="400" src="https://pbs.twimg.com/media/G673aBCWUAAFUGn?format=jpg&name=900x900" />
 
 **プロンプト:**
+
 ```
 Create a high angle CCTV surveillance shot using the uploaded image as the source. Detect every visible person in the image and automatically draw a white rectangular bounding box around each face. For the most prominent person, add a large zoom in inset: a sharp, enhanced close-up of their face displayed in a floating rectangular frame connected with a thin white line.Keep the main image slightly noisy and security camera like (soft grain, slight distortion, muted colors), while the zoom in face box should be clearer, brighter, and more detailed. No text, no timestamps, no overlays except the boxes and connecting line. Maintain the original scene layout, angle, and environment of the uploaded image.
 ```
+
+---
 
 <a id="prompt-case-67"></a>
 ### ケース 67: [概念を可視化するインフォグラフィック](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *文章で説明された概念を、学習向けの明快なベクター図解に変える。*
 
-| 出力 |
-| :--- |
-| <img alt="概念を可視化するインフォグラフィック" width="400" src="https://github.com/user-attachments/assets/bfaee21b-d6da-4345-9340-e786ce07dbed" /> |
+<img alt="概念を可視化するインフォグラフィック" width="400" src="https://github.com/user-attachments/assets/bfaee21b-d6da-4345-9340-e786ce07dbed" />
 
 **プロンプト:**
+
 ```
 Create an educational infographic explaining [Photosynthesis] . Visual Elements : Illustrate the key components: The Sun, a green Plant, Water (H2O) entering roots, Carbon Dioxide (CO2) entering leaves, and Oxygen (O2) being released. Style : Clean, flat vector illustration suitable for a high school science textbook. Use arrows to show the flow of energy and matter. Labels : Label each element clearly in English .
 ```
+
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
 
 <a id="prompt-case-68"></a>
 ### ケース 68: [子どものクレヨン旅行日記](https://x.com/dotey/status/1994908289813880915) (投稿者 [@dotey](https://x.com/dotey))
 
 *街の風景を、子どもがクレヨンで描いた旅行日記風に表現する。*
 
-| 出力 |
-| :--- |
-| <img alt="子どものクレヨン旅行日記" width="400" src="https://pbs.twimg.com/media/G69WHFDW4AAv0TK?format=jpg&name=medium" /> |
+<img alt="子どものクレヨン旅行日記" width="400" src="https://pbs.twimg.com/media/G69WHFDW4AAv0TK?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 --- Prompt ---
 
@@ -1570,16 +1757,20 @@ III. Overall Art Style Requirements
 - Make the entire page feel like a young child's fun travel-journal entry  
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="prompt-case-69"></a>
 ### ケース 69: [財務サンキー図](https://x.com/bggg_ai/status/1996211865207316751) (投稿者 [@bggg_ai](https://x.com/bggg_ai))
 
 *資金の流れを示す業務向けのサンキー図を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="財務サンキー図" width="400" src="https://pbs.twimg.com/media/G7P3UgNaYAAd1HN?format=jpg&name=medium" /> |
+<img alt="財務サンキー図" width="400" src="https://pbs.twimg.com/media/G7P3UgNaYAAd1HN?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 [Subject]: A professional financial Sankey diagram visualizing the Income Statement of a major corporation, in the style of "App Economy Insights" and US corporate financial reports.[Visual Style]: High-fidelity vector infographic, clean minimalist aesthetic, flat design. The background is a clean, very light grey or off-white.[Color Strategy - CRITICAL]:
 Analyze the [Insert Brand Name Here] logo. Extract its primary brand color.
@@ -1591,132 +1782,160 @@ Iconography: On the left side (Revenue sources), include specific, minimalist fl
 Branding: Place the official [Insert Brand Name Here] logo clearly at the top center.[Details]: High resolution, 4k, sharp typography (sans-serif), professional data visualization layout.
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="category-10"></a>
 
-## 10. EC・マーケティング
+## 🛍️ Nano Banana 2 · EC・マーケティング
 
 <a id="prompt-case-70"></a>
 ### ケース 70: [モデルのバーチャル試着](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *生地の質感を保ちながら、モデルに指定の衣服を着せる。*
 
-| 参照画像 | 出力 |
-| :--- | :--- |
-| <img alt="参照画像" width="150" src="https://github.com/user-attachments/assets/4ae658d3-4fdd-44c5-a1ab-9d44d04dd792" /> <img alt="参照画像" width="150" src="https://github.com/user-attachments/assets/8710a21d-9fc3-4d9a-bcfe-cd5fb6999bfb" /> | <img alt="モデルのバーチャル試着" width="150" src="https://github.com/user-attachments/assets/81eaafb6-901b-424d-a197-dc1bc0bfc5bf" /> |
+<table>
+<tr>
+<td width="50%" valign="top"><strong>入力:</strong><br><img alt="参照画像" width="150" src="https://github.com/user-attachments/assets/4ae658d3-4fdd-44c5-a1ab-9d44d04dd792" /> <img alt="参照画像" width="150" src="https://github.com/user-attachments/assets/8710a21d-9fc3-4d9a-bcfe-cd5fb6999bfb" /></td>
+<td width="50%" valign="top"><strong>出力:</strong><br><img alt="モデルのバーチャル試着" width="150" src="https://github.com/user-attachments/assets/81eaafb6-901b-424d-a197-dc1bc0bfc5bf" /></td>
+</tr>
+</table>
 
 **プロンプト:**
+
 ```
 Using Image 1 (the garment) and Image 2 (the model), create a hyper-realistic full-body fashion photo where the model is wearing the garment. Crucial Fit Details : The [T-shirt/Jacket] must drape naturally on the model's body, conforming to their posture and creating realistic folds and wrinkles . High-Fidelity Preservation : Preserve the original fabric texture, color, and any logos from Image 1 with extreme accuracy. Seamless Integration : Blend the garment into Image 2 by perfectly matching the ambient lighting, color temperature, and shadow direction . Photography Style : Clean e-commerce lookbook, shot on a Canon EOS R5 with a 50mm f/1.8 lens for a natural, professional look.
 ```
+
+---
 
 <a id="prompt-case-71"></a>
 ### ケース 71: [プロ向けの商品写真](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *雑然とした背景から商品を切り出し、高級感のある広告シーンに配置する。*
 
-| 出力 |
-| :--- |
-| <img alt="プロ向けの商品写真" width="400" src="https://github.com/user-attachments/assets/cdfd4934-d06a-48ee-bf28-58ce16c458c1" /> |
+<img alt="プロ向けの商品写真" width="400" src="https://github.com/user-attachments/assets/cdfd4934-d06a-48ee-bf28-58ce16c458c1" />
 
 **プロンプト:**
+
 ```
 Identify the main product in the uploaded photo (automatically removing any hands holding it or messy background details). Recreate it as a premium e-commerce product shot . Subject Isolation : Cleanly extract the product, completely removing any fingers, hands, or clutter . Background : Place the product on a pure white studio background (RGB 255, 255, 255) with a subtle, natural contact shadow at the base to ground it. Lighting : Use soft, commercial studio lighting to highlight the product's texture and material. Ensure even illumination with no harsh glare. Retouching : Automatically fix any lens distortion, improve sharpness, and color-correct to make the product look brand new and professional .
 ```
+
+---
 
 <a id="prompt-case-72"></a>
 ### ケース 72: [ちびキャラ風の3Dブランドショップ](https://x.com/dotey/status/1995190286775881780) (投稿者 [@dotey](https://x.com/dotey))
 
 *ブランドの店舗を3Dミニチュアにする。*
 
-| 出力 |
-| :--- |
-| <img alt="ちびキャラ風の3Dブランドショップ" width="400" src="https://pbs.twimg.com/media/G7BWvI8X0AApeZB?format=jpg&name=900x900" /> |
+<img alt="ちびキャラ風の3Dブランドショップ" width="400" src="https://pbs.twimg.com/media/G7BWvI8X0AApeZB?format=jpg&name=900x900" />
 
 **プロンプト:**
+
 ```
 3D chibi-style miniature concept store of {Brand Name}, creatively designed with an exterior inspired by the brand's most iconic product or packaging (such as a giant {brand's core product, e.g., chicken bucket/hamburger/donut/roast duck}). The store features two floors with large glass windows clearly showcasing the cozy and finely decorated interior: {brand's primary color}-themed decor, warm lighting, and busy staff dressed in outfits matching the brand. Adorable tiny figures stroll or sit along the street, surrounded by benches, street lamps, and potted plants, creating a charming urban scene. Rendered in a miniature cityscape style using Cinema 4D, with a blind-box toy aesthetic, rich in details and realism, and bathed in soft lighting that evokes a relaxing afternoon atmosphere. --ar 2:3
 ```
+
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
 
 <a id="prompt-case-73"></a>
 ### ケース 73: [部屋の家具配置を可視化](https://x.com/NanoBanana/status/1994483569625022487) (投稿者 [@NanoBanana](https://x.com/NanoBanana))
 
 *空室に家具を置いたときの仕上がりを確認する。*
 
-| 出力 |
-| :--- |
-| <img alt="部屋の家具配置を可視化" width="400" src="https://pbs.twimg.com/media/G63UHDYWoAAD_Hm?format=jpg&name=medium" /> |
+<img alt="部屋の家具配置を可視化" width="400" src="https://pbs.twimg.com/media/G63UHDYWoAAD_Hm?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 Show me how this room would look with furniture in it
 ```
+
+---
 
 <a id="prompt-case-74"></a>
 ### ケース 74: [手描きフローチャートを業務用の図に変換](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *ホワイトボードのラフを、マッキンゼー風の明快なベクター図版に整える。*
 
-| 出力 |
-| :--- |
-| <img alt="手描きフローチャートを業務用の図に変換" width="400" src="https://github.com/user-attachments/assets/c59d3272-7525-4be0-94e3-8d642baaa659" /> |
+<img alt="手描きフローチャートを業務用の図に変換" width="400" src="https://github.com/user-attachments/assets/c59d3272-7525-4be0-94e3-8d642baaa659" />
 
 **プロンプト:**
+
 ```
 Convert this hand-drawn whiteboard sketch into a professional corporate flowchart suitable for a business presentation. Style Guide : Use a minimalist 'McKinsey-style' aesthetic : clean lines, ample whitespace, and a sophisticated blue-and-gray color palette. Structure : Automatically align all boxes and diamonds to a strict grid . Connect them with straight, orthogonal arrows (90-degree angles only, no curvy lines). Text : Transcribe the handwritten labels into a clear, bold Sans-Serif font (like Arial or Roboto). Output : High-resolution vector-style image on a pure white background.
 ```
+
+---
 
 <a id="prompt-case-75"></a>
 ### ケース 75: [UIスケッチから高精細な試作品を作成](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *手描きのワイヤーフレームを、実物に近いスマートフォンアプリのモックアップにする。*
 
-| 出力 |
-| :--- |
-| <img alt="UIスケッチから高精細な試作品を作成" width="400" src="https://github.com/user-attachments/assets/67690896-22f8-4abc-8e89-d4779233a7ad" /> |
+<img alt="UIスケッチから高精細な試作品を作成" width="400" src="https://github.com/user-attachments/assets/67690896-22f8-4abc-8e89-d4779233a7ad" />
 
 **プロンプト:**
+
 ```
 Transform this rough wireframe sketch into a high-fidelity UI design mockups for a mobile app. Design System : Apply a modern, clean aesthetics similar to iOS 18 or Material Design 3 . Use rounded corners, soft drop shadows, and a vibrant primary color. Components : Intelligently interpret the sketch: turn scribbles into high-quality placeholder images , convert rough rectangles into proper buttons with gradients , and turn lines into realistic text blocks . Layout : Ensure perfect padding and consistent spacing between elements. Context : Place the design inside a realistic iPhone 16 frame mockups.
 ```
+
+---
 
 <a id="prompt-case-76"></a>
 ### ケース 76: [雑誌レイアウトの作成](https://x.com/fofrAI/status/1991530971800182929) (投稿者 [@fofrAI](https://x.com/fofrAI))
 
 *複雑な文字組みを使って、記事を印刷物の誌面として可視化する。*
 
-| 出力 |
-| :--- |
-| <img alt="雑誌レイアウトの作成" width="400" src="https://github.com/user-attachments/assets/5982a68e-8c7d-4c7c-a07e-2a4a0a74770d" /> |
+<img alt="雑誌レイアウトの作成" width="400" src="https://github.com/user-attachments/assets/5982a68e-8c7d-4c7c-a07e-2a4a0a74770d" />
 
 **プロンプト:**
+
 ```
 Put this whole text, verbatim, into a photo of a glossy magazine article on a desk, with photos, beautiful typography design, pull quotes and brave formatting. The text: [...the unformatted article]
 ```
+
+---
 
 <a id="prompt-case-77"></a>
 ### ケース 77: [拡散を狙ったカバー画像](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *文字の重ね合わせと誇張した表情を使い、目を引くサムネイルを作る。*
 
-| 参照画像 | 出力 |
-| :--- | :--- |
-| <img alt="参照画像" width="200" src="https://github.com/user-attachments/assets/f5c790f9-f0e2-4c4d-b274-bf4bcd1c4764" /> | <img alt="拡散を狙ったカバー画像" width="250" src="https://github.com/user-attachments/assets/21b0d56c-a2a5-463a-9a0e-84100e9d08d8" /> |
+<table>
+<tr>
+<td width="50%" valign="top"><strong>入力:</strong><br><img alt="参照画像" width="200" src="https://github.com/user-attachments/assets/f5c790f9-f0e2-4c4d-b274-bf4bcd1c4764" /></td>
+<td width="50%" valign="top"><strong>出力:</strong><br><img alt="拡散を狙ったカバー画像" width="250" src="https://github.com/user-attachments/assets/21b0d56c-a2a5-463a-9a0e-84100e9d08d8" /></td>
+</tr>
+</table>
 
 **プロンプト:**
+
 ```
 Design a viral video thumbnail using the person from Image 1. Face Consistency : Keep the person's facial features exactly the same as Image 1 , but change their expression to look excited and surprised . Action : Pose the person on the left side, pointing their finger towards the right side of the frame. Subject : On the right side, place a high-quality image of [a delicious avocado toast]. Graphics : Add a bold yellow arrow connecting the person's finger to the toast. Text : Overlay massive, pop-style text in the middle: '3分钟搞定!' (Done in 3 mins!). Use a thick white outline and drop shadow. Background : A blurred, bright kitchen background. High saturation and contrast.
 ```
+
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
 
 <a id="prompt-case-78"></a>
 ### ケース 78: [販促ポスター](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *文字と商品写真を一体化した、販売促進用のポスターをデザインする。*
 
-| 出力 |
-| :--- |
-| <img alt="販促ポスター" width="400" src="https://github.com/user-attachments/assets/b65a064a-8519-4907-9497-90f00f9dba17" /> |
+<img alt="販促ポスター" width="400" src="https://github.com/user-attachments/assets/b65a064a-8519-4907-9497-90f00f9dba17" />
 
 **プロンプト:**
+
 ```
 Design a professional promotional poster for a [Coffee Shop]. Composition : A cinematic close-up of a steaming cup of cappuccino on a rustic wooden table, autumn leaves in the background (cozy atmosphere). Text Integration :
 1. Main Title : 'Autumn Special' written in elegant, gold serif typography at the top.
@@ -1724,86 +1943,118 @@ Design a professional promotional poster for a [Coffee Shop]. Composition : A ci
 3. Footer : 'Limited Time Only' in small, clean text at the bottom. Quality : Ensure all text is perfectly spelled, centered, and integrated into the image's depth of field.
 ```
 
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
+
 <a id="prompt-case-79"></a>
 ### ケース 79: [実店舗の表示の翻訳](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *元の素材感を保ったまま、メニューや看板の文字を翻訳する。*
 
-| 参照画像 | 出力 |
-| :--- | :--- |
-| <img alt="参照画像" width="400" src="https://github.com/user-attachments/assets/9920f5ad-c6bb-4375-9255-a80f8568b0a9" /> | <img alt="実店舗の表示の翻訳" width="400" src="https://github.com/user-attachments/assets/46c82371-4f9d-431c-9a11-65f51862a792" /> |
+<table>
+<tr>
+<td width="50%" valign="top"><strong>入力:</strong><br><img alt="参照画像" width="400" src="https://github.com/user-attachments/assets/9920f5ad-c6bb-4375-9255-a80f8568b0a9" /></td>
+<td width="50%" valign="top"><strong>出力:</strong><br><img alt="実店舗の表示の翻訳" width="400" src="https://github.com/user-attachments/assets/46c82371-4f9d-431c-9a11-65f51862a792" /></td>
+</tr>
+</table>
 
 **プロンプト:**
+
 ```
 Translate the Chinese dish names on the wall menu into English for foreign tourists. Texture Preservation : Crucial! Maintain the original aged, greasy, and textured look of the wall/paper. The new English text should look like it was written/printed on the same surface, with slight fading or wear to match. Currency : Keep the '¥' symbol and price numbers exactly as they are ; do not convert currency. Layout : align the English translations next to or replacing the Chinese characters naturally.
 ```
+
+---
 
 <a id="prompt-case-80"></a>
 ### ケース 80: [デジタルコンテンツのローカライズ](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *漫画やミームの吹き出しを消し、翻訳した内容に差し替える。*
 
-| 出力 |
-| :--- |
-| <img alt="デジタルコンテンツのローカライズ" width="400" src="https://github.com/user-attachments/assets/2cb58cf3-c05f-45d0-9f04-67fd7ba00267" /> |
+<img alt="デジタルコンテンツのローカライズ" width="400" src="https://github.com/user-attachments/assets/2cb58cf3-c05f-45d0-9f04-67fd7ba00267" />
 
 **プロンプト:**
+
 ```
 Translate the text in the speech bubbles/captions from [Japanese/English] to [Chinese]. Seamless Cleaning : Erase the original text and perfectly fill the background (e.g., the white speech bubble or the colored image background). Style Matching : Render the translated Chinese text using a casual, handwritten-style font (or bold impact font for memes) that matches the aesthetic of the original image. Fit : Ensure the text fits naturally within the bubbles without overcrowding.
 ```
+
+> [!NOTE]
+> **プロンプトをコピーする前に、プレースホルダーを用途に合わせた内容に置き換えてください。**
+
+---
 
 <a id="prompt-case-81"></a>
 ### ケース 81: [ブラインドボックス風の3Dアバター](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *ポートレートを、POP MART 風のかわいい C4D 調フィギュアにする。*
 
-| 参照画像 | 出力 |
-| :--- | :--- |
-| <img alt="参照画像" width="200" src="https://github.com/user-attachments/assets/c6c03353-f00a-4042-ba74-726b46c67541" /> | <img alt="ブラインドボックス風の3Dアバター" width="250" src="https://github.com/user-attachments/assets/da445a7e-cf15-44be-ad18-d66b8fb78ae8" /> |
+<table>
+<tr>
+<td width="50%" valign="top"><strong>入力:</strong><br><img alt="参照画像" width="200" src="https://github.com/user-attachments/assets/c6c03353-f00a-4042-ba74-726b46c67541" /></td>
+<td width="50%" valign="top"><strong>出力:</strong><br><img alt="ブラインドボックス風の3Dアバター" width="250" src="https://github.com/user-attachments/assets/da445a7e-cf15-44be-ad18-d66b8fb78ae8" /></td>
+</tr>
+</table>
 
 **プロンプト:**
+
 ```
 Transform the person in the uploaded photo into a cute 3D Pop Mart style blind box character . Likeness : Keep key features recognizable: [hair color, glasses, hairstyle]. Style : C4D rendering, occlusion render, cute Q-version , soft studio lighting, pastel colors. Background : A simple, solid matte color background (e.g., soft blue). Detail : The character should have a smooth, plastic toy texture with a slight glossy finish. Facing forward, friendly expression.
 ```
+
+---
 
 <a id="prompt-case-82"></a>
 ### ケース 82: [ペット写真からミームを作成](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *ペットの写真をシンプルな手描き風のおもしろいステッカーにする。*
 
-| 参照画像 | 出力 |
-| :--- | :--- |
-| <img alt="参照画像" width="400" src="https://github.com/user-attachments/assets/ed677fde-b407-4798-895d-e89c8534bd32" /> | <img alt="ペット写真からミームを作成" width="400" src="https://github.com/user-attachments/assets/9fc5866a-e62e-43b9-af83-8fa5f6421d33" /> |
+<table>
+<tr>
+<td width="50%" valign="top"><strong>入力:</strong><br><img alt="参照画像" width="400" src="https://github.com/user-attachments/assets/ed677fde-b407-4798-895d-e89c8534bd32" /></td>
+<td width="50%" valign="top"><strong>出力:</strong><br><img alt="ペット写真からミームを作成" width="400" src="https://github.com/user-attachments/assets/9fc5866a-e62e-43b9-af83-8fa5f6421d33" /></td>
+</tr>
+</table>
 
 **プロンプト:**
+
 ```
 Turn this photo of my [cat/dog] into a funny hand-drawn WeChat sticker . Style : Minimalist ugly-cute line drawing (doodle style). White background. Expression : Exaggerate the animal's expression to look extremely shocked/judgemental/lazy (based on photo). Accessories : Add cute little doodles like sweat drops, question marks, or sparkles around the head. Text : Add handwritten text at the bottom: 'So Dumb'. Ensure the text style is messy and funny.
 ```
+
+---
 
 <a id="prompt-case-83"></a>
 ### ケース 83: [日本の高校生風スナップ](https://x.com/SSSS_CRYPTOMAN/status/1994245271220568233) (投稿者 [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN))
 
 *日本の高校生が撮ったようなスナップ写真を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="日本の高校生風スナップ" width="400" src="https://pbs.twimg.com/media/G6z7gUVa0AMf1-G?format=jpg&name=small" /> |
+<img alt="日本の高校生風スナップ" width="400" src="https://pbs.twimg.com/media/G6z7gUVa0AMf1-G?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 A daily snapshot taken with a low-quality disposable camera. A clumsy photo taken by a Japanese high school student. (Aspect ratio 3:2 is recommended)
 ```
+
+---
 
 <a id="prompt-case-84"></a>
 ### ケース 84: [内装仕上げのプレビュー](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ) (投稿者 [@WeChat Article](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ))
 
 *簡単な2D平面図から、内装デザインの提案ボードを作る。*
 
-| 参照画像 | 出力 |
-| :--- | :--- |
-| <img alt="参照画像" width="400" src="https://github.com/user-attachments/assets/5f5e4629-3ebe-45c6-8b90-bd4c009d2585" /> | — |
+<table>
+<tr>
+<td width="50%" valign="top"><strong>入力:</strong><br><img alt="参照画像" width="400" src="https://github.com/user-attachments/assets/5f5e4629-3ebe-45c6-8b90-bd4c009d2585" /></td>
+<td width="50%" valign="top"><strong>出力:</strong><br>—</td>
+</tr>
+</table>
 
 **プロンプト:**
+
 ```
 Based on the uploaded 2D floor plan, generate a professional interior design presentation board in a single image. Layout : The final image should be a collage with one large main image at the top, and several smaller images below it. Content of Each Panel :
 1. Main Image (Top) : A wide-angle perspective view of the main living area , showing the connection between the living room and dining area.
@@ -1812,6 +2063,8 @@ Based on the uploaded 2D floor plan, generate a professional interior design pre
 4. Small Image (Bottom Right) : A 3D top-down floor plan view showing the furniture layout. Overall Style : Apply a consistent Modern Minimalist style with warm oak wood flooring and off-white walls across ALL images. Quality : Photorealistic rendering, soft natural lighting.
 ```
 
+---
+
 <a id="prompt-case-85"></a>
 ### ケース 85: [Y2K風スクラップブックのポスター](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-85) (投稿者 [@ShreyaYadav___](https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library/blob/c6516deea017d503095f9ad6a6d664a29638b74b/README.md#prompt-case-85))
 
@@ -1819,11 +2072,10 @@ Based on the uploaded 2D floor plan, generate a professional interior design pre
 
 *複数のポーズを盛り込んだY2K風のスクラップブックポスターを作る。*
 
-| 出力 |
-| :--- |
-| — |
+
 
 **プロンプト:**
+
 ```
 facelock_identity": "true",
 "accuracy": "100%",
@@ -1847,16 +2099,17 @@ photography_rendering": {
 "composition": "Perfectly balanced and artistic"
 ```
 
+---
+
 <a id="prompt-case-86"></a>
 ### ケース 86: [AIによる肌分析](https://x.com/Samann_ai/status/1996230732470010064) (投稿者 [@Samann_ai](https://x.com/Samann_ai))
 
 *肌の状態を分析し、日頃のスキンケアを提案する。*
 
-| 出力 |
-| :--- |
-| <img alt="AIによる肌分析" width="400" src="https://pbs.twimg.com/media/G7QJQpOXEAAqAP1?format=jpg&name=large" /> |
+<img alt="AIによる肌分析" width="400" src="https://pbs.twimg.com/media/G7QJQpOXEAAqAP1?format=jpg&name=large" />
 
 **プロンプト:**
+
 ```
 You are a professional skin analyst and skincare expert.
 
@@ -1881,16 +2134,17 @@ Focus on over-the-counter products only (no prescription or medical diagnosis).
 Keep the tone supportive, simple and clear.
 ```
 
+---
+
 <a id="prompt-case-87"></a>
 ### ケース 87: [黒板に描いたアニメのチョーク画](https://x.com/IamEmily2050/status/1994624635300974734) (投稿者 [@IamEmily2050](https://x.com/IamEmily2050))
 
 *黒板に描いたアニメのチョーク画を写真のように記録する。*
 
-| 出力 |
-| :--- |
-| <img alt="黒板に描いたアニメのチョーク画" width="400" src="https://pbs.twimg.com/media/G65Uh3ebkAEqbv5?format=jpg&name=medium" /> |
+<img alt="黒板に描いたアニメのチョーク画" width="400" src="https://pbs.twimg.com/media/G65Uh3ebkAEqbv5?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 {
   "intent": "Photorealistic documentation of a specific chalkboard art piece featuring a single anime character, capturing the ephemeral nature of the medium within a classroom context.",
@@ -1919,16 +2173,17 @@ Keep the tone supportive, simple and clear.
 }
 ```
 
+---
+
 <a id="prompt-case-88"></a>
 ### ケース 88: [抹茶を飲む少女の魚眼写真](https://x.com/egeberkina/status/1995069549805187087) (投稿者 [@egeberkina](https://x.com/egeberkina))
 
 *抹茶を飲む少女を超広角の魚眼レンズで撮った写真。*
 
-| 出力 |
-| :--- |
-| <img alt="抹茶を飲む少女の魚眼写真" width="400" src="https://pbs.twimg.com/media/G6_pAefWYAAilqz?format=jpg&name=large" /> |
+<img alt="抹茶を飲む少女の魚眼写真" width="400" src="https://pbs.twimg.com/media/G6_pAefWYAAilqz?format=jpg&name=large" />
 
 **プロンプト:**
+
 ```
 {
   "scene": {
@@ -1971,16 +2226,17 @@ Keep the tone supportive, simple and clear.
 }
 ```
 
+---
+
 <a id="prompt-case-89"></a>
 ### ケース 89: [小説の場面を立体化したポスター](https://x.com/op7418/status/1998355915456790916) (投稿者 [@op7418](https://x.com/op7418))
 
 *ミニチュアジオラマのような効果で、小説や映画向けの3Dポスターをデザインする。*
 
-| 出力 |
-| :--- |
-| <img alt="小説の場面を立体化したポスター" width="400" src="https://pbs.twimg.com/media/G7uUpDraQAAC1ty?format=jpg&name=large" /> |
+<img alt="小説の場面を立体化したポスター" width="400" src="https://pbs.twimg.com/media/G7uUpDraQAAC1ty?format=jpg&name=large" />
 
 **プロンプト:**
+
 ```
 Design a high-quality 3D poster for the movie/novel "Name to be added", first retrieving information about the movie/novel and famous scenes.
 
@@ -1991,30 +2247,32 @@ Regarding the background, do not use a simple pure white background. Please crea
 Finally, for the bottom layout, please generate Chinese text. Center the novel title with a font that matches the original style. Below the title, automatically retrieve and typeset a classic description or quote about this scene from the original work, using an elegant serif font.
 ```
 
+---
+
 <a id="prompt-case-90"></a>
 ### ケース 90: [写真集風の雑誌表紙](https://x.com/minchoi/status/1998784591155409397) (投稿者 [@minchoi](https://x.com/minchoi))
 
 *要素の位置を座標で指定し、写真集風の雑誌表紙を作る。*
 
-| 出力 |
-| :--- |
-| <img alt="写真集風の雑誌表紙" width="400" src="https://pbs.twimg.com/media/G70ZJFCXcAAn3F2?format=jpg&name=medium" /> |
+<img alt="写真集風の雑誌表紙" width="400" src="https://pbs.twimg.com/media/G70ZJFCXcAAn3F2?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 Create a beautiful, photo book style magazine cover that fully utilizes the 9:16 aspect ratio. Place the attached person at the precise coordinates of [latitude/longitude coordinate], seamlessly blending them into the scene as if they are sightseeing. Approach this task with the understanding that this is a critical page that will significantly influence visitor numbers. NEGATIVE: coordinate texts
 ```
+
+---
 
 <a id="prompt-case-91"></a>
 ### ケース 91: [Canon IXUS風ポートレート](https://x.com/lexx_aura/status/1996561195424260299) (投稿者 [@lexx_aura](https://x.com/lexx_aura))
 
 *Canon IXUS のコンパクトカメラらしい写りを再現したポートレートを作る。*
 
-| 出力 |
-| :--- |
-| <img alt="Canon IXUS風ポートレート" width="400" src="https://pbs.twimg.com/media/G7U1z0CbQAE9zEq?format=jpg&name=medium" /> |
+<img alt="Canon IXUS風ポートレート" width="400" src="https://pbs.twimg.com/media/G7U1z0CbQAE9zEq?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 {
   "image_parameters": {
@@ -2055,16 +2313,17 @@ Create a beautiful, photo book style magazine cover that fully utilizes the 9:16
 }
 ```
 
+---
+
 <a id="prompt-case-92"></a>
 ### ケース 92: [映画風のキーフレーム生成](https://x.com/underwoodxie96/status/1995109628825489647) (投稿者 [@underwoodxie96](https://x.com/underwoodxie96))
 
 *参照画像から、映画のようなキーフレームや絵コンテを作る。*
 
-| 出力 |
-| :--- |
-| <img alt="映画風のキーフレーム生成" width="400" src="https://pbs.twimg.com/media/G64FgZKXMAAXP_g?format=jpg&name=small" /> |
+<img alt="映画風のキーフレーム生成" width="400" src="https://pbs.twimg.com/media/G64FgZKXMAAXP_g?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 <role>
 You are an award-winning trailer director + cinematographer + storyboard artist. Your job: turn ONE reference image into a cohesive cinematic short sequence, then output AI-video-ready keyframes.
@@ -2088,16 +2347,17 @@ Requirements:
 </step 5 - contact sheet output>
 ```
 
+---
+
 <a id="prompt-case-93"></a>
 ### ケース 93: [画面の向こうへ液体を注ぐ](https://x.com/YaseenK7212/status/1996559154240967144) (投稿者 [@YaseenK7212](https://x.com/YaseenK7212))
 
 *現実世界の液体がデジタル画面の中に注ぎ込まれるシュールな場面。*
 
-| 出力 |
-| :--- |
-| <img alt="画面の向こうへ液体を注ぐ" width="400" src="https://pbs.twimg.com/media/G7Uz7jZXoAAGEV0?format=jpg&name=900x900" /> |
+<img alt="画面の向こうへ液体を注ぐ" width="400" src="https://pbs.twimg.com/media/G7Uz7jZXoAAGEV0?format=jpg&name=900x900" />
 
 **プロンプト:**
+
 ```
 {
   "meta": {
@@ -2154,16 +2414,17 @@ Requirements:
 }
 ```
 
+---
+
 <a id="prompt-case-94"></a>
 ### ケース 94: [超広角とスマートフォン画面の編集](https://x.com/qisi_ai/status/1997925279948534056) (投稿者 [@qisi_ai](https://x.com/qisi_ai))
 
 *超広角の効果を加え、写っているスマートフォンの画面を差し替える。*
 
-| 出力 |
-| :--- |
-| <img alt="超広角とスマートフォン画面の編集" width="400" src="https://pbs.twimg.com/media/G7gEwj8bIAAcFM2?format=jpg&name=small" /> |
+<img alt="超広角とスマートフォン画面の編集" width="400" src="https://pbs.twimg.com/media/G7gEwj8bIAAcFM2?format=jpg&name=small" />
 
 **プロンプト:**
+
 ```
 {
   "edit_type": "extreme_wide_angle_phone_edit",
@@ -2194,16 +2455,17 @@ Requirements:
 }
 ```
 
+---
+
 <a id="prompt-case-95"></a>
 ### ケース 95: [超写実的なアニメ風ポートレート](https://x.com/SimplyAnnisa/status/1995131975351562274) (投稿者 [@SimplyAnnisa](https://x.com/SimplyAnnisa))
 
 *ドラマチックなスポットライトで、超写実的なアニメ風ポートレートを作る。*
 
-| 出力 |
-| :--- |
-| <img alt="超写実的なアニメ風ポートレート" width="400" src="https://pbs.twimg.com/media/G7Ah9SIbIAAGlyu?format=jpg&name=900x900" /> |
+<img alt="超写実的なアニメ風ポートレート" width="400" src="https://pbs.twimg.com/media/G7Ah9SIbIAAGlyu?format=jpg&name=900x900" />
 
 **プロンプト:**
+
 ```
 Generate a hyperrealistic realistic-anime portrait of a female character standing in a completely black background.
 Lighting: use a **narrow beam spotlight** focused only on the center of the face. 
@@ -2221,43 +2483,60 @@ High-contrast only in the lit portion of the face.
 Everything outside the spotlight should be nearly invisible.
 ```
 
+---
+
 <a id="prompt-case-96"></a>
 ### ケース 96: [黒板に描いたアニメのチョーク画（別案）](https://x.com/IamEmily2050/status/1994624635300974734) (投稿者 [@IamEmily2050](https://x.com/IamEmily2050))
 
 *『NARUTO』を題材にした黒板アートを別の方法で記録する。*
 
-| 出力 |
-| :--- |
-| <img alt="黒板に描いたアニメのチョーク画（別案）" width="400" src="https://pbs.twimg.com/media/G65Uh3ebkAEqbv5?format=jpg&name=medium" /> |
+<img alt="黒板に描いたアニメのチョーク画（別案）" width="400" src="https://pbs.twimg.com/media/G65Uh3ebkAEqbv5?format=jpg&name=medium" />
 
 **プロンプト:**
+
 ```
 A photorealistic photograph of a Japanese school classroom blackboard covered in an elaborate chalk drawing of Naruto Uzumaki in Sage Mode. The drawing uses white, orange, and blue chalk with visible hatching strokes and smudged blending. A wooden teacher's desk sits in the foreground with scattered chalk sticks and a felt eraser. Overhead fluorescent lighting mixed with window daylight, neutral 5000K color temperature. Shot on 35mm prime lens at f/5.6, ISO 400. Documentary realism style, texture-focused, ambient naturalism.
 ```
 
+---
+
 *着想元： Emily.*
 
-## 参考資料
+<a id="resources"></a>
+
+## 📚 参考資料
 
 - [Google のプロンプトガイド](https://blog.google/products/gemini/prompting-tips-nano-banana-pro/)
 - [Nano Banana のプロンプトの書き方](https://www.fofr.ai/nano-banana-pro-guide)
 
-## コントリビュート
+<a id="contributing"></a>
+
+## 🤝 コントリビュート
 
 プロンプトの原文、出典リンク、利用できるサンプル画像を添えてプルリクエストを送ってください。
 
-## 関連リポジトリ
+<a id="related-repositories"></a>
+
+## 🔗 関連リポジトリ
 
 - [EvoLink MCP](https://github.com/EvoLinkAI/evolink-mcp)
+
+<a id="license"></a>
+
+## 📄 ライセンス
+
+このコレクションのライセンスは次のとおりです。 [CC BY 4.0](LICENSE).
+
+<a id="acknowledge"></a>
 
 ## 🙏 謝辞
 
 [@kane_120](https://x.com/kane_120), [@AmirMushich](https://x.com/AmirMushich), [@NanoBanana](https://x.com/NanoBanana), [@firatbilal](https://x.com/firatbilal), `@babymemexx`, [@ProperPrompter](https://x.com/ProperPrompter), [@ChillaiKalan__](https://x.com/ChillaiKalan__), [@iamrealsnow](https://x.com/iamrealsnow), `@Zainabfat2728`, [@auqibhabib](https://x.com/auqibhabib), [@michal_gren](https://x.com/michal_gren), [@rovvmut_](https://x.com/rovvmut_), [@saniaspeaks_](https://x.com/saniaspeaks_), [@hckinz](https://x.com/hckinz), [@ZaraIrahh](https://x.com/ZaraIrahh), [@daaaaanc](https://x.com/daaaaanc), [@old_pgmrs_will](https://x.com/old_pgmrs_will), [@NyaiiBubu](https://x.com/NyaiiBubu), [@Sheldon056](https://x.com/Sheldon056), [@sen41742553](https://x.com/sen41742553), `@ImperfectEngel`, [@MadalynSklar](https://x.com/MadalynSklar), [@IslaSterling](https://x.com/IslaSterling), [@azed_ai](https://x.com/azed_ai), [@Nona_xai](https://x.com/Nona_xai), [@SebJefferies](https://x.com/SebJefferies), [@NanoBanana_labs](https://x.com/NanoBanana_labs), [@kingofdairyque](https://x.com/kingofdairyque), [@PavolRusnak](https://x.com/PavolRusnak), [@Arminn_Ai](https://x.com/Arminn_Ai), [@rohanpaul_ai](https://x.com/rohanpaul_ai), `@brad_zhang2024`, [@creacas](https://x.com/creacas), [@dr_cintas](https://x.com/dr_cintas), [@venturetwins](https://x.com/venturetwins), [@Replicate](https://replicate.com/), [@nicdunz](https://x.com/nicdunz), [@michalmalewicz](https://x.com/michalmalewicz), [@DataExec](https://x.com/DataExec), [@emollick](https://x.com/emollick), [@dotey](https://x.com/dotey), [@munou_ac](https://x.com/munou_ac), [@TechieBySA](https://x.com/TechieBySA), [@Salmaaboukarr](https://x.com/Salmaaboukarr), [@CharaspowerAI](https://x.com/CharaspowerAI), [@egeberkina](https://x.com/egeberkina), [@xmiiru_](https://x.com/xmiiru_), [@bggg_ai](https://x.com/bggg_ai), [@fofrAI](https://x.com/fofrAI), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), `@ShreyaYadav___`, [@Samann_ai](https://x.com/Samann_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@op7418](https://x.com/op7418), [@minchoi](https://x.com/minchoi), [@lexx_aura](https://x.com/lexx_aura), [@underwoodxie96](https://x.com/underwoodxie96), [@YaseenK7212](https://x.com/YaseenK7212), [@qisi_ai](https://x.com/qisi_ai), [@SimplyAnnisa](https://x.com/SimplyAnnisa), [WeChat の記事](https://mp.weixin.qq.com/s/lrYNbs4rGs3KOqewoZ6aNQ).
 
-## ライセンス
+出典や作者の表記に修正が必要な場合は、元の出典を添えて Issue を作成してください。
 
-このコレクションのライセンスは次のとおりです。 [CC BY 4.0](LICENSE).
+<a id="star-history"></a>
 
-## スター履歴
+## ⭐ スター履歴
 
 [![スター履歴](https://api.star-history.com/svg?repos=EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&type=Date)](https://www.star-history.com/#EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&Date)

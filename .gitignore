@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+.env
+**/.env
+!**/.env.example
+# local run artifacts produced by the skills
+work/
+qa-captures/
+qa-out/
+evolink-tasks.jsonl

@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="agent-skills"></a>
+
+## 🤖 Agent Skills
+
+Nano Banana 3 ile bitmiş iş çıkaran iki ajan becerisi. Bir komutu Claude Code, Codex, Cursor veya başka bir kodlama ajanına yapıştırın, ardından ne yapmak istediğinizi söyleyin.
+
+**🌐 Parallax web sitesi**: bir brief veya tek bir görselden, kaydırdıkça hareket eden 4K 2.5D parallax web sitesi.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+```
+
+**🎭 Live2D tarzı karakter**: tek bir görsel veya tek bir cümleden, fareyi takip eden, göz kırpan ve dudaklarını oynatan etkileşimli bir web karakteri.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+```
+
+Sonra örneğin şöyle isteyin: `nano-banana-parallax ile dağdaki bir çay evi için parallax web sitesi yap` veya `nano-banana-live2d ile bu karakter görselini Live2D tarzı bir avatara dönüştür`.
+
+Görselleri EvoLink üzerinden Nano Banana 3 üretir: [bir API anahtarı oluşturun](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) ve `EVOLINK_API_KEY` olarak ayarlayın; parallax becerisi bağlı bir EvoLink MCP sunucusuyla da çalışır. Ajanlar için kurulum kılavuzu: [llms-install.md](llms-install.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 İçindekiler</summary>
 
+- [🤖 Agent Skills](#agent-skills)
 - [🎬 Nano Banana 3 galerisi](#nano-banana-3-gallery) (456)
   - [🎭 Live2D · Etkileşimli 2D](#live2d) (23)
   - [🌐 Web siteleri · Kaydırma ve etkileşim](#web) (47)
@@ -70,6 +93,8 @@
 
 ### 🎭 Live2D · Etkileşimli 2D
 
+🎭 Kendiniz yapın: [Live2D becerisini kurun](#agent-skills)
+
 <table>
 <tr><td width="33%" valign="top"><a id="case-450"></a><a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831040499642559/gallery.gif" alt="Etkileşimli gölge kuklasını rig’leme" width="100%"></a><br><a href="https://x.com/eliza_huang/status/2130831040499642559"><b>Etkileşimli gölge kuklasını rig’leme</b></a><br><sub><a href="https://x.com/eliza_huang">@eliza_huang</a> · <a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md">Örneği incele</a></sub></td><td width="33%" valign="top"><a id="case-429"></a><a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130820558464135563/image-1.jpg" alt="Live2D için gizli karakter parçalarını ayırma" width="100%"></a><br><a href="https://x.com/sayaka_aiart/status/2130820558464135563"><b>Live2D için gizli karakter parçalarını ayırma</b></a><br><sub><a href="https://x.com/sayaka_aiart">@sayaka_aiart</a> · <a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md">Örneği incele</a></sub></td><td width="33%" valign="top"><a id="case-424"></a><a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817607939105041/gallery.gif" alt="Oyun için animasyonlu karakter portresi hazırlama" width="100%"></a><br><a href="https://x.com/IHayato/status/2130817607939105041"><b>Oyun için animasyonlu karakter portresi hazırlama</b></a><br><sub><a href="https://x.com/IHayato">@IHayato</a> · <a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md">Örneği incele</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a id="case-399"></a><a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130807309895094760/gallery.gif" alt="Ayrılmış katmanlarla bekleme animasyonu hazırlama" width="100%"></a><br><a href="https://x.com/rororoAIrororo/status/2130807309895094760"><b>Ayrılmış katmanlarla bekleme animasyonu hazırlama</b></a><br><sub><a href="https://x.com/rororoAIrororo">@rororoAIrororo</a> · <a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md">Örneği incele</a></sub></td><td width="33%" valign="top"><a id="case-301"></a><a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130761136601735578/gallery.gif" alt="On katmanlı siber kraliçe arıyı rig’leme" width="100%"></a><br><a href="https://x.com/Pulsark_3141592/status/2130761136601735578"><b>On katmanlı siber kraliçe arıyı rig’leme</b></a><br><sub><a href="https://x.com/Pulsark_3141592">@Pulsark_3141592</a> · <a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md">Örneği incele</a></sub></td><td width="33%" valign="top"><a id="case-290"></a><a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="Taç yaprak fiziğiyle Live2D tarzı animasyon" width="100%"></a><br><a href="https://x.com/jorgecif/status/2130754775117619673"><b>Taç yaprak fiziğiyle Live2D tarzı animasyon</b></a><br><sub><a href="https://x.com/jorgecif">@jorgecif</a> · <a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md">Örneği incele</a></sub></td></tr>
@@ -93,10 +118,10 @@
 Beceriyi yüklemek için bu komutu kodlama ajanına yapıştırın. Ardından projenizi anlatın ve `nano-banana-parallax` ile kaydırmaya tepki veren bir 2,5D web sitesi oluşturmasını isteyin.
 
 ```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
 ```
 
-Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu gerekir. [Ajan kurulum kılavuzu](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu gerekir. [Ajan kurulum kılavuzu](llms-install.md)
 
 </details>
 

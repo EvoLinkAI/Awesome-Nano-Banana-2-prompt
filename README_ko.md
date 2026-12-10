@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="agent-skills"></a>
+
+## 🤖 Agent Skills
+
+Nano Banana 3로 완성본까지 만들어 주는 에이전트 스킬 2개입니다. 명령어를 Claude Code, Codex, Cursor 같은 코딩 에이전트에 붙여 넣고, 만들고 싶은 것을 말하면 됩니다.
+
+**🌐 패럴랙스 웹사이트**: 요청 문장이나 이미지 한 장으로 스크롤에 반응하는 4K 2.5D 패럴랙스 웹사이트를 만듭니다.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+```
+
+**🎭 Live2D 스타일 캐릭터**: 이미지 한 장이나 문장 하나로 마우스를 따라보고, 눈을 깜빡이고, 입을 움직이는 웹 인터랙티브 캐릭터를 만듭니다.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+```
+
+예를 들어 이렇게 요청하세요: `nano-banana-parallax로 산속 찻집 패럴랙스 사이트를 만들어 줘`, `nano-banana-live2d로 이 캐릭터 이미지를 Live2D 스타일 아바타로 만들어 줘`.
+
+이미지는 EvoLink를 통해 Nano Banana 3가 생성합니다. [API 키를 만들고](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) `EVOLINK_API_KEY`로 설정하세요. 패럴랙스 스킬은 연결된 EvoLink MCP로도 작동합니다. 에이전트용 설치 가이드: [llms-install.md](llms-install.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 목차</summary>
 
+- [🤖 Agent Skills](#agent-skills)
 - [🎬 Nano Banana 3 갤러리](#nano-banana-3-gallery) (457)
   - [🎭 Live2D · 인터랙티브 2D](#live2d) (23)
   - [🌐 웹사이트 · 스크롤과 상호작용](#web) (47)
@@ -70,6 +93,8 @@
 
 ### 🎭 Live2D · 인터랙티브 2D
 
+🎭 직접 만들기: [Live2D 스킬 설치](#agent-skills)
+
 <table>
 <tr><td width="33%" valign="top"><a id="case-450"></a><a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831040499642559/gallery.gif" alt="그림자 인형 캐릭터를 조작 가능한 2D 모델로 리깅" width="100%"></a><br><a href="https://x.com/eliza_huang/status/2130831040499642559"><b>그림자 인형 캐릭터를 조작 가능한 2D 모델로 리깅</b></a><br><sub><a href="https://x.com/eliza_huang">@eliza_huang</a> · <a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-429"></a><a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130820558464135563/image-1.jpg" alt="가려진 부분까지 채우는 Live2D 파츠 분리" width="100%"></a><br><a href="https://x.com/sayaka_aiart/status/2130820558464135563"><b>가려진 부분까지 채우는 Live2D 파츠 분리</b></a><br><sub><a href="https://x.com/sayaka_aiart">@sayaka_aiart</a> · <a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-424"></a><a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817607939105041/gallery.gif" alt="게임용 움직이는 스탠딩 일러스트 제작" width="100%"></a><br><a href="https://x.com/IHayato/status/2130817607939105041"><b>게임용 움직이는 스탠딩 일러스트 제작</b></a><br><sub><a href="https://x.com/IHayato">@IHayato</a> · <a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md">사례 보기</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a id="case-399"></a><a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130807309895094760/gallery.gif" alt="분리된 레이어로 대기 모션 제작" width="100%"></a><br><a href="https://x.com/rororoAIrororo/status/2130807309895094760"><b>분리된 레이어로 대기 모션 제작</b></a><br><sub><a href="https://x.com/rororoAIrororo">@rororoAIrororo</a> · <a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-301"></a><a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130761136601735578/gallery.gif" alt="10개 레이어로 만든 사이버 여왕벌" width="100%"></a><br><a href="https://x.com/Pulsark_3141592/status/2130761136601735578"><b>10개 레이어로 만든 사이버 여왕벌</b></a><br><sub><a href="https://x.com/Pulsark_3141592">@Pulsark_3141592</a> · <a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-290"></a><a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="정지 이미지로 꽃잎 물리 효과를 넣은 Live2D풍 애니메이션 제작" width="100%"></a><br><a href="https://x.com/jorgecif/status/2130754775117619673"><b>정지 이미지로 꽃잎 물리 효과를 넣은 Live2D풍 애니메이션 제작</b></a><br><sub><a href="https://x.com/jorgecif">@jorgecif</a> · <a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md">사례 보기</a></sub></td></tr>
@@ -93,10 +118,10 @@
 아래 명령을 코딩 에이전트에 붙여 넣어 스킬을 설치하세요. 그런 다음 만들고 싶은 사이트를 설명하고 `nano-banana-parallax`로 스크롤에 반응하는 2.5D 웹사이트를 만들어 달라고 요청하세요.
 
 ```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
 ```
 
-이미지를 생성하려면 `EVOLINK_API_KEY` 또는 연결된 EvoLink MCP가 필요합니다. [에이전트 설치 가이드](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+이미지를 생성하려면 `EVOLINK_API_KEY` 또는 연결된 EvoLink MCP가 필요합니다. [에이전트 설치 가이드](llms-install.md)
 
 </details>
 

@@ -4217,25 +4217,6 @@
       "prompt_sha256": null
     },
     {
-      "number": 223,
-      "category": "comparisons",
-      "slug": "nb3-223-test-product-shot-fidelity-across-five-examples",
-      "source": "https://x.com/spect3ral/status/2130701511420461338",
-      "author": "https://x.com/spect3ral",
-      "handle": "spect3ral",
-      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/gallery.gif",
-      "videos": [
-        {
-          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/poster-1.jpg",
-          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/video-1.mp4"
-        }
-      ],
-      "images": [],
-      "type": "Evaluation",
-      "date": "2026-12-10",
-      "prompt_sha256": null
-    },
-    {
       "number": 224,
       "category": "layers",
       "slug": "nb3-224-edit-vector-labels-in-a-generated-layered-svg",
@@ -6642,23 +6623,6 @@
       ],
       "images": [],
       "type": "Integration",
-      "date": "2026-12-10",
-      "prompt_sha256": null
-    },
-    {
-      "number": 354,
-      "category": "design",
-      "slug": "nb3-354-create-product-photography-from-an-original-reference",
-      "source": "https://x.com/lowtechstartup/status/2130787521730883711",
-      "author": "https://x.com/lowtechstartup",
-      "handle": "lowtechstartup",
-      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130787521730883711/image-1.jpg",
-      "videos": [],
-      "images": [
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130787521730883711/image-1.jpg",
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130787521730883711/image-2.jpg"
-      ],
-      "type": "Demo",
       "date": "2026-12-10",
       "prompt_sha256": null
     },

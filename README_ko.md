@@ -70,21 +70,6 @@
 
 ### 🎭 Live2D · 인터랙티브 2D
 
-<a id="live2d-agent-skill"></a>
-
-<details>
-<summary>관련 에이전트 스킬 · 2.5D 웹 패럴랙스</summary>
-
-아래 명령을 코딩 에이전트에 붙여 넣어 스킬을 설치하세요. 그런 다음 만들고 싶은 사이트를 설명하고 `nano-banana-parallax`로 스크롤에 반응하는 2.5D 웹사이트를 만들어 달라고 요청하세요.
-
-```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
-```
-
-이미지를 생성하려면 `EVOLINK_API_KEY` 또는 연결된 EvoLink MCP가 필요합니다. [에이전트 설치 가이드](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
-
-</details>
-
 <table>
 <tr><td width="33%" valign="top"><a id="case-450"></a><a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831040499642559/gallery.gif" alt="그림자 인형 캐릭터를 조작 가능한 2D 모델로 리깅" width="100%"></a><br><a href="https://x.com/eliza_huang/status/2130831040499642559"><b>그림자 인형 캐릭터를 조작 가능한 2D 모델로 리깅</b></a><br><sub><a href="https://x.com/eliza_huang">@eliza_huang</a> · <a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-429"></a><a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130820558464135563/image-1.jpg" alt="가려진 부분까지 채우는 Live2D 파츠 분리" width="100%"></a><br><a href="https://x.com/sayaka_aiart/status/2130820558464135563"><b>가려진 부분까지 채우는 Live2D 파츠 분리</b></a><br><sub><a href="https://x.com/sayaka_aiart">@sayaka_aiart</a> · <a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-424"></a><a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817607939105041/gallery.gif" alt="게임용 움직이는 스탠딩 일러스트 제작" width="100%"></a><br><a href="https://x.com/IHayato/status/2130817607939105041"><b>게임용 움직이는 스탠딩 일러스트 제작</b></a><br><sub><a href="https://x.com/IHayato">@IHayato</a> · <a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md">사례 보기</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a id="case-399"></a><a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130807309895094760/gallery.gif" alt="분리된 레이어로 대기 모션 제작" width="100%"></a><br><a href="https://x.com/rororoAIrororo/status/2130807309895094760"><b>분리된 레이어로 대기 모션 제작</b></a><br><sub><a href="https://x.com/rororoAIrororo">@rororoAIrororo</a> · <a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-301"></a><a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130761136601735578/gallery.gif" alt="10개 레이어로 만든 사이버 여왕벌" width="100%"></a><br><a href="https://x.com/Pulsark_3141592/status/2130761136601735578"><b>10개 레이어로 만든 사이버 여왕벌</b></a><br><sub><a href="https://x.com/Pulsark_3141592">@Pulsark_3141592</a> · <a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-290"></a><a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="정지 이미지로 꽃잎 물리 효과를 넣은 Live2D풍 애니메이션 제작" width="100%"></a><br><a href="https://x.com/jorgecif/status/2130754775117619673"><b>정지 이미지로 꽃잎 물리 효과를 넣은 Live2D풍 애니메이션 제작</b></a><br><sub><a href="https://x.com/jorgecif">@jorgecif</a> · <a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md">사례 보기</a></sub></td></tr>
@@ -99,6 +84,21 @@ npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-bana
 <a id="web"></a>
 
 ### 🌐 웹사이트 · 스크롤과 상호작용
+
+<a id="web-parallax-skill"></a>
+
+<details>
+<summary>관련 에이전트 스킬 · 2.5D 웹 패럴랙스</summary>
+
+아래 명령을 코딩 에이전트에 붙여 넣어 스킬을 설치하세요. 그런 다음 만들고 싶은 사이트를 설명하고 `nano-banana-parallax`로 스크롤에 반응하는 2.5D 웹사이트를 만들어 달라고 요청하세요.
+
+```bash
+npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+```
+
+이미지를 생성하려면 `EVOLINK_API_KEY` 또는 연결된 EvoLink MCP가 필요합니다. [에이전트 설치 가이드](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+
+</details>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-417"></a><a href="nano-banana-3/usecases/nb3-417-interactive-cards-with-transparent-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814752318443968/gallery.gif" alt="투명 이미지로 만드는 인터랙티브 축하 카드" width="100%"></a><br><a href="https://x.com/DDJCXX/status/2130814752318443968"><b>투명 이미지로 만드는 인터랙티브 축하 카드</b></a><br><sub><a href="https://x.com/DDJCXX">@DDJCXX</a> · <a href="nano-banana-3/usecases/nb3-417-interactive-cards-with-transparent-assets.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-366"></a><a href="nano-banana-3/usecases/nb3-366-use-generated-skins-for-eight-playable-instruments.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130793039035543740/gallery.gif" alt="연주 가능한 악기 8종에 생성한 패널 적용" width="100%"></a><br><a href="https://x.com/sunset_evm/status/2130793039035543740"><b>연주 가능한 악기 8종에 생성한 패널 적용</b></a><br><sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · <a href="nano-banana-3/usecases/nb3-366-use-generated-skins-for-eight-playable-instruments.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-347"></a><a href="nano-banana-3/usecases/nb3-347-generate-transparent-icons-for-website-redesign.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784562376503397/image-1.jpg" alt="투명 아이콘 에셋으로 웹사이트 개편" width="100%"></a><br><a href="https://x.com/LucianoMattica/status/2130784562376503397"><b>투명 아이콘 에셋으로 웹사이트 개편</b></a><br><sub><a href="https://x.com/LucianoMattica">@LucianoMattica</a> · <a href="nano-banana-3/usecases/nb3-347-generate-transparent-icons-for-website-redesign.md">사례 보기</a></sub></td></tr>

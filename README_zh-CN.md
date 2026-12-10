@@ -70,21 +70,6 @@
 
 ### 🎭 Live2D · 可交互的 2D
 
-<a id="live2d-agent-skill"></a>
-
-<details>
-<summary>相关 Agent Skill · 2.5D 网页视差</summary>
-
-把下面的命令复制给你的编程 Agent 安装 Skill，再把你的需求交给它，请它用 `nano-banana-parallax` 搭一个随滚动变化的 2.5D 视差网页。
-
-```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
-```
-
-生成图片需要 `EVOLINK_API_KEY`，也可以使用已连接的 EvoLink MCP。 [Agent 安装指南](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
-
-</details>
-
 <table>
 <tr><td width="33%" valign="top"><a id="case-450"></a><a href="nano-banana-3/usecases/zh-CN/nb3-450-rig-an-interactive-shadow-puppet-character.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831040499642559/gallery.gif" alt="把皮影角色搭成可动的 2D 模型" width="100%"></a><br><a href="https://x.com/eliza_huang/status/2130831040499642559"><b>把皮影角色搭成可动的 2D 模型</b></a><br><sub><a href="https://x.com/eliza_huang">@eliza_huang</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-450-rig-an-interactive-shadow-puppet-character.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-429"></a><a href="nano-banana-3/usecases/zh-CN/nb3-429-prepare-hidden-character-parts-for-live2d.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130820558464135563/image-1.jpg" alt="为 Live2D 切分并补全遮挡部件" width="100%"></a><br><a href="https://x.com/sayaka_aiart/status/2130820558464135563"><b>为 Live2D 切分并补全遮挡部件</b></a><br><sub><a href="https://x.com/sayaka_aiart">@sayaka_aiart</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-429-prepare-hidden-character-parts-for-live2d.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-424"></a><a href="nano-banana-3/usecases/zh-CN/nb3-424-prepare-an-animated-portrait-for-a-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817607939105041/gallery.gif" alt="给游戏准备动态角色立绘" width="100%"></a><br><a href="https://x.com/IHayato/status/2130817607939105041"><b>给游戏准备动态角色立绘</b></a><br><sub><a href="https://x.com/IHayato">@IHayato</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-424-prepare-an-animated-portrait-for-a-game.md">查看案例</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a id="case-399"></a><a href="nano-banana-3/usecases/zh-CN/nb3-399-create-an-idle-animation-from-separated-layers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130807309895094760/gallery.gif" alt="用分层素材制作待机动作" width="100%"></a><br><a href="https://x.com/rororoAIrororo/status/2130807309895094760"><b>用分层素材制作待机动作</b></a><br><sub><a href="https://x.com/rororoAIrororo">@rororoAIrororo</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-399-create-an-idle-animation-from-separated-layers.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-301"></a><a href="nano-banana-3/usecases/zh-CN/nb3-301-rig-a-ten-layer-cyber-queen-bee.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130761136601735578/gallery.gif" alt="制作十层赛博蜂后互动角色" width="100%"></a><br><a href="https://x.com/Pulsark_3141592/status/2130761136601735578"><b>制作十层赛博蜂后互动角色</b></a><br><sub><a href="https://x.com/Pulsark_3141592">@Pulsark_3141592</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-301-rig-a-ten-layer-cyber-queen-bee.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-290"></a><a href="nano-banana-3/usecases/zh-CN/nb3-290-live2d-style-animation-with-petal-physics.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="用一张静图制作带花瓣物理的动效" width="100%"></a><br><a href="https://x.com/jorgecif/status/2130754775117619673"><b>用一张静图制作带花瓣物理的动效</b></a><br><sub><a href="https://x.com/jorgecif">@jorgecif</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-290-live2d-style-animation-with-petal-physics.md">查看案例</a></sub></td></tr>
@@ -99,6 +84,21 @@ npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-bana
 <a id="web"></a>
 
 ### 🌐 网站 · 滚动与交互
+
+<a id="web-parallax-skill"></a>
+
+<details>
+<summary>相关 Agent Skill · 2.5D 网页视差</summary>
+
+把下面的命令复制给你的编程 Agent 安装 Skill，再把你的需求交给它，请它用 `nano-banana-parallax` 搭一个随滚动变化的 2.5D 视差网页。
+
+```bash
+npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+```
+
+生成图片需要 `EVOLINK_API_KEY`，也可以使用已连接的 EvoLink MCP。 [Agent 安装指南](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+
+</details>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-417"></a><a href="nano-banana-3/usecases/zh-CN/nb3-417-interactive-cards-with-transparent-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814752318443968/gallery.gif" alt="透明素材驱动互动贺卡" width="100%"></a><br><a href="https://x.com/DDJCXX/status/2130814752318443968"><b>透明素材驱动互动贺卡</b></a><br><sub><a href="https://x.com/DDJCXX">@DDJCXX</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-417-interactive-cards-with-transparent-assets.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-366"></a><a href="nano-banana-3/usecases/zh-CN/nb3-366-use-generated-skins-for-eight-playable-instruments.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130793039035543740/gallery.gif" alt="给八个可玩的音频工具制作面板" width="100%"></a><br><a href="https://x.com/sunset_evm/status/2130793039035543740"><b>给八个可玩的音频工具制作面板</b></a><br><sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-366-use-generated-skins-for-eight-playable-instruments.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-347"></a><a href="nano-banana-3/usecases/zh-CN/nb3-347-generate-transparent-icons-for-website-redesign.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784562376503397/image-1.jpg" alt="用透明图标素材重做网页" width="100%"></a><br><a href="https://x.com/LucianoMattica/status/2130784562376503397"><b>用透明图标素材重做网页</b></a><br><sub><a href="https://x.com/LucianoMattica">@LucianoMattica</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-347-generate-transparent-icons-for-website-redesign.md">查看案例</a></sub></td></tr>

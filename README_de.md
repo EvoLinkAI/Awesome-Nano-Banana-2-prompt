@@ -70,21 +70,6 @@
 
 ### 🎭 Live2D · Interaktives 2D
 
-<a id="live2d-agent-skill"></a>
-
-<details>
-<summary>Passender Agent-Skill · 2,5D-Webparallaxe</summary>
-
-Füge diesen Befehl in deinen Coding-Agenten ein, um den Skill zu installieren. Beschreibe dann dein Vorhaben und bitte ihn, mit `nano-banana-parallax` eine scrollgesteuerte 2,5D-Website zu bauen.
-
-```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
-```
-
-Für die Bildgenerierung brauchst du `EVOLINK_API_KEY` oder eine Verbindung zu EvoLink MCP. [Installationsanleitung für Agenten](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
-
-</details>
-
 <table>
 <tr><td width="33%" valign="top"><a id="case-450"></a><a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831040499642559/gallery.gif" alt="Interaktive Schattenfigur riggen" width="100%"></a><br><a href="https://x.com/eliza_huang/status/2130831040499642559"><b>Interaktive Schattenfigur riggen</b></a><br><sub><a href="https://x.com/eliza_huang">@eliza_huang</a> · <a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md">Beispiel ansehen</a></sub></td><td width="33%" valign="top"><a id="case-429"></a><a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130820558464135563/image-1.jpg" alt="Verdeckte Figurenteile für Live2D freilegen" width="100%"></a><br><a href="https://x.com/sayaka_aiart/status/2130820558464135563"><b>Verdeckte Figurenteile für Live2D freilegen</b></a><br><sub><a href="https://x.com/sayaka_aiart">@sayaka_aiart</a> · <a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md">Beispiel ansehen</a></sub></td><td width="33%" valign="top"><a id="case-424"></a><a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817607939105041/gallery.gif" alt="Animiertes Figurenporträt für ein Spiel vorbereiten" width="100%"></a><br><a href="https://x.com/IHayato/status/2130817607939105041"><b>Animiertes Figurenporträt für ein Spiel vorbereiten</b></a><br><sub><a href="https://x.com/IHayato">@IHayato</a> · <a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md">Beispiel ansehen</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a id="case-399"></a><a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130807309895094760/gallery.gif" alt="Idle-Animation mit getrennten Ebenen erstellen" width="100%"></a><br><a href="https://x.com/rororoAIrororo/status/2130807309895094760"><b>Idle-Animation mit getrennten Ebenen erstellen</b></a><br><sub><a href="https://x.com/rororoAIrororo">@rororoAIrororo</a> · <a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md">Beispiel ansehen</a></sub></td><td width="33%" valign="top"><a id="case-301"></a><a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130761136601735578/gallery.gif" alt="Cyber-Bienenkönigin mit zehn Ebenen riggen" width="100%"></a><br><a href="https://x.com/Pulsark_3141592/status/2130761136601735578"><b>Cyber-Bienenkönigin mit zehn Ebenen riggen</b></a><br><sub><a href="https://x.com/Pulsark_3141592">@Pulsark_3141592</a> · <a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md">Beispiel ansehen</a></sub></td><td width="33%" valign="top"><a id="case-290"></a><a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="Live2D-artige Animation mit Blütenphysik" width="100%"></a><br><a href="https://x.com/jorgecif/status/2130754775117619673"><b>Live2D-artige Animation mit Blütenphysik</b></a><br><sub><a href="https://x.com/jorgecif">@jorgecif</a> · <a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md">Beispiel ansehen</a></sub></td></tr>
@@ -99,6 +84,21 @@ Für die Bildgenerierung brauchst du `EVOLINK_API_KEY` oder eine Verbindung zu E
 <a id="web"></a>
 
 ### 🌐 Websites · Scrollen und Interaktion
+
+<a id="web-parallax-skill"></a>
+
+<details>
+<summary>Passender Agent-Skill · 2,5D-Webparallaxe</summary>
+
+Füge diesen Befehl in deinen Coding-Agenten ein, um den Skill zu installieren. Beschreibe dann dein Vorhaben und bitte ihn, mit `nano-banana-parallax` eine scrollgesteuerte 2,5D-Website zu bauen.
+
+```bash
+npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+```
+
+Für die Bildgenerierung brauchst du `EVOLINK_API_KEY` oder eine Verbindung zu EvoLink MCP. [Installationsanleitung für Agenten](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+
+</details>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-417"></a><a href="nano-banana-3/usecases/nb3-417-interactive-cards-with-transparent-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814752318443968/gallery.gif" alt="Interaktive Karten mit transparenten Elementen" width="100%"></a><br><a href="https://x.com/DDJCXX/status/2130814752318443968"><b>Interaktive Karten mit transparenten Elementen</b></a><br><sub><a href="https://x.com/DDJCXX">@DDJCXX</a> · <a href="nano-banana-3/usecases/nb3-417-interactive-cards-with-transparent-assets.md">Beispiel ansehen</a></sub></td><td width="33%" valign="top"><a id="case-366"></a><a href="nano-banana-3/usecases/nb3-366-use-generated-skins-for-eight-playable-instruments.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130793039035543740/gallery.gif" alt="Generierte Oberflächen für acht spielbare Instrumente" width="100%"></a><br><a href="https://x.com/sunset_evm/status/2130793039035543740"><b>Generierte Oberflächen für acht spielbare Instrumente</b></a><br><sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · <a href="nano-banana-3/usecases/nb3-366-use-generated-skins-for-eight-playable-instruments.md">Beispiel ansehen</a></sub></td><td width="33%" valign="top"><a id="case-347"></a><a href="nano-banana-3/usecases/nb3-347-generate-transparent-icons-for-website-redesign.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784562376503397/image-1.jpg" alt="Transparente Icons für ein Website-Redesign" width="100%"></a><br><a href="https://x.com/LucianoMattica/status/2130784562376503397"><b>Transparente Icons für ein Website-Redesign</b></a><br><sub><a href="https://x.com/LucianoMattica">@LucianoMattica</a> · <a href="nano-banana-3/usecases/nb3-347-generate-transparent-icons-for-website-redesign.md">Beispiel ansehen</a></sub></td></tr>

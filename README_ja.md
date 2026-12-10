@@ -70,21 +70,6 @@
 
 ### 🎭 Live2D · インタラクティブな2D
 
-<a id="live2d-agent-skill"></a>
-
-<details>
-<summary>関連エージェントスキル · 2.5D Web パララックス</summary>
-
-次のコマンドをコーディングエージェントに貼り付けて、スキルをインストールしてください。次に作りたいサイトを説明し、`nano-banana-parallax` でスクロールに連動する 2.5D サイトを作るよう依頼します。
-
-```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
-```
-
-画像生成には `EVOLINK_API_KEY` または接続済みの EvoLink MCP を使用します。 [エージェント向けセットアップガイド](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
-
-</details>
-
 <table>
 <tr><td width="33%" valign="top"><a id="case-450"></a><a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831040499642559/gallery.gif" alt="影絵の人形を操作できる2Dモデルにする" width="100%"></a><br><a href="https://x.com/eliza_huang/status/2130831040499642559"><b>影絵の人形を操作できる2Dモデルにする</b></a><br><sub><a href="https://x.com/eliza_huang">@eliza_huang</a> · <a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md">事例を読む</a></sub></td><td width="33%" valign="top"><a id="case-429"></a><a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130820558464135563/image-1.jpg" alt="隠れたパーツも補うLive2D素材分割" width="100%"></a><br><a href="https://x.com/sayaka_aiart/status/2130820558464135563"><b>隠れたパーツも補うLive2D素材分割</b></a><br><sub><a href="https://x.com/sayaka_aiart">@sayaka_aiart</a> · <a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md">事例を読む</a></sub></td><td width="33%" valign="top"><a id="case-424"></a><a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817607939105041/gallery.gif" alt="ゲーム用の動く立ち絵を用意" width="100%"></a><br><a href="https://x.com/IHayato/status/2130817607939105041"><b>ゲーム用の動く立ち絵を用意</b></a><br><sub><a href="https://x.com/IHayato">@IHayato</a> · <a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md">事例を読む</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a id="case-399"></a><a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130807309895094760/gallery.gif" alt="レイヤー分け素材の待機モーション" width="100%"></a><br><a href="https://x.com/rororoAIrororo/status/2130807309895094760"><b>レイヤー分け素材の待機モーション</b></a><br><sub><a href="https://x.com/rororoAIrororo">@rororoAIrororo</a> · <a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md">事例を読む</a></sub></td><td width="33%" valign="top"><a id="case-301"></a><a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130761136601735578/gallery.gif" alt="10層のサイバー女王蜂アバター" width="100%"></a><br><a href="https://x.com/Pulsark_3141592/status/2130761136601735578"><b>10層のサイバー女王蜂アバター</b></a><br><sub><a href="https://x.com/Pulsark_3141592">@Pulsark_3141592</a> · <a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md">事例を読む</a></sub></td><td width="33%" valign="top"><a id="case-290"></a><a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="一枚絵から花びらの物理演出付きLive2D風アニメを制作" width="100%"></a><br><a href="https://x.com/jorgecif/status/2130754775117619673"><b>一枚絵から花びらの物理演出付きLive2D風アニメを制作</b></a><br><sub><a href="https://x.com/jorgecif">@jorgecif</a> · <a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md">事例を読む</a></sub></td></tr>
@@ -99,6 +84,21 @@ npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-bana
 <a id="web"></a>
 
 ### 🌐 ウェブサイト · スクロールと操作
+
+<a id="web-parallax-skill"></a>
+
+<details>
+<summary>関連エージェントスキル · 2.5D Web パララックス</summary>
+
+次のコマンドをコーディングエージェントに貼り付けて、スキルをインストールしてください。次に作りたいサイトを説明し、`nano-banana-parallax` でスクロールに連動する 2.5D サイトを作るよう依頼します。
+
+```bash
+npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+```
+
+画像生成には `EVOLINK_API_KEY` または接続済みの EvoLink MCP を使用します。 [エージェント向けセットアップガイド](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+
+</details>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-417"></a><a href="nano-banana-3/usecases/nb3-417-interactive-cards-with-transparent-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814752318443968/gallery.gif" alt="透過素材を使ったインタラクティブなグリーティングカード" width="100%"></a><br><a href="https://x.com/DDJCXX/status/2130814752318443968"><b>透過素材を使ったインタラクティブなグリーティングカード</b></a><br><sub><a href="https://x.com/DDJCXX">@DDJCXX</a> · <a href="nano-banana-3/usecases/nb3-417-interactive-cards-with-transparent-assets.md">事例を読む</a></sub></td><td width="33%" valign="top"><a id="case-366"></a><a href="nano-banana-3/usecases/nb3-366-use-generated-skins-for-eight-playable-instruments.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130793039035543740/gallery.gif" alt="演奏できる楽器8種に生成した操作パネルを追加" width="100%"></a><br><a href="https://x.com/sunset_evm/status/2130793039035543740"><b>演奏できる楽器8種に生成した操作パネルを追加</b></a><br><sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · <a href="nano-banana-3/usecases/nb3-366-use-generated-skins-for-eight-playable-instruments.md">事例を読む</a></sub></td><td width="33%" valign="top"><a id="case-347"></a><a href="nano-banana-3/usecases/nb3-347-generate-transparent-icons-for-website-redesign.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784562376503397/image-1.jpg" alt="透過アイコン素材でウェブサイトを再設計" width="100%"></a><br><a href="https://x.com/LucianoMattica/status/2130784562376503397"><b>透過アイコン素材でウェブサイトを再設計</b></a><br><sub><a href="https://x.com/LucianoMattica">@LucianoMattica</a> · <a href="nano-banana-3/usecases/nb3-347-generate-transparent-icons-for-website-redesign.md">事例を読む</a></sub></td></tr>

@@ -19,44 +19,10 @@
 
 </div>
 
-<a id="intro"></a>
-
-## 🍌 Introduction
-
-**Browse 457 Nano Banana 3 cases, including 70 with original prompts, across image generation, editing, design and model comparisons.**
-
-Gallery languages: [English](README.md) · [简体中文](README_zh-CN.md)
-
-<a id="overview"></a>
-
-## 📊 Overview
-
-The gallery contains 457 cases, including 70 with the original model instructions. Workflow cases identify which steps use the image model and which use other tools.
-
-<a id="quick-start"></a>
-
-## ⚡ Quick Start
-
-Open the [Nano Banana 3 playground](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=gallery_quickstart_try#playground), paste a prompt and add any reference images it requires.
-
-See the [complete Quick Start](../README.md#quick-start) for the API example.
-
-<a id="news"></a>
-
-## 📰 News
-
-- **December 10, 2026:** Added 252 case studies to the Nano Banana 3 Gallery, including 33 with original prompts.
-- **December 9, 2026:** Added the Nano Banana 3 Gallery with 205 examples, including 37 with original prompts.
-
 <a id="menu"></a>
 
-## 📑 Menu
-
-- [🍌 Introduction](#intro)
-- [📊 Overview](#overview)
-- [⚡ Quick Start](#quick-start)
-- [📰 News](#news)
-- [📑 Menu](#menu)
+<details>
+<summary>📑 Menu</summary>
 
 - [🎭 Live2D · Interactive 2D](#live2d) (23)
 - [🌐 Websites · Scrolling and interaction](#web) (47)
@@ -69,9 +35,16 @@ See the [complete Quick Start](../README.md#quick-start) for the API example.
 - [🎨 Visual design and content](#design) (68)
 - [🧪 Comparisons and limitations](#comparisons) (106)
 - [✍️ Cases with original prompts](#prompts) (70)
+- [🍌 Introduction](#intro)
+- [📊 Overview](#overview)
+- [📰 News](#news)
+- [📑 Menu](#menu)
 - [🔗 Related Repositories](#related-repositories)
 - [🙏 Acknowledge](#acknowledge)
 - [⭐ Star History](#star-history)
+- [⚡ Quick Start](#quick-start)
+
+</details>
 
 <a id="live2d"></a>
 
@@ -382,6 +355,27 @@ See the [complete Quick Start](../README.md#quick-start) for the API example.
 </ul>
 </details>
 
+<a id="intro"></a>
+
+## 🍌 Introduction
+
+**Browse 457 Nano Banana 3 cases, including 70 with original prompts, across image generation, editing, design and model comparisons.**
+
+Gallery languages: [English](README.md) · [简体中文](README_zh-CN.md)
+
+<a id="overview"></a>
+
+## 📊 Overview
+
+The gallery contains 457 cases, including 70 with the original model instructions. Workflow cases identify which steps use the image model and which use other tools.
+
+<a id="news"></a>
+
+## 📰 News
+
+- **December 10, 2026:** Added 252 case studies to the Nano Banana 3 Gallery, including 33 with original prompts.
+- **December 9, 2026:** Added the Nano Banana 3 Gallery with 205 examples, including 37 with original prompts.
+
 <a id="related-repositories"></a>
 ## 🔗 Related Repositories
 
@@ -399,3 +393,11 @@ For attribution corrections, please open an issue with the original source.
 ## ⭐ Star History
 
 [![Star History](https://api.star-history.com/svg?repos=EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&type=Date)](https://www.star-history.com/#EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&Date)
+
+<a id="quick-start"></a>
+
+## ⚡ Quick Start
+
+Open the [Nano Banana 3 playground](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=gallery_quickstart_try#playground), paste a prompt and add any reference images it requires.
+
+See the [complete Quick Start](../README.md#quick-start) for the API example.

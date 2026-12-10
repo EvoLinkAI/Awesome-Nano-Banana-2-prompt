@@ -19,67 +19,11 @@
 
 </div>
 
-<a id="intro"></a>
-
-## 🍌 Введение
-
-**Изучите реальные сценарии работы с Nano Banana 3 и оригинальные промпты.**
-
-[Галерея Nano Banana 3](#nano-banana-3-gallery) (457) · [Галерея промптов Nano Banana 2](#nano-banana-2-gallery) (96)
-
-<a id="quick-start"></a>
-
-## ⚡ Быстрый старт
-
-Откройте [песочницу Nano Banana 3](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground), вставьте промпт и добавьте референсные изображения, если они нужны.
-
-Для работы с API сначала [создайте API-ключ EvoLink](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys). Экспортируйте ключ как переменную окружения `EVOLINK_API_KEY`, затем отправьте первый запрос на генерацию изображения.
-
-```bash
-(
-set -o pipefail
-: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
-task_id=$(
-  curl --fail-with-body --silent --show-error --request POST \
-    'https://api.evolink.ai/v1/images/generations' \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
-    --header 'Content-Type: application/json' \
-    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
-    jq --exit-status --raw-output '.id'
-) || exit 1
-
-for attempt in $(seq 1 60); do
-  task=$(curl --fail-with-body --silent --show-error --request GET \
-    "https://api.evolink.ai/v1/tasks/${task_id}" \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
-  case $(printf '%s' "$task" | jq --raw-output '.status') in
-    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
-    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
-  esac
-  sleep 3
-done
-printf 'Task still pending: %s\n' "$task_id" >&2
-exit 1
-)
-```
-
-Скрипт проверяет статус задачи до её завершения. Сохраните полученный URL изображения как можно скорее.
-
-<a id="news"></a>
-
-## 📰 Новости
-
-- **December 10, 2026:** В галерею Nano Banana 3 добавили 252 примеров, из них 33 с оригинальными промптами.
-- **December 9, 2026:** Добавлена галерея Nano Banana 3 со 205 примерами, из которых 37 содержат оригинальные промпты.
-
 <a id="menu"></a>
 
-## 📑 Содержание
+<details>
+<summary>📑 Содержание</summary>
 
-- [🍌 Введение](#intro)
-- [⚡ Быстрый старт](#quick-start)
-- [📰 Новости](#news)
-- [📑 Содержание](#menu)
 - [🎬 Галерея Nano Banana 3](#nano-banana-3-gallery) (457)
   - [🎭 Live2D · Интерактивная 2D-графика](#live2d) (23)
   - [🌐 Сайты · Прокрутка и взаимодействие](#web) (47)
@@ -103,12 +47,18 @@ exit 1
   - [🔤 Текст и типографика](#category-8) (20)
   - [🛠️ Редактирование и восстановление фотографий](#category-9) (8)
   - [🛍️ Электронная коммерция и маркетинг](#category-10) (27)
+- [🍌 Введение](#intro)
+- [📰 Новости](#news)
+- [📑 Содержание](#menu)
 - [📚 Ресурсы](#resources)
 - [🤝 Как внести вклад](#contributing)
 - [🔗 Связанные репозитории](#related-repositories)
 - [📄 Лицензия](#license)
 - [🙏 Благодарности](#acknowledge)
 - [⭐ История звёзд](#star-history)
+- [⚡ Быстрый старт](#quick-start)
+
+</details>
 
 <a id="nano-banana-3-gallery"></a>
 
@@ -534,6 +484,21 @@ exit 1
 <tr><td width="33%" valign="top"><a id="prompt-case-94"></a><a href="nano-banana-2/prompts/ru/ecommerce-marketing.md#prompt-case-94"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-094-c04f24eb6af35934.webp" alt="Сверхширокоугольная обработка фото с телефоном" width="100%"></a><br><a href="https://x.com/qisi_ai/status/1997925279948534056"><b>Сверхширокоугольная обработка фото с телефоном</b></a><br><sub><a href="https://x.com/qisi_ai">@qisi_ai</a> · <a href="nano-banana-2/prompts/ru/ecommerce-marketing.md#prompt-case-94">Показать промпт</a></sub></td><td width="33%" valign="top"><a id="prompt-case-95"></a><a href="nano-banana-2/prompts/ru/ecommerce-marketing.md#prompt-case-95"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-095-d470a79875ba7f65.webp" alt="Гиперреалистичный аниме-портрет" width="100%"></a><br><a href="https://x.com/SimplyAnnisa/status/1995131975351562274"><b>Гиперреалистичный аниме-портрет</b></a><br><sub><a href="https://x.com/SimplyAnnisa">@SimplyAnnisa</a> · <a href="nano-banana-2/prompts/ru/ecommerce-marketing.md#prompt-case-95">Показать промпт</a></sub></td><td width="33%" valign="top"><a id="prompt-case-96"></a><a href="nano-banana-2/prompts/ru/ecommerce-marketing.md#prompt-case-96"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-096-f35dccb16226cb9a.webp" alt="Аниме-рисунок на школьной доске (вариант)" width="100%"></a><br><a href="https://x.com/IamEmily2050/status/1994624635300974734"><b>Аниме-рисунок на школьной доске (вариант)</b></a><br><sub><a href="https://x.com/IamEmily2050">@IamEmily2050</a> · <a href="nano-banana-2/prompts/ru/ecommerce-marketing.md#prompt-case-96">Показать промпт</a></sub></td></tr>
 </table>
 
+<a id="intro"></a>
+
+## 🍌 Введение
+
+**Изучите реальные сценарии работы с Nano Banana 3 и оригинальные промпты.**
+
+[Галерея Nano Banana 3](#nano-banana-3-gallery) (457) · [Галерея промптов Nano Banana 2](#nano-banana-2-gallery) (96)
+
+<a id="news"></a>
+
+## 📰 Новости
+
+- **December 10, 2026:** В галерею Nano Banana 3 добавили 252 примеров, из них 33 с оригинальными промптами.
+- **December 9, 2026:** Добавлена галерея Nano Banana 3 со 205 примерами, из которых 37 содержат оригинальные промпты.
+
 <a id="resources"></a>
 
 ## 📚 Ресурсы
@@ -572,3 +537,41 @@ exit 1
 ## ⭐ История звёзд
 
 [![История звёзд](https://api.star-history.com/svg?repos=EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&type=Date)](https://www.star-history.com/#EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&Date)
+
+<a id="quick-start"></a>
+
+## ⚡ Быстрый старт
+
+Откройте [песочницу Nano Banana 3](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground), вставьте промпт и добавьте референсные изображения, если они нужны.
+
+Для работы с API сначала [создайте API-ключ EvoLink](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys). Экспортируйте ключ как переменную окружения `EVOLINK_API_KEY`, затем отправьте первый запрос на генерацию изображения.
+
+```bash
+(
+set -o pipefail
+: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
+task_id=$(
+  curl --fail-with-body --silent --show-error --request POST \
+    'https://api.evolink.ai/v1/images/generations' \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
+    --header 'Content-Type: application/json' \
+    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
+    jq --exit-status --raw-output '.id'
+) || exit 1
+
+for attempt in $(seq 1 60); do
+  task=$(curl --fail-with-body --silent --show-error --request GET \
+    "https://api.evolink.ai/v1/tasks/${task_id}" \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
+  case $(printf '%s' "$task" | jq --raw-output '.status') in
+    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
+    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
+  esac
+  sleep 3
+done
+printf 'Task still pending: %s\n' "$task_id" >&2
+exit 1
+)
+```
+
+Скрипт проверяет статус задачи до её завершения. Сохраните полученный URL изображения как можно скорее.

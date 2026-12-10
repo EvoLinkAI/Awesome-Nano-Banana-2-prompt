@@ -19,67 +19,11 @@
 
 </div>
 
-<a id="intro"></a>
-
-## 🍌 概要
-
-**Nano Banana 3 の実際の制作フローと公開プロンプトを紹介します。**
-
-[Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (457) · [Nano Banana 2 プロンプトギャラリー](#nano-banana-2-gallery) (96)
-
-<a id="quick-start"></a>
-
-## ⚡ クイックスタート
-
-[Nano Banana 3 プレイグラウンド](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground)を開いてプロンプトを貼り付け、必要に応じて参照画像を追加します。
-
-API を使う場合は、[EvoLink API キーを作成](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys)し、環境変数 `EVOLINK_API_KEY` として設定してから、最初の画像生成タスクを送信します。
-
-```bash
-(
-set -o pipefail
-: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
-task_id=$(
-  curl --fail-with-body --silent --show-error --request POST \
-    'https://api.evolink.ai/v1/images/generations' \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
-    --header 'Content-Type: application/json' \
-    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
-    jq --exit-status --raw-output '.id'
-) || exit 1
-
-for attempt in $(seq 1 60); do
-  task=$(curl --fail-with-body --silent --show-error --request GET \
-    "https://api.evolink.ai/v1/tasks/${task_id}" \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
-  case $(printf '%s' "$task" | jq --raw-output '.status') in
-    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
-    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
-  esac
-  sleep 3
-done
-printf 'Task still pending: %s\n' "$task_id" >&2
-exit 1
-)
-```
-
-スクリプトはタスクが完了するまで状態を確認します。返された画像 URL は早めに保存してください。
-
-<a id="news"></a>
-
-## 📰 更新情報
-
-- **December 10, 2026:** Nano Banana 3 ギャラリーに事例を 252 件追加しました。うち 33 件は元のプロンプト付きです。
-- **December 9, 2026:** 元のプロンプト付き37件を含む、205件の活用事例を収録した Nano Banana 3 ギャラリーを追加しました。
-
 <a id="menu"></a>
 
-## 📑 目次
+<details>
+<summary>📑 目次</summary>
 
-- [🍌 概要](#intro)
-- [⚡ クイックスタート](#quick-start)
-- [📰 更新情報](#news)
-- [📑 目次](#menu)
 - [🎬 Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (457)
   - [🎭 Live2D · インタラクティブな2D](#live2d) (23)
   - [🌐 ウェブサイト · スクロールと操作](#web) (47)
@@ -103,12 +47,18 @@ exit 1
   - [🔤 文字・タイポグラフィ](#category-8) (20)
   - [🛠️ 写真編集・修復](#category-9) (8)
   - [🛍️ EC・マーケティング](#category-10) (27)
+- [🍌 概要](#intro)
+- [📰 更新情報](#news)
+- [📑 目次](#menu)
 - [📚 参考資料](#resources)
 - [🤝 コントリビュート](#contributing)
 - [🔗 関連リポジトリ](#related-repositories)
 - [📄 ライセンス](#license)
 - [🙏 謝辞](#acknowledge)
 - [⭐ スター履歴](#star-history)
+- [⚡ クイックスタート](#quick-start)
+
+</details>
 
 <a id="nano-banana-3-gallery"></a>
 
@@ -534,6 +484,21 @@ exit 1
 <tr><td width="33%" valign="top"><a id="prompt-case-94"></a><a href="nano-banana-2/prompts/ja/ecommerce-marketing.md#prompt-case-94"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-094-c04f24eb6af35934.webp" alt="超広角とスマートフォン画面の編集" width="100%"></a><br><a href="https://x.com/qisi_ai/status/1997925279948534056"><b>超広角とスマートフォン画面の編集</b></a><br><sub><a href="https://x.com/qisi_ai">@qisi_ai</a> · <a href="nano-banana-2/prompts/ja/ecommerce-marketing.md#prompt-case-94">プロンプトを見る</a></sub></td><td width="33%" valign="top"><a id="prompt-case-95"></a><a href="nano-banana-2/prompts/ja/ecommerce-marketing.md#prompt-case-95"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-095-d470a79875ba7f65.webp" alt="超写実的なアニメ風ポートレート" width="100%"></a><br><a href="https://x.com/SimplyAnnisa/status/1995131975351562274"><b>超写実的なアニメ風ポートレート</b></a><br><sub><a href="https://x.com/SimplyAnnisa">@SimplyAnnisa</a> · <a href="nano-banana-2/prompts/ja/ecommerce-marketing.md#prompt-case-95">プロンプトを見る</a></sub></td><td width="33%" valign="top"><a id="prompt-case-96"></a><a href="nano-banana-2/prompts/ja/ecommerce-marketing.md#prompt-case-96"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-096-f35dccb16226cb9a.webp" alt="黒板に描いたアニメのチョーク画（別案）" width="100%"></a><br><a href="https://x.com/IamEmily2050/status/1994624635300974734"><b>黒板に描いたアニメのチョーク画（別案）</b></a><br><sub><a href="https://x.com/IamEmily2050">@IamEmily2050</a> · <a href="nano-banana-2/prompts/ja/ecommerce-marketing.md#prompt-case-96">プロンプトを見る</a></sub></td></tr>
 </table>
 
+<a id="intro"></a>
+
+## 🍌 概要
+
+**Nano Banana 3 の実際の制作フローと公開プロンプトを紹介します。**
+
+[Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (457) · [Nano Banana 2 プロンプトギャラリー](#nano-banana-2-gallery) (96)
+
+<a id="news"></a>
+
+## 📰 更新情報
+
+- **December 10, 2026:** Nano Banana 3 ギャラリーに事例を 252 件追加しました。うち 33 件は元のプロンプト付きです。
+- **December 9, 2026:** 元のプロンプト付き37件を含む、205件の活用事例を収録した Nano Banana 3 ギャラリーを追加しました。
+
 <a id="resources"></a>
 
 ## 📚 参考資料
@@ -572,3 +537,41 @@ exit 1
 ## ⭐ スター履歴
 
 [![スター履歴](https://api.star-history.com/svg?repos=EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&type=Date)](https://www.star-history.com/#EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&Date)
+
+<a id="quick-start"></a>
+
+## ⚡ クイックスタート
+
+[Nano Banana 3 プレイグラウンド](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground)を開いてプロンプトを貼り付け、必要に応じて参照画像を追加します。
+
+API を使う場合は、[EvoLink API キーを作成](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys)し、環境変数 `EVOLINK_API_KEY` として設定してから、最初の画像生成タスクを送信します。
+
+```bash
+(
+set -o pipefail
+: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
+task_id=$(
+  curl --fail-with-body --silent --show-error --request POST \
+    'https://api.evolink.ai/v1/images/generations' \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
+    --header 'Content-Type: application/json' \
+    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
+    jq --exit-status --raw-output '.id'
+) || exit 1
+
+for attempt in $(seq 1 60); do
+  task=$(curl --fail-with-body --silent --show-error --request GET \
+    "https://api.evolink.ai/v1/tasks/${task_id}" \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
+  case $(printf '%s' "$task" | jq --raw-output '.status') in
+    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
+    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
+  esac
+  sleep 3
+done
+printf 'Task still pending: %s\n' "$task_id" >&2
+exit 1
+)
+```
+
+スクリプトはタスクが完了するまで状態を確認します。返された画像 URL は早めに保存してください。

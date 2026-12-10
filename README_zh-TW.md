@@ -19,67 +19,11 @@
 
 </div>
 
-<a id="intro"></a>
-
-## 🍌 簡介
-
-**瀏覽 Nano Banana 3 的實際工作流程與原始提示詞。**
-
-[Nano Banana 3 案例圖庫](#nano-banana-3-gallery) (457) · [Nano Banana 2 提示詞畫廊](#nano-banana-2-gallery) (96)
-
-<a id="quick-start"></a>
-
-## ⚡ 快速開始
-
-開啟[Nano Banana 3 試用頁面](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground)，貼上提示詞，再視需要加入參考圖片。
-
-若要使用 API，請先[建立 EvoLink API 金鑰](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys)，再將金鑰匯出為環境變數 `EVOLINK_API_KEY`，接著提交第一個圖片生成任務。
-
-```bash
-(
-set -o pipefail
-: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
-task_id=$(
-  curl --fail-with-body --silent --show-error --request POST \
-    'https://api.evolink.ai/v1/images/generations' \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
-    --header 'Content-Type: application/json' \
-    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
-    jq --exit-status --raw-output '.id'
-) || exit 1
-
-for attempt in $(seq 1 60); do
-  task=$(curl --fail-with-body --silent --show-error --request GET \
-    "https://api.evolink.ai/v1/tasks/${task_id}" \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
-  case $(printf '%s' "$task" | jq --raw-output '.status') in
-    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
-    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
-  esac
-  sleep 3
-done
-printf 'Task still pending: %s\n' "$task_id" >&2
-exit 1
-)
-```
-
-指令碼會定期查詢任務狀態，直到任務完成。請盡快儲存傳回的圖片網址。
-
-<a id="news"></a>
-
-## 📰 更新消息
-
-- **December 10, 2026:** Nano Banana 3 案例圖庫新增 252 個案例，其中 33 個附有原始提示詞。
-- **December 9, 2026:** 新增 Nano Banana 3 圖庫，共收錄 205 個案例，其中 37 個附有原始提示詞。
-
 <a id="menu"></a>
 
-## 📑 目錄
+<details>
+<summary>📑 目錄</summary>
 
-- [🍌 簡介](#intro)
-- [⚡ 快速開始](#quick-start)
-- [📰 更新消息](#news)
-- [📑 目錄](#menu)
 - [🎬 Nano Banana 3 案例圖庫](#nano-banana-3-gallery) (457)
   - [🎭 Live2D · 可互動的 2D](#live2d) (23)
   - [🌐 網站 · 捲動與互動](#web) (47)
@@ -103,12 +47,18 @@ exit 1
   - [🔤 文字與字體設計](#category-8) (20)
   - [🛠️ 照片編輯與修復](#category-9) (8)
   - [🛍️ 電商與行銷](#category-10) (27)
+- [🍌 簡介](#intro)
+- [📰 更新消息](#news)
+- [📑 目錄](#menu)
 - [📚 資源](#resources)
 - [🤝 參與貢獻](#contributing)
 - [🔗 相關儲存庫](#related-repositories)
 - [📄 授權條款](#license)
 - [🙏 致謝](#acknowledge)
 - [⭐ Star 歷史](#star-history)
+- [⚡ 快速開始](#quick-start)
+
+</details>
 
 <a id="nano-banana-3-gallery"></a>
 
@@ -534,6 +484,21 @@ exit 1
 <tr><td width="33%" valign="top"><a id="prompt-case-94"></a><a href="nano-banana-2/prompts/zh-TW/ecommerce-marketing.md#prompt-case-94"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-094-c04f24eb6af35934.webp" alt="超廣角手機畫面編修" width="100%"></a><br><a href="https://x.com/qisi_ai/status/1997925279948534056"><b>超廣角手機畫面編修</b></a><br><sub><a href="https://x.com/qisi_ai">@qisi_ai</a> · <a href="nano-banana-2/prompts/zh-TW/ecommerce-marketing.md#prompt-case-94">查看提示詞</a></sub></td><td width="33%" valign="top"><a id="prompt-case-95"></a><a href="nano-banana-2/prompts/zh-TW/ecommerce-marketing.md#prompt-case-95"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-095-d470a79875ba7f65.webp" alt="超寫實動漫人像" width="100%"></a><br><a href="https://x.com/SimplyAnnisa/status/1995131975351562274"><b>超寫實動漫人像</b></a><br><sub><a href="https://x.com/SimplyAnnisa">@SimplyAnnisa</a> · <a href="nano-banana-2/prompts/zh-TW/ecommerce-marketing.md#prompt-case-95">查看提示詞</a></sub></td><td width="33%" valign="top"><a id="prompt-case-96"></a><a href="nano-banana-2/prompts/zh-TW/ecommerce-marketing.md#prompt-case-96"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-096-f35dccb16226cb9a.webp" alt="黑板動漫粉筆畫（另一版本）" width="100%"></a><br><a href="https://x.com/IamEmily2050/status/1994624635300974734"><b>黑板動漫粉筆畫（另一版本）</b></a><br><sub><a href="https://x.com/IamEmily2050">@IamEmily2050</a> · <a href="nano-banana-2/prompts/zh-TW/ecommerce-marketing.md#prompt-case-96">查看提示詞</a></sub></td></tr>
 </table>
 
+<a id="intro"></a>
+
+## 🍌 簡介
+
+**瀏覽 Nano Banana 3 的實際工作流程與原始提示詞。**
+
+[Nano Banana 3 案例圖庫](#nano-banana-3-gallery) (457) · [Nano Banana 2 提示詞畫廊](#nano-banana-2-gallery) (96)
+
+<a id="news"></a>
+
+## 📰 更新消息
+
+- **December 10, 2026:** Nano Banana 3 案例圖庫新增 252 個案例，其中 33 個附有原始提示詞。
+- **December 9, 2026:** 新增 Nano Banana 3 圖庫，共收錄 205 個案例，其中 37 個附有原始提示詞。
+
 <a id="resources"></a>
 
 ## 📚 資源
@@ -572,3 +537,41 @@ exit 1
 ## ⭐ Star 歷史
 
 [![Star 歷史](https://api.star-history.com/svg?repos=EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&type=Date)](https://www.star-history.com/#EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&Date)
+
+<a id="quick-start"></a>
+
+## ⚡ 快速開始
+
+開啟[Nano Banana 3 試用頁面](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground)，貼上提示詞，再視需要加入參考圖片。
+
+若要使用 API，請先[建立 EvoLink API 金鑰](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys)，再將金鑰匯出為環境變數 `EVOLINK_API_KEY`，接著提交第一個圖片生成任務。
+
+```bash
+(
+set -o pipefail
+: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
+task_id=$(
+  curl --fail-with-body --silent --show-error --request POST \
+    'https://api.evolink.ai/v1/images/generations' \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
+    --header 'Content-Type: application/json' \
+    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
+    jq --exit-status --raw-output '.id'
+) || exit 1
+
+for attempt in $(seq 1 60); do
+  task=$(curl --fail-with-body --silent --show-error --request GET \
+    "https://api.evolink.ai/v1/tasks/${task_id}" \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
+  case $(printf '%s' "$task" | jq --raw-output '.status') in
+    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
+    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
+  esac
+  sleep 3
+done
+printf 'Task still pending: %s\n' "$task_id" >&2
+exit 1
+)
+```
+
+指令碼會定期查詢任務狀態，直到任務完成。請盡快儲存傳回的圖片網址。

@@ -19,67 +19,11 @@
 
 </div>
 
-<a id="intro"></a>
-
-## 🍌 简介
-
-**浏览 Nano Banana 3 的实际工作流和原始提示词。**
-
-[Nano Banana 3 案例画廊](#nano-banana-3-gallery) (457) · [Nano Banana 2 提示词画廊](#nano-banana-2-gallery) (96)
-
-<a id="quick-start"></a>
-
-## ⚡ 快速开始
-
-打开[Nano Banana 3 试用页](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground)，粘贴提示词，并按需要添加参考图。
-
-使用 API 时，先[创建 EvoLink API 密钥](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys)，将密钥导出为 `EVOLINK_API_KEY`，再提交图像任务。
-
-```bash
-(
-set -o pipefail
-: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
-task_id=$(
-  curl --fail-with-body --silent --show-error --request POST \
-    'https://api.evolink.ai/v1/images/generations' \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
-    --header 'Content-Type: application/json' \
-    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
-    jq --exit-status --raw-output '.id'
-) || exit 1
-
-for attempt in $(seq 1 60); do
-  task=$(curl --fail-with-body --silent --show-error --request GET \
-    "https://api.evolink.ai/v1/tasks/${task_id}" \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
-  case $(printf '%s' "$task" | jq --raw-output '.status') in
-    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
-    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
-  esac
-  sleep 3
-done
-printf 'Task still pending: %s\n' "$task_id" >&2
-exit 1
-)
-```
-
-脚本会轮询任务直到完成。请及时保存返回的图片链接。
-
-<a id="news"></a>
-
-## 📰 更新动态
-
-- **December 10, 2026:** Nano Banana 3 案例画廊新增 252 个案例，其中 33 个附原始提示词。
-- **December 9, 2026:** 新增 Nano Banana 3 案例画廊，收录 205 个案例，其中 37 个附原始提示词。
-
 <a id="menu"></a>
 
-## 📑 目录
+<details>
+<summary>📑 目录</summary>
 
-- [🍌 简介](#intro)
-- [⚡ 快速开始](#quick-start)
-- [📰 更新动态](#news)
-- [📑 目录](#menu)
 - [🎬 Nano Banana 3 案例画廊](#nano-banana-3-gallery) (457)
   - [🎭 Live2D · 可交互的 2D](#live2d) (23)
   - [🌐 网站 · 滚动与交互](#web) (47)
@@ -103,12 +47,18 @@ exit 1
   - [🔤 文字与排版](#category-8) (20)
   - [🛠️ 图片编辑与修复](#category-9) (8)
   - [🛍️ 电商与营销](#category-10) (27)
+- [🍌 简介](#intro)
+- [📰 更新动态](#news)
+- [📑 目录](#menu)
 - [📚 资源](#resources)
 - [🤝 参与贡献](#contributing)
 - [🔗 相关仓库](#related-repositories)
 - [📄 许可证](#license)
 - [🙏 致谢](#acknowledge)
 - [⭐ Star 历史](#star-history)
+- [⚡ 快速开始](#quick-start)
+
+</details>
 
 <a id="nano-banana-3-gallery"></a>
 
@@ -545,6 +495,21 @@ exit 1
 </table>
 
 <a id="11-资源"></a>
+<a id="intro"></a>
+
+## 🍌 简介
+
+**浏览 Nano Banana 3 的实际工作流和原始提示词。**
+
+[Nano Banana 3 案例画廊](#nano-banana-3-gallery) (457) · [Nano Banana 2 提示词画廊](#nano-banana-2-gallery) (96)
+
+<a id="news"></a>
+
+## 📰 更新动态
+
+- **December 10, 2026:** Nano Banana 3 案例画廊新增 252 个案例，其中 33 个附原始提示词。
+- **December 9, 2026:** 新增 Nano Banana 3 案例画廊，收录 205 个案例，其中 37 个附原始提示词。
+
 <a id="resources"></a>
 
 ## 📚 资源
@@ -585,3 +550,41 @@ exit 1
 ## ⭐ Star 历史
 
 [![Star 历史](https://api.star-history.com/svg?repos=EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&type=Date)](https://www.star-history.com/#EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&Date)
+
+<a id="quick-start"></a>
+
+## ⚡ 快速开始
+
+打开[Nano Banana 3 试用页](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground)，粘贴提示词，并按需要添加参考图。
+
+使用 API 时，先[创建 EvoLink API 密钥](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys)，将密钥导出为 `EVOLINK_API_KEY`，再提交图像任务。
+
+```bash
+(
+set -o pipefail
+: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
+task_id=$(
+  curl --fail-with-body --silent --show-error --request POST \
+    'https://api.evolink.ai/v1/images/generations' \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
+    --header 'Content-Type: application/json' \
+    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
+    jq --exit-status --raw-output '.id'
+) || exit 1
+
+for attempt in $(seq 1 60); do
+  task=$(curl --fail-with-body --silent --show-error --request GET \
+    "https://api.evolink.ai/v1/tasks/${task_id}" \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
+  case $(printf '%s' "$task" | jq --raw-output '.status') in
+    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
+    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
+  esac
+  sleep 3
+done
+printf 'Task still pending: %s\n' "$task_id" >&2
+exit 1
+)
+```
+
+脚本会轮询任务直到完成。请及时保存返回的图片链接。

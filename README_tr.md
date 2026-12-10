@@ -19,67 +19,11 @@
 
 </div>
 
-<a id="intro"></a>
-
-## 🍌 Giriş
-
-**Nano Banana 3 ile kullanılan gerçek iş akışlarını ve özgün istemleri keşfedin.**
-
-[Nano Banana 3 galerisi](#nano-banana-3-gallery) (457) · [Nano Banana 2 İstem Galerisi](#nano-banana-2-gallery) (96)
-
-<a id="quick-start"></a>
-
-## ⚡ Hızlı başlangıç
-
-[Nano Banana 3 deneme alanını](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground) açın, isteminizi yapıştırın ve gerekiyorsa referans görselleri ekleyin.
-
-API’yi kullanmak için [bir EvoLink API anahtarı oluşturun](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys). Anahtarı `EVOLINK_API_KEY` ortam değişkeni olarak dışa aktarın, ardından ilk görsel üretme isteğinizi gönderin.
-
-```bash
-(
-set -o pipefail
-: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
-task_id=$(
-  curl --fail-with-body --silent --show-error --request POST \
-    'https://api.evolink.ai/v1/images/generations' \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
-    --header 'Content-Type: application/json' \
-    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
-    jq --exit-status --raw-output '.id'
-) || exit 1
-
-for attempt in $(seq 1 60); do
-  task=$(curl --fail-with-body --silent --show-error --request GET \
-    "https://api.evolink.ai/v1/tasks/${task_id}" \
-    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
-  case $(printf '%s' "$task" | jq --raw-output '.status') in
-    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
-    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
-  esac
-  sleep 3
-done
-printf 'Task still pending: %s\n' "$task_id" >&2
-exit 1
-)
-```
-
-Betik, işlem tamamlanana kadar durumunu sorgular. Döndürülen görsel URL’sini gecikmeden kaydedin.
-
-<a id="news"></a>
-
-## 📰 Yenilikler
-
-- **December 10, 2026:** Nano Banana 3 galerisine 252 yeni örnek eklendi. 33 örnekte özgün istem yer alıyor.
-- **December 9, 2026:** Nano Banana 3 galerisi eklendi. Galeride 37’sı özgün istemleriyle birlikte sunulan 205 örnek bulunuyor.
-
 <a id="menu"></a>
 
-## 📑 İçindekiler
+<details>
+<summary>📑 İçindekiler</summary>
 
-- [🍌 Giriş](#intro)
-- [⚡ Hızlı başlangıç](#quick-start)
-- [📰 Yenilikler](#news)
-- [📑 İçindekiler](#menu)
 - [🎬 Nano Banana 3 galerisi](#nano-banana-3-gallery) (457)
   - [🎭 Live2D · Etkileşimli 2D](#live2d) (23)
   - [🌐 Web siteleri · Kaydırma ve etkileşim](#web) (47)
@@ -103,12 +47,18 @@ Betik, işlem tamamlanana kadar durumunu sorgular. Döndürülen görsel URL’s
   - [🔤 Metin ve Tipografi](#category-8) (20)
   - [🛠️ Fotoğraf Düzenleme ve Restorasyon](#category-9) (8)
   - [🛍️ E-Ticaret ve Pazarlama](#category-10) (27)
+- [🍌 Giriş](#intro)
+- [📰 Yenilikler](#news)
+- [📑 İçindekiler](#menu)
 - [📚 Kaynaklar](#resources)
 - [🤝 Katkıda bulunma](#contributing)
 - [🔗 İlgili depolar](#related-repositories)
 - [📄 Lisans](#license)
 - [🙏 Teşekkür](#acknowledge)
 - [⭐ Yıldız geçmişi](#star-history)
+- [⚡ Hızlı başlangıç](#quick-start)
+
+</details>
 
 <a id="nano-banana-3-gallery"></a>
 
@@ -534,6 +484,21 @@ Betik, işlem tamamlanana kadar durumunu sorgular. Döndürülen görsel URL’s
 <tr><td width="33%" valign="top"><a id="prompt-case-94"></a><a href="nano-banana-2/prompts/tr/ecommerce-marketing.md#prompt-case-94"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-094-c04f24eb6af35934.webp" alt="Ultra Geniş Açılı Telefon Fotoğrafı Düzenleme" width="100%"></a><br><a href="https://x.com/qisi_ai/status/1997925279948534056"><b>Ultra Geniş Açılı Telefon Fotoğrafı Düzenleme</b></a><br><sub><a href="https://x.com/qisi_ai">@qisi_ai</a> · <a href="nano-banana-2/prompts/tr/ecommerce-marketing.md#prompt-case-94">İstemi görüntüle</a></sub></td><td width="33%" valign="top"><a id="prompt-case-95"></a><a href="nano-banana-2/prompts/tr/ecommerce-marketing.md#prompt-case-95"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-095-d470a79875ba7f65.webp" alt="Hipergerçekçi Anime Portresi" width="100%"></a><br><a href="https://x.com/SimplyAnnisa/status/1995131975351562274"><b>Hipergerçekçi Anime Portresi</b></a><br><sub><a href="https://x.com/SimplyAnnisa">@SimplyAnnisa</a> · <a href="nano-banana-2/prompts/tr/ecommerce-marketing.md#prompt-case-95">İstemi görüntüle</a></sub></td><td width="33%" valign="top"><a id="prompt-case-96"></a><a href="nano-banana-2/prompts/tr/ecommerce-marketing.md#prompt-case-96"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-096-f35dccb16226cb9a.webp" alt="Kara Tahtada Anime Çizimi (Alternatif)" width="100%"></a><br><a href="https://x.com/IamEmily2050/status/1994624635300974734"><b>Kara Tahtada Anime Çizimi (Alternatif)</b></a><br><sub><a href="https://x.com/IamEmily2050">@IamEmily2050</a> · <a href="nano-banana-2/prompts/tr/ecommerce-marketing.md#prompt-case-96">İstemi görüntüle</a></sub></td></tr>
 </table>
 
+<a id="intro"></a>
+
+## 🍌 Giriş
+
+**Nano Banana 3 ile kullanılan gerçek iş akışlarını ve özgün istemleri keşfedin.**
+
+[Nano Banana 3 galerisi](#nano-banana-3-gallery) (457) · [Nano Banana 2 İstem Galerisi](#nano-banana-2-gallery) (96)
+
+<a id="news"></a>
+
+## 📰 Yenilikler
+
+- **December 10, 2026:** Nano Banana 3 galerisine 252 yeni örnek eklendi. 33 örnekte özgün istem yer alıyor.
+- **December 9, 2026:** Nano Banana 3 galerisi eklendi. Galeride 37’sı özgün istemleriyle birlikte sunulan 205 örnek bulunuyor.
+
 <a id="resources"></a>
 
 ## 📚 Kaynaklar
@@ -572,3 +537,41 @@ Kaynak veya içerik sahibiyle ilgili bir düzeltme gerekiyorsa lütfen özgün k
 ## ⭐ Yıldız geçmişi
 
 [![Yıldız geçmişi](https://api.star-history.com/svg?repos=EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&type=Date)](https://www.star-history.com/#EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&Date)
+
+<a id="quick-start"></a>
+
+## ⚡ Hızlı başlangıç
+
+[Nano Banana 3 deneme alanını](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_try#playground) açın, isteminizi yapıştırın ve gerekiyorsa referans görselleri ekleyin.
+
+API’yi kullanmak için [bir EvoLink API anahtarı oluşturun](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=quickstart_keys). Anahtarı `EVOLINK_API_KEY` ortam değişkeni olarak dışa aktarın, ardından ilk görsel üretme isteğinizi gönderin.
+
+```bash
+(
+set -o pipefail
+: "${EVOLINK_API_KEY:?Export your EvoLink API key first}"
+task_id=$(
+  curl --fail-with-body --silent --show-error --request POST \
+    'https://api.evolink.ai/v1/images/generations' \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
+    --header 'Content-Type: application/json' \
+    --data '{"model":"gemini-nano-banana-3","prompt":"A sunlit yellow ceramic vase on an ivory table","size":"1:1","quality":"1K"}' |
+    jq --exit-status --raw-output '.id'
+) || exit 1
+
+for attempt in $(seq 1 60); do
+  task=$(curl --fail-with-body --silent --show-error --request GET \
+    "https://api.evolink.ai/v1/tasks/${task_id}" \
+    --header "Authorization: Bearer ${EVOLINK_API_KEY}") || exit 1
+  case $(printf '%s' "$task" | jq --raw-output '.status') in
+    completed) printf '%s\n' "$task" | jq --raw-output '.results[]'; exit 0 ;;
+    failed|canceled|cancelled) printf '%s\n' "$task" >&2; exit 1 ;;
+  esac
+  sleep 3
+done
+printf 'Task still pending: %s\n' "$task_id" >&2
+exit 1
+)
+```
+
+Betik, işlem tamamlanana kadar durumunu sorgular. Döndürülen görsel URL’sini gecikmeden kaydedin.

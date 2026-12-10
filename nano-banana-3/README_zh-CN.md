@@ -19,44 +19,10 @@
 
 </div>
 
-<a id="intro"></a>
-
-## 🍌 简介
-
-**浏览 457 个 Nano Banana 3 案例，涵盖图像生成、编辑、设计与模型对比，其中 70 个附有原作者公开的提示词。**
-
-画廊语言：[English](README.md) · [简体中文](README_zh-CN.md)
-
-<a id="overview"></a>
-
-## 📊 概览
-
-收录 457 个案例，其中 70 个附作者公开的原始模型指令。工作流案例说明了图像模型与其他工具分别负责的步骤。
-
-<a id="quick-start"></a>
-
-## ⚡ 快速开始
-
-打开[Nano Banana 3 试用页](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=gallery_quickstart_try#playground)，粘贴提示词，并按需要添加参考图。
-
-API 示例见[完整快速开始](../README_zh-CN.md#quick-start)。
-
-<a id="news"></a>
-
-## 📰 更新动态
-
-- **December 10, 2026:** Nano Banana 3 案例画廊新增 252 个案例，其中 33 个附原始提示词。
-- **December 9, 2026:** 新增 Nano Banana 3 案例画廊，收录 205 个案例，其中 37 个附原始提示词。
-
 <a id="menu"></a>
 
-## 📑 目录
-
-- [🍌 简介](#intro)
-- [📊 概览](#overview)
-- [⚡ 快速开始](#quick-start)
-- [📰 更新动态](#news)
-- [📑 目录](#menu)
+<details>
+<summary>📑 目录</summary>
 
 - [🎭 Live2D · 可交互的 2D](#live2d) (23)
 - [🌐 网站 · 滚动与交互](#web) (47)
@@ -69,9 +35,16 @@ API 示例见[完整快速开始](../README_zh-CN.md#quick-start)。
 - [🎨 视觉设计与内容制作](#design) (68)
 - [🧪 对照与局限](#comparisons) (106)
 - [✍️ 有原始提示词的案例](#prompts) (70)
+- [🍌 简介](#intro)
+- [📊 概览](#overview)
+- [📰 更新动态](#news)
+- [📑 目录](#menu)
 - [🔗 相关资料](#related-repositories)
 - [🙏 致谢](#acknowledge)
 - [⭐ Star 历史](#star-history)
+- [⚡ 快速开始](#quick-start)
+
+</details>
 
 <a id="live2d"></a>
 
@@ -382,6 +355,27 @@ API 示例见[完整快速开始](../README_zh-CN.md#quick-start)。
 </ul>
 </details>
 
+<a id="intro"></a>
+
+## 🍌 简介
+
+**浏览 457 个 Nano Banana 3 案例，涵盖图像生成、编辑、设计与模型对比，其中 70 个附有原作者公开的提示词。**
+
+画廊语言：[English](README.md) · [简体中文](README_zh-CN.md)
+
+<a id="overview"></a>
+
+## 📊 概览
+
+收录 457 个案例，其中 70 个附作者公开的原始模型指令。工作流案例说明了图像模型与其他工具分别负责的步骤。
+
+<a id="news"></a>
+
+## 📰 更新动态
+
+- **December 10, 2026:** Nano Banana 3 案例画廊新增 252 个案例，其中 33 个附原始提示词。
+- **December 9, 2026:** 新增 Nano Banana 3 案例画廊，收录 205 个案例，其中 37 个附原始提示词。
+
 <a id="related-repositories"></a>
 ## 🔗 相关资料
 
@@ -399,3 +393,11 @@ API 示例见[完整快速开始](../README_zh-CN.md#quick-start)。
 ## ⭐ Star 历史
 
 [![Star History](https://api.star-history.com/svg?repos=EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&type=Date)](https://www.star-history.com/#EvoLinkAI/Awesome-Nano-Banana-3-prompt-library&Date)
+
+<a id="quick-start"></a>
+
+## ⚡ 快速开始
+
+打开[Nano Banana 3 试用页](https://evolink.ai/nano-banana-3?model=gemini-nano-banana-3&utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=gallery_quickstart_try#playground)，粘贴提示词，并按需要添加参考图。
+
+API 示例见[完整快速开始](../README_zh-CN.md#quick-start)。

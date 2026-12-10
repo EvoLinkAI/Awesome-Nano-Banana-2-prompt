@@ -19,6 +19,14 @@
 
 </div>
 
+<div align="center">
+
+<a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Vídeo da biblioteca de casos do Nano Banana 3" width="720"></a>
+
+<sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-overall.mp4">▶ Assista ao vídeo de 30 segundos</a></sub>
+
+</div>
+
 <a id="agent-skills"></a>
 
 ## 🤖 Agent Skills
@@ -93,6 +101,10 @@ As imagens são geradas pelo Nano Banana 3 via EvoLink: [crie uma API key](https
 
 ### 🎭 Live2D · 2D interativo
 
+<table>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="Casos de Live2D da comunidade (27 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4">▶ Casos de Live2D da comunidade (27 s)</a></sub></td><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="O skill de Live2D (33 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4">▶ O skill de Live2D (33 s)</a></sub></td></tr>
+</table>
+
 🎭 Crie o seu: [instale o skill de Live2D](#agent-skills)
 
 <table>
@@ -109,6 +121,10 @@ As imagens são geradas pelo Nano Banana 3 via EvoLink: [crie uma API key](https
 <a id="web"></a>
 
 ### 🌐 Sites · Rolagem e interação
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="Sites da comunidade (30 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ Sites da comunidade (30 s)</a></sub></td><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="O skill de parallax (34 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ O skill de parallax (34 s)</a></sub></td></tr>
+</table>
 
 <a id="web-parallax-skill"></a>
 
@@ -148,6 +164,10 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 <a id="game-assets"></a>
 
 ### 🎮 Jogos e recursos com transparência
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="Jogos da comunidade (28 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ Jogos da comunidade (28 s)</a></sub></td></tr>
+</table>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-435"></a><a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130824063471800764/image-1.jpg" alt="Gerar ilustrações transparentes reutilizáveis" width="100%"></a><br><a href="https://x.com/rika__illust/status/2130824063471800764"><b>Gerar ilustrações transparentes reutilizáveis</b></a><br><sub><a href="https://x.com/rika__illust">@rika__illust</a> · <a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md">Ver caso</a></sub></td><td width="33%" valign="top"><a id="case-410"></a><a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812082279059692/gallery.gif" alt="Prototipar um metroidvania 2.5D com artes geradas" width="100%"></a><br><a href="https://x.com/OmniStormGaming/status/2130812082279059692"><b>Prototipar um metroidvania 2.5D com artes geradas</b></a><br><sub><a href="https://x.com/OmniStormGaming">@OmniStormGaming</a> · <a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md">Ver caso</a></sub></td><td width="33%" valign="top"><a id="case-408"></a><a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130810977390317686/gallery.gif" alt="Criar um jogo de skate com treze imagens geradas" width="100%"></a><br><a href="https://x.com/scottcents/status/2130810977390317686"><b>Criar um jogo de skate com treze imagens geradas</b></a><br><sub><a href="https://x.com/scottcents">@scottcents</a> · <a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md">Ver caso</a></sub></td></tr>

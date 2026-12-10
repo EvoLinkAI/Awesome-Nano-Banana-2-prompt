@@ -1,0 +1,10 @@
+<a id="case-436"></a>
+### 案例 436: [把自画像转成仓鼠黑客形象](https://x.com/aprilwright/status/2130825139164250124) (作者 [@aprilwright](https://x.com/aprilwright))
+
+[返回案例画廊](../../README_zh-CN.md#case-436)
+
+**作者说明帖中的黑客仓鼠形象是用 Nano Banana 3 将自己转绘得到的。**
+
+类型: Demo | 日期: 2026-12-10
+
+<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130825139164250124/image-1.jpg" alt="把自画像转成仓鼠黑客形象">

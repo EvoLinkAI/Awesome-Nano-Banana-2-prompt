@@ -6058,23 +6058,6 @@
       "prompt_sha256": null
     },
     {
-      "number": 322,
-      "category": "comparisons",
-      "slug": "nb3-322-compare-two-outputs-from-the-same-prompt",
-      "source": "https://x.com/AdwaitKeshari/status/2130770844473585881",
-      "author": "https://x.com/AdwaitKeshari",
-      "handle": "AdwaitKeshari",
-      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130770844473585881/image-1.jpg",
-      "videos": [],
-      "images": [
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130770844473585881/image-1.jpg",
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130770844473585881/image-2.jpg"
-      ],
-      "type": "Evaluation",
-      "date": "2026-12-10",
-      "prompt_sha256": null
-    },
-    {
       "number": 323,
       "category": "perception",
       "slug": "nb3-323-generate-depth-and-normal-maps-from-one-image",

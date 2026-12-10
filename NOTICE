@@ -1,0 +1,10 @@
+Awesome Nano Banana 3 Prompt Library
+https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library
+
+This repository contains work adapted from third-party sources:
+
+skills/nano-banana-parallax
+  Adapted from nano-banana-parallax in https://github.com/google-gemini/demolab
+  (commit 482f4ef), Copyright 2026 Google LLC, licensed under the Apache
+  License, Version 2.0. The per-skill NOTICE file lists every change.
+  Not an official Google product; not affiliated with or endorsed by Google.

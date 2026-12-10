@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="agent-skills"></a>
+
+## 🤖 Agent Skills
+
+Dos skills para agentes que convierten Nano Banana 3 en un resultado terminado. Pega un comando en Claude Code, Codex, Cursor u otro agente de programación y dile qué quieres crear.
+
+**🌐 Web con parallax**: a partir de un brief o una imagen, una web 2.5D en 4K que se mueve con el scroll.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+```
+
+**🎭 Personaje estilo Live2D**: a partir de una imagen o una frase, un personaje web interactivo que sigue el ratón, parpadea y mueve los labios.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+```
+
+Después pide, por ejemplo: `Usa nano-banana-parallax para crear una web con parallax para una casa de té en la montaña` o `Usa nano-banana-live2d para convertir esta imagen de personaje en un avatar estilo Live2D`.
+
+Las imágenes las genera Nano Banana 3 a través de EvoLink: [crea una API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) y guárdala como `EVOLINK_API_KEY`; el skill de parallax también funciona con un servidor EvoLink MCP conectado. Guía de instalación para agentes: [llms-install.md](llms-install.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 Índice</summary>
 
+- [🤖 Agent Skills](#agent-skills)
 - [🎬 Galería de Nano Banana 3](#nano-banana-3-gallery) (457)
   - [🎭 Live2D · 2D interactivo](#live2d) (23)
   - [🌐 Sitios web · Desplazamiento e interacción](#web) (47)
@@ -70,6 +93,8 @@
 
 ### 🎭 Live2D · 2D interactivo
 
+🎭 Crea el tuyo: [instala el skill de Live2D](#agent-skills)
+
 <table>
 <tr><td width="33%" valign="top"><a id="case-450"></a><a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831040499642559/gallery.gif" alt="Articular un personaje interactivo para un teatro de sombras" width="100%"></a><br><a href="https://x.com/eliza_huang/status/2130831040499642559"><b>Articular un personaje interactivo para un teatro de sombras</b></a><br><sub><a href="https://x.com/eliza_huang">@eliza_huang</a> · <a href="nano-banana-3/usecases/nb3-450-rig-an-interactive-shadow-puppet-character.md">Ver caso</a></sub></td><td width="33%" valign="top"><a id="case-429"></a><a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130820558464135563/image-1.jpg" alt="Preparar las partes ocultas de un personaje para Live2D" width="100%"></a><br><a href="https://x.com/sayaka_aiart/status/2130820558464135563"><b>Preparar las partes ocultas de un personaje para Live2D</b></a><br><sub><a href="https://x.com/sayaka_aiart">@sayaka_aiart</a> · <a href="nano-banana-3/usecases/nb3-429-prepare-hidden-character-parts-for-live2d.md">Ver caso</a></sub></td><td width="33%" valign="top"><a id="case-424"></a><a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817607939105041/gallery.gif" alt="Preparar un retrato animado para un videojuego" width="100%"></a><br><a href="https://x.com/IHayato/status/2130817607939105041"><b>Preparar un retrato animado para un videojuego</b></a><br><sub><a href="https://x.com/IHayato">@IHayato</a> · <a href="nano-banana-3/usecases/nb3-424-prepare-an-animated-portrait-for-a-game.md">Ver caso</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a id="case-399"></a><a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130807309895094760/gallery.gif" alt="Crear una animación de reposo a partir de capas separadas" width="100%"></a><br><a href="https://x.com/rororoAIrororo/status/2130807309895094760"><b>Crear una animación de reposo a partir de capas separadas</b></a><br><sub><a href="https://x.com/rororoAIrororo">@rororoAIrororo</a> · <a href="nano-banana-3/usecases/nb3-399-create-an-idle-animation-from-separated-layers.md">Ver caso</a></sub></td><td width="33%" valign="top"><a id="case-301"></a><a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130761136601735578/gallery.gif" alt="Crear un rig de diez capas para una abeja reina cibernética" width="100%"></a><br><a href="https://x.com/Pulsark_3141592/status/2130761136601735578"><b>Crear un rig de diez capas para una abeja reina cibernética</b></a><br><sub><a href="https://x.com/Pulsark_3141592">@Pulsark_3141592</a> · <a href="nano-banana-3/usecases/nb3-301-rig-a-ten-layer-cyber-queen-bee.md">Ver caso</a></sub></td><td width="33%" valign="top"><a id="case-290"></a><a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="Animación al estilo Live2D con física de pétalos" width="100%"></a><br><a href="https://x.com/jorgecif/status/2130754775117619673"><b>Animación al estilo Live2D con física de pétalos</b></a><br><sub><a href="https://x.com/jorgecif">@jorgecif</a> · <a href="nano-banana-3/usecases/nb3-290-live2d-style-animation-with-petal-physics.md">Ver caso</a></sub></td></tr>
@@ -93,10 +118,10 @@
 Pega este comando en tu agente de programación para instalar la skill. Después, dale tu idea y pídele que use `nano-banana-parallax` para crear un sitio web 2.5D con paralaje al desplazarse.
 
 ```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
 ```
 
-Para generar imágenes, usa `EVOLINK_API_KEY` o una conexión a EvoLink MCP. [Guía de instalación para agentes](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+Para generar imágenes, usa `EVOLINK_API_KEY` o una conexión a EvoLink MCP. [Guía de instalación para agentes](llms-install.md)
 
 </details>
 

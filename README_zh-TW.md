@@ -19,11 +19,34 @@
 
 </div>
 
+<a id="agent-skills"></a>
+
+## 🤖 Agent Skills
+
+兩個 Agent Skill，用 Nano Banana 3 直接做出成品。把指令貼進 Claude Code、Codex、Cursor 或其他程式開發 Agent，再告訴它要做什麼。
+
+**🌐 視差網站**：給一段需求或一張圖，做出會隨捲動變化的 4K 2.5D 視差網站。
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+```
+
+**🎭 Live2D 風格角色**：給一張圖或一句話，做出會跟隨滑鼠、眨眼、動嘴的網頁互動角色。
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+```
+
+接著這樣說，例如：`用 nano-banana-parallax 幫一間山中茶館做一個視差網站`，或 `用 nano-banana-live2d 把這張角色圖做成 Live2D 風格形象`。
+
+圖片由 Nano Banana 3 透過 EvoLink 生成：[建立 API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key)，設為 `EVOLINK_API_KEY`；視差 Skill 也可使用已連線的 EvoLink MCP。給 Agent 的安裝指南：[llms-install.md](llms-install.md)
+
 <a id="menu"></a>
 
 <details>
 <summary>📑 目錄</summary>
 
+- [🤖 Agent Skills](#agent-skills)
 - [🎬 Nano Banana 3 案例圖庫](#nano-banana-3-gallery) (457)
   - [🎭 Live2D · 可互動的 2D](#live2d) (23)
   - [🌐 網站 · 捲動與互動](#web) (47)
@@ -70,6 +93,8 @@
 
 ### 🎭 Live2D · 可互動的 2D
 
+🎭 自己做一個：[安裝 Live2D Skill](#agent-skills)
+
 <table>
 <tr><td width="33%" valign="top"><a id="case-450"></a><a href="nano-banana-3/usecases/zh-CN/nb3-450-rig-an-interactive-shadow-puppet-character.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831040499642559/gallery.gif" alt="把皮影角色搭成可動的 2D 模型" width="100%"></a><br><a href="https://x.com/eliza_huang/status/2130831040499642559"><b>把皮影角色搭成可動的 2D 模型</b></a><br><sub><a href="https://x.com/eliza_huang">@eliza_huang</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-450-rig-an-interactive-shadow-puppet-character.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-429"></a><a href="nano-banana-3/usecases/zh-CN/nb3-429-prepare-hidden-character-parts-for-live2d.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130820558464135563/image-1.jpg" alt="為 Live2D 切分並補全遮擋部件" width="100%"></a><br><a href="https://x.com/sayaka_aiart/status/2130820558464135563"><b>為 Live2D 切分並補全遮擋部件</b></a><br><sub><a href="https://x.com/sayaka_aiart">@sayaka_aiart</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-429-prepare-hidden-character-parts-for-live2d.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-424"></a><a href="nano-banana-3/usecases/zh-CN/nb3-424-prepare-an-animated-portrait-for-a-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817607939105041/gallery.gif" alt="給遊戲準備動態角色立繪" width="100%"></a><br><a href="https://x.com/IHayato/status/2130817607939105041"><b>給遊戲準備動態角色立繪</b></a><br><sub><a href="https://x.com/IHayato">@IHayato</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-424-prepare-an-animated-portrait-for-a-game.md">查看案例</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a id="case-399"></a><a href="nano-banana-3/usecases/zh-CN/nb3-399-create-an-idle-animation-from-separated-layers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130807309895094760/gallery.gif" alt="用分層素材製作待機動作" width="100%"></a><br><a href="https://x.com/rororoAIrororo/status/2130807309895094760"><b>用分層素材製作待機動作</b></a><br><sub><a href="https://x.com/rororoAIrororo">@rororoAIrororo</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-399-create-an-idle-animation-from-separated-layers.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-301"></a><a href="nano-banana-3/usecases/zh-CN/nb3-301-rig-a-ten-layer-cyber-queen-bee.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130761136601735578/gallery.gif" alt="製作十層的賽博龐克蜂后互動角色" width="100%"></a><br><a href="https://x.com/Pulsark_3141592/status/2130761136601735578"><b>製作十層的賽博龐克蜂后互動角色</b></a><br><sub><a href="https://x.com/Pulsark_3141592">@Pulsark_3141592</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-301-rig-a-ten-layer-cyber-queen-bee.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-290"></a><a href="nano-banana-3/usecases/zh-CN/nb3-290-live2d-style-animation-with-petal-physics.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="讓靜態影像的花瓣依物理效果飄落" width="100%"></a><br><a href="https://x.com/jorgecif/status/2130754775117619673"><b>讓靜態影像的花瓣依物理效果飄落</b></a><br><sub><a href="https://x.com/jorgecif">@jorgecif</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-290-live2d-style-animation-with-petal-physics.md">查看案例</a></sub></td></tr>
@@ -93,10 +118,10 @@
 將下方指令貼給你的程式開發 Agent 安裝 Skill，再提供你的需求，請它用 `nano-banana-parallax` 製作隨捲動變化的 2.5D 視差網頁。
 
 ```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
 ```
 
-生成圖片需要 `EVOLINK_API_KEY`，也可使用已連線的 EvoLink MCP。 [Agent 安裝指南](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+生成圖片需要 `EVOLINK_API_KEY`，也可使用已連線的 EvoLink MCP。 [Agent 安裝指南](llms-install.md)
 
 </details>
 

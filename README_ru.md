@@ -19,6 +19,14 @@
 
 </div>
 
+<div align="center">
+
+<a href="assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Видео о библиотеке примеров Nano Banana 3" width="720"></a>
+
+<sub><a href="assets/promo/nb3-overall.mp4">▶ Смотреть 30-секундное видео</a></sub>
+
+</div>
+
 <a id="agent-skills"></a>
 
 ## 🤖 Agent Skills
@@ -93,6 +101,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ### 🎭 Live2D · Интерактивная 2D-графика
 
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="Примеры Live2D от сообщества (27 с)" width="100%"></a><br><sub><a href="assets/promo/nb3-live2d.mp4">▶ Примеры Live2D от сообщества (27 с)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Навык Live2D (33 с)" width="100%"></a><br><sub><a href="assets/promo/live2d-skill.mp4">▶ Навык Live2D (33 с)</a></sub></td></tr>
+</table>
+
 🎭 Сделайте своего: [установить навык Live2D](#agent-skills)
 
 <table>
@@ -109,6 +121,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <a id="web"></a>
 
 ### 🌐 Сайты · Прокрутка и взаимодействие
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="Сайты от сообщества (30 с)" width="100%"></a><br><sub><a href="assets/promo/nb3-web.mp4">▶ Сайты от сообщества (30 с)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="Навык параллакса (34 с)" width="100%"></a><br><sub><a href="assets/promo/parallax-skill.mp4">▶ Навык параллакса (34 с)</a></sub></td></tr>
+</table>
 
 <a id="web-parallax-skill"></a>
 
@@ -148,6 +164,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <a id="game-assets"></a>
 
 ### 🎮 Игры и графика с прозрачным фоном
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="Игры от сообщества (28 с)" width="100%"></a><br><sub><a href="assets/promo/nb3-game.mp4">▶ Игры от сообщества (28 с)</a></sub></td></tr>
+</table>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-435"></a><a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130824063471800764/image-1.jpg" alt="Создание прозрачных элементов иллюстрации" width="100%"></a><br><a href="https://x.com/rika__illust/status/2130824063471800764"><b>Создание прозрачных элементов иллюстрации</b></a><br><sub><a href="https://x.com/rika__illust">@rika__illust</a> · <a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md">Смотреть пример</a></sub></td><td width="33%" valign="top"><a id="case-410"></a><a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812082279059692/gallery.gif" alt="Прототип 2,5D-метроидвании из сгенерированного арта" width="100%"></a><br><a href="https://x.com/OmniStormGaming/status/2130812082279059692"><b>Прототип 2,5D-метроидвании из сгенерированного арта</b></a><br><sub><a href="https://x.com/OmniStormGaming">@OmniStormGaming</a> · <a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md">Смотреть пример</a></sub></td><td width="33%" valign="top"><a id="case-408"></a><a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130810977390317686/gallery.gif" alt="Играбельная скейт-игра из тринадцати изображений" width="100%"></a><br><a href="https://x.com/scottcents/status/2130810977390317686"><b>Играбельная скейт-игра из тринадцати изображений</b></a><br><sub><a href="https://x.com/scottcents">@scottcents</a> · <a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md">Смотреть пример</a></sub></td></tr>

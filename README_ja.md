@@ -19,6 +19,14 @@
 
 </div>
 
+<div align="center">
+
+<a href="assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Nano Banana 3 作例ライブラリの動画" width="720"></a>
+
+<sub><a href="assets/promo/nb3-overall.mp4">▶ 30 秒の動画を見る</a></sub>
+
+</div>
+
 <a id="agent-skills"></a>
 
 ## 🤖 Agent Skills
@@ -93,6 +101,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ### 🎭 Live2D · インタラクティブな2D
 
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="コミュニティの Live2D 作例（27 秒）" width="100%"></a><br><sub><a href="assets/promo/nb3-live2d.mp4">▶ コミュニティの Live2D 作例（27 秒）</a></sub></td><td width="50%" valign="top"><a href="assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Live2D スキル（33 秒）" width="100%"></a><br><sub><a href="assets/promo/live2d-skill.mp4">▶ Live2D スキル（33 秒）</a></sub></td></tr>
+</table>
+
 🎭 自分で作る：[Live2D スキルをインストール](#agent-skills)
 
 <table>
@@ -109,6 +121,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <a id="web"></a>
 
 ### 🌐 ウェブサイト · スクロールと操作
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="コミュニティの Web サイト作例（30 秒）" width="100%"></a><br><sub><a href="assets/promo/nb3-web.mp4">▶ コミュニティの Web サイト作例（30 秒）</a></sub></td><td width="50%" valign="top"><a href="assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="パララックススキル（34 秒）" width="100%"></a><br><sub><a href="assets/promo/parallax-skill.mp4">▶ パララックススキル（34 秒）</a></sub></td></tr>
+</table>
 
 <a id="web-parallax-skill"></a>
 
@@ -148,6 +164,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <a id="game-assets"></a>
 
 ### 🎮 ゲームと透過素材
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="コミュニティのゲーム作例（28 秒）" width="100%"></a><br><sub><a href="assets/promo/nb3-game.mp4">▶ コミュニティのゲーム作例（28 秒）</a></sub></td></tr>
+</table>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-435"></a><a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130824063471800764/image-1.jpg" alt="使い回せる透過イラスト素材を生成" width="100%"></a><br><a href="https://x.com/rika__illust/status/2130824063471800764"><b>使い回せる透過イラスト素材を生成</b></a><br><sub><a href="https://x.com/rika__illust">@rika__illust</a> · <a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md">事例を読む</a></sub></td><td width="33%" valign="top"><a id="case-410"></a><a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812082279059692/gallery.gif" alt="生成素材で2.5Dメトロイドヴァニアを試作" width="100%"></a><br><a href="https://x.com/OmniStormGaming/status/2130812082279059692"><b>生成素材で2.5Dメトロイドヴァニアを試作</b></a><br><sub><a href="https://x.com/OmniStormGaming">@OmniStormGaming</a> · <a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md">事例を読む</a></sub></td><td width="33%" valign="top"><a id="case-408"></a><a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130810977390317686/gallery.gif" alt="生成画像13枚から遊べるスケートボードゲームを作る" width="100%"></a><br><a href="https://x.com/scottcents/status/2130810977390317686"><b>生成画像13枚から遊べるスケートボードゲームを作る</b></a><br><sub><a href="https://x.com/scottcents">@scottcents</a> · <a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md">事例を読む</a></sub></td></tr>

@@ -19,6 +19,14 @@
 
 </div>
 
+<div align="center">
+
+<a href="assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Vidéo de la bibliothèque de cas Nano Banana 3" width="720"></a>
+
+<sub><a href="assets/promo/nb3-overall.mp4">▶ Voir la vidéo de 30 secondes</a></sub>
+
+</div>
+
 <a id="agent-skills"></a>
 
 ## 🤖 Agent Skills
@@ -93,6 +101,10 @@ Les images sont générées par Nano Banana 3 via EvoLink : [créez une clé API
 
 ### 🎭 Live2D · 2D interactive
 
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="Cas Live2D de la communauté (27 s)" width="100%"></a><br><sub><a href="assets/promo/nb3-live2d.mp4">▶ Cas Live2D de la communauté (27 s)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Le skill Live2D (33 s)" width="100%"></a><br><sub><a href="assets/promo/live2d-skill.mp4">▶ Le skill Live2D (33 s)</a></sub></td></tr>
+</table>
+
 🎭 Créez le vôtre : [installer le skill Live2D](#agent-skills)
 
 <table>
@@ -109,6 +121,10 @@ Les images sont générées par Nano Banana 3 via EvoLink : [créez une clé API
 <a id="web"></a>
 
 ### 🌐 Sites web · Défilement et interactions
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="Sites de la communauté (30 s)" width="100%"></a><br><sub><a href="assets/promo/nb3-web.mp4">▶ Sites de la communauté (30 s)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="Le skill de parallaxe (34 s)" width="100%"></a><br><sub><a href="assets/promo/parallax-skill.mp4">▶ Le skill de parallaxe (34 s)</a></sub></td></tr>
+</table>
 
 <a id="web-parallax-skill"></a>
 
@@ -148,6 +164,10 @@ La génération d’images utilise `EVOLINK_API_KEY` ou une connexion à EvoLink
 <a id="game-assets"></a>
 
 ### 🎮 Jeux et éléments graphiques sur fond transparent
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="Jeux de la communauté (28 s)" width="100%"></a><br><sub><a href="assets/promo/nb3-game.mp4">▶ Jeux de la communauté (28 s)</a></sub></td></tr>
+</table>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-435"></a><a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130824063471800764/image-1.jpg" alt="Produire des illustrations transparentes réutilisables" width="100%"></a><br><a href="https://x.com/rika__illust/status/2130824063471800764"><b>Produire des illustrations transparentes réutilisables</b></a><br><sub><a href="https://x.com/rika__illust">@rika__illust</a> · <a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md">Voir le cas</a></sub></td><td width="33%" valign="top"><a id="case-410"></a><a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812082279059692/gallery.gif" alt="Prototyper un metroidvania en 2,5D avec des visuels générés" width="100%"></a><br><a href="https://x.com/OmniStormGaming/status/2130812082279059692"><b>Prototyper un metroidvania en 2,5D avec des visuels générés</b></a><br><sub><a href="https://x.com/OmniStormGaming">@OmniStormGaming</a> · <a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md">Voir le cas</a></sub></td><td width="33%" valign="top"><a id="case-408"></a><a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130810977390317686/gallery.gif" alt="Créer un jeu de skate à partir de treize images générées" width="100%"></a><br><a href="https://x.com/scottcents/status/2130810977390317686"><b>Créer un jeu de skate à partir de treize images générées</b></a><br><sub><a href="https://x.com/scottcents">@scottcents</a> · <a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md">Voir le cas</a></sub></td></tr>

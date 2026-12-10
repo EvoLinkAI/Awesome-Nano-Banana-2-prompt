@@ -19,6 +19,14 @@
 
 </div>
 
+<div align="center">
+
+<a href="assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Nano Banana 3 案例库视频" width="720"></a>
+
+<sub><a href="assets/promo/nb3-overall.mp4">▶ 观看 30 秒视频</a></sub>
+
+</div>
+
 <a id="agent-skills"></a>
 
 ## 🤖 Agent Skills
@@ -93,6 +101,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ### 🎭 Live2D · 可交互的 2D
 
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="社区 Live2D 案例（27 秒）" width="100%"></a><br><sub><a href="assets/promo/nb3-live2d.mp4">▶ 社区 Live2D 案例（27 秒）</a></sub></td><td width="50%" valign="top"><a href="assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Live2D Skill（33 秒）" width="100%"></a><br><sub><a href="assets/promo/live2d-skill.mp4">▶ Live2D Skill（33 秒）</a></sub></td></tr>
+</table>
+
 🎭 自己做一个：[安装 Live2D Skill](#agent-skills)
 
 <table>
@@ -109,6 +121,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <a id="web"></a>
 
 ### 🌐 网站 · 滚动与交互
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="社区网站案例（30 秒）" width="100%"></a><br><sub><a href="assets/promo/nb3-web.mp4">▶ 社区网站案例（30 秒）</a></sub></td><td width="50%" valign="top"><a href="assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="视差 Skill（34 秒）" width="100%"></a><br><sub><a href="assets/promo/parallax-skill.mp4">▶ 视差 Skill（34 秒）</a></sub></td></tr>
+</table>
 
 <a id="web-parallax-skill"></a>
 
@@ -148,6 +164,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <a id="game-assets"></a>
 
 ### 🎮 游戏与透明素材
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="社区游戏案例（28 秒）" width="100%"></a><br><sub><a href="assets/promo/nb3-game.mp4">▶ 社区游戏案例（28 秒）</a></sub></td></tr>
+</table>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-435"></a><a href="nano-banana-3/usecases/zh-CN/nb3-435-produce-transparent-illustration-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130824063471800764/image-1.jpg" alt="生成可复用的透明插画素材" width="100%"></a><br><a href="https://x.com/rika__illust/status/2130824063471800764"><b>生成可复用的透明插画素材</b></a><br><sub><a href="https://x.com/rika__illust">@rika__illust</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-435-produce-transparent-illustration-assets.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-410"></a><a href="nano-banana-3/usecases/zh-CN/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812082279059692/gallery.gif" alt="用生成素材搭建 2.5D 银河城原型" width="100%"></a><br><a href="https://x.com/OmniStormGaming/status/2130812082279059692"><b>用生成素材搭建 2.5D 银河城原型</b></a><br><sub><a href="https://x.com/OmniStormGaming">@OmniStormGaming</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-408"></a><a href="nano-banana-3/usecases/zh-CN/nb3-408-build-a-playable-skating-game-from-thirteen-images.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130810977390317686/gallery.gif" alt="用十三张生成图制作滑板游戏" width="100%"></a><br><a href="https://x.com/scottcents/status/2130810977390317686"><b>用十三张生成图制作滑板游戏</b></a><br><sub><a href="https://x.com/scottcents">@scottcents</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-408-build-a-playable-skating-game-from-thirteen-images.md">查看案例</a></sub></td></tr>

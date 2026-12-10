@@ -19,6 +19,14 @@
 
 </div>
 
+<div align="center">
+
+<a href="assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Nano Banana 3 사례 라이브러리 영상" width="720"></a>
+
+<sub><a href="assets/promo/nb3-overall.mp4">▶ 30초 영상 보기</a></sub>
+
+</div>
+
 <a id="agent-skills"></a>
 
 ## 🤖 Agent Skills
@@ -93,6 +101,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ### 🎭 Live2D · 인터랙티브 2D
 
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="커뮤니티 Live2D 사례 (27초)" width="100%"></a><br><sub><a href="assets/promo/nb3-live2d.mp4">▶ 커뮤니티 Live2D 사례 (27초)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Live2D 스킬 (33초)" width="100%"></a><br><sub><a href="assets/promo/live2d-skill.mp4">▶ Live2D 스킬 (33초)</a></sub></td></tr>
+</table>
+
 🎭 직접 만들기: [Live2D 스킬 설치](#agent-skills)
 
 <table>
@@ -109,6 +121,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <a id="web"></a>
 
 ### 🌐 웹사이트 · 스크롤과 상호작용
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="커뮤니티 웹사이트 사례 (30초)" width="100%"></a><br><sub><a href="assets/promo/nb3-web.mp4">▶ 커뮤니티 웹사이트 사례 (30초)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="패럴랙스 스킬 (34초)" width="100%"></a><br><sub><a href="assets/promo/parallax-skill.mp4">▶ 패럴랙스 스킬 (34초)</a></sub></td></tr>
+</table>
 
 <a id="web-parallax-skill"></a>
 
@@ -148,6 +164,10 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <a id="game-assets"></a>
 
 ### 🎮 게임과 투명 배경 에셋
+
+<table>
+<tr><td width="50%" valign="top"><a href="assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="커뮤니티 게임 사례 (28초)" width="100%"></a><br><sub><a href="assets/promo/nb3-game.mp4">▶ 커뮤니티 게임 사례 (28초)</a></sub></td></tr>
+</table>
 
 <table>
 <tr><td width="33%" valign="top"><a id="case-435"></a><a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130824063471800764/image-1.jpg" alt="재사용할 수 있는 투명 일러스트 소재 제작" width="100%"></a><br><a href="https://x.com/rika__illust/status/2130824063471800764"><b>재사용할 수 있는 투명 일러스트 소재 제작</b></a><br><sub><a href="https://x.com/rika__illust">@rika__illust</a> · <a href="nano-banana-3/usecases/nb3-435-produce-transparent-illustration-assets.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-410"></a><a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812082279059692/gallery.gif" alt="생성한 아트로 2.5D 메트로배니아 프로토타입 제작" width="100%"></a><br><a href="https://x.com/OmniStormGaming/status/2130812082279059692"><b>생성한 아트로 2.5D 메트로배니아 프로토타입 제작</b></a><br><sub><a href="https://x.com/OmniStormGaming">@OmniStormGaming</a> · <a href="nano-banana-3/usecases/nb3-410-prototype-a-2-5d-metroidvania-with-generated-art.md">사례 보기</a></sub></td><td width="33%" valign="top"><a id="case-408"></a><a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130810977390317686/gallery.gif" alt="생성 이미지 13장으로 플레이 가능한 스케이트보드 게임 제작" width="100%"></a><br><a href="https://x.com/scottcents/status/2130810977390317686"><b>생성 이미지 13장으로 플레이 가능한 스케이트보드 게임 제작</b></a><br><sub><a href="https://x.com/scottcents">@scottcents</a> · <a href="nano-banana-3/usecases/nb3-408-build-a-playable-skating-game-from-thirteen-images.md">사례 보기</a></sub></td></tr>

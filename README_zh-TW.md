@@ -70,6 +70,21 @@
 
 ### 🎭 Live2D · 可互動的 2D
 
+<a id="live2d-agent-skill"></a>
+
+<details>
+<summary>相關 Agent Skill · 2.5D 網頁視差</summary>
+
+將下方指令貼給你的程式開發 Agent 安裝 Skill，再提供你的需求，請它用 `nano-banana-parallax` 製作隨捲動變化的 2.5D 視差網頁。
+
+```bash
+npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+```
+
+生成圖片需要 `EVOLINK_API_KEY`，也可使用已連線的 EvoLink MCP。 [Agent 安裝指南](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+
+</details>
+
 <table>
 <tr><td width="33%" valign="top"><a id="case-450"></a><a href="nano-banana-3/usecases/zh-CN/nb3-450-rig-an-interactive-shadow-puppet-character.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831040499642559/gallery.gif" alt="把皮影角色搭成可動的 2D 模型" width="100%"></a><br><a href="https://x.com/eliza_huang/status/2130831040499642559"><b>把皮影角色搭成可動的 2D 模型</b></a><br><sub><a href="https://x.com/eliza_huang">@eliza_huang</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-450-rig-an-interactive-shadow-puppet-character.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-429"></a><a href="nano-banana-3/usecases/zh-CN/nb3-429-prepare-hidden-character-parts-for-live2d.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130820558464135563/image-1.jpg" alt="為 Live2D 切分並補全遮擋部件" width="100%"></a><br><a href="https://x.com/sayaka_aiart/status/2130820558464135563"><b>為 Live2D 切分並補全遮擋部件</b></a><br><sub><a href="https://x.com/sayaka_aiart">@sayaka_aiart</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-429-prepare-hidden-character-parts-for-live2d.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-424"></a><a href="nano-banana-3/usecases/zh-CN/nb3-424-prepare-an-animated-portrait-for-a-game.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817607939105041/gallery.gif" alt="給遊戲準備動態角色立繪" width="100%"></a><br><a href="https://x.com/IHayato/status/2130817607939105041"><b>給遊戲準備動態角色立繪</b></a><br><sub><a href="https://x.com/IHayato">@IHayato</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-424-prepare-an-animated-portrait-for-a-game.md">查看案例</a></sub></td></tr>
 <tr><td width="33%" valign="top"><a id="case-399"></a><a href="nano-banana-3/usecases/zh-CN/nb3-399-create-an-idle-animation-from-separated-layers.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130807309895094760/gallery.gif" alt="用分層素材製作待機動作" width="100%"></a><br><a href="https://x.com/rororoAIrororo/status/2130807309895094760"><b>用分層素材製作待機動作</b></a><br><sub><a href="https://x.com/rororoAIrororo">@rororoAIrororo</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-399-create-an-idle-animation-from-separated-layers.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-301"></a><a href="nano-banana-3/usecases/zh-CN/nb3-301-rig-a-ten-layer-cyber-queen-bee.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130761136601735578/gallery.gif" alt="製作十層的賽博龐克蜂后互動角色" width="100%"></a><br><a href="https://x.com/Pulsark_3141592/status/2130761136601735578"><b>製作十層的賽博龐克蜂后互動角色</b></a><br><sub><a href="https://x.com/Pulsark_3141592">@Pulsark_3141592</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-301-rig-a-ten-layer-cyber-queen-bee.md">查看案例</a></sub></td><td width="33%" valign="top"><a id="case-290"></a><a href="nano-banana-3/usecases/zh-CN/nb3-290-live2d-style-animation-with-petal-physics.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="讓靜態影像的花瓣依物理效果飄落" width="100%"></a><br><a href="https://x.com/jorgecif/status/2130754775117619673"><b>讓靜態影像的花瓣依物理效果飄落</b></a><br><sub><a href="https://x.com/jorgecif">@jorgecif</a> · <a href="nano-banana-3/usecases/zh-CN/nb3-290-live2d-style-animation-with-petal-physics.md">查看案例</a></sub></td></tr>

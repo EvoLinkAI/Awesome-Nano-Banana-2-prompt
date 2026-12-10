@@ -529,8 +529,8 @@ Image generation uses `EVOLINK_API_KEY` or a connected EvoLink MCP server. [Agen
 
 ## 📚 Resources
 
-- [Google’s prompting guide](https://blog.google/products/gemini/prompting-tips-nano-banana-pro/)
-- [How to Prompt Nano Banana](https://www.fofr.ai/nano-banana-pro-guide)
+- [Nano Banana 3 API reference](https://evolink.ai/docs/en/api-manual/image-series/nanobanana/nanobanana-3/nanobanana-3-image-generate)
+- [How to use Nano Banana 3](https://evolink.ai/blog/how-to-use-nano-banana-3)
 
 <a id="12-contributing"></a>
 <a id="contributing"></a>

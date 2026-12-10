@@ -518,8 +518,8 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 
 ## 📚 Recursos
 
-- [Guia de prompts do Google](https://blog.google/products/gemini/prompting-tips-nano-banana-pro/)
-- [Como escrever prompts para Nano Banana](https://www.fofr.ai/nano-banana-pro-guide)
+- [Referência da API do Nano Banana 3](https://evolink.ai/docs/en/api-manual/image-series/nanobanana/nanobanana-3/nanobanana-3-image-generate)
+- [Como usar o Nano Banana 3](https://evolink.ai/blog/how-to-use-nano-banana-3)
 
 <a id="contributing"></a>
 

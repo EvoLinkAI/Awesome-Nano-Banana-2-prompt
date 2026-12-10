@@ -394,7 +394,7 @@ npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-bana
 <a id="related-repositories"></a>
 ## 🔗 相关资料
 
-- [Nano Banana 2 提示词库](../README_zh-CN.md)
+- [Nano Banana 2 提示词库](../README_zh-CN.md#nano-banana-2-gallery)
 
 <a id="acknowledge"></a>
 ## 🙏 致谢

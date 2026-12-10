@@ -518,8 +518,8 @@ npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-bana
 
 ## 📚 참고 자료
 
-- [Google 프롬프트 가이드](https://blog.google/products/gemini/prompting-tips-nano-banana-pro/)
-- [Nano Banana 프롬프트 작성법](https://www.fofr.ai/nano-banana-pro-guide)
+- [Nano Banana 3 API 레퍼런스](https://evolink.ai/docs/en/api-manual/image-series/nanobanana/nanobanana-3/nanobanana-3-image-generate)
+- [Nano Banana 3 사용법](https://evolink.ai/blog/how-to-use-nano-banana-3)
 
 <a id="contributing"></a>
 

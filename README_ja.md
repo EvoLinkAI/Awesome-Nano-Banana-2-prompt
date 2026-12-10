@@ -518,8 +518,8 @@ npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-bana
 
 ## 📚 参考資料
 
-- [Google のプロンプトガイド](https://blog.google/products/gemini/prompting-tips-nano-banana-pro/)
-- [Nano Banana のプロンプトの書き方](https://www.fofr.ai/nano-banana-pro-guide)
+- [Nano Banana 3 API リファレンス](https://evolink.ai/docs/en/api-manual/image-series/nanobanana/nanobanana-3/nanobanana-3-image-generate)
+- [Nano Banana 3 の使い方](https://evolink.ai/blog/how-to-use-nano-banana-3)
 
 <a id="contributing"></a>
 

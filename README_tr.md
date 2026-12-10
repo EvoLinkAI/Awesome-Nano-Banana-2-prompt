@@ -518,8 +518,8 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 
 ## 📚 Kaynaklar
 
-- [Google’ın istem yazma rehberi](https://blog.google/products/gemini/prompting-tips-nano-banana-pro/)
-- [Nano Banana için istem yazma](https://www.fofr.ai/nano-banana-pro-guide)
+- [Nano Banana 3 API referansı](https://evolink.ai/docs/en/api-manual/image-series/nanobanana/nanobanana-3/nanobanana-3-image-generate)
+- [Nano Banana 3 nasıl kullanılır?](https://evolink.ai/blog/how-to-use-nano-banana-3)
 
 <a id="contributing"></a>
 

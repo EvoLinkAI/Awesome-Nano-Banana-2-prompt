@@ -518,8 +518,8 @@ Für die Bildgenerierung brauchst du `EVOLINK_API_KEY` oder eine Verbindung zu E
 
 ## 📚 Ressourcen
 
-- [Googles Prompt-Leitfaden](https://blog.google/products/gemini/prompting-tips-nano-banana-pro/)
-- [Prompts für Nano Banana schreiben](https://www.fofr.ai/nano-banana-pro-guide)
+- [Nano Banana 3 API-Referenz](https://evolink.ai/docs/en/api-manual/image-series/nanobanana/nanobanana-3/nanobanana-3-image-generate)
+- [Nano Banana 3 verwenden](https://evolink.ai/blog/how-to-use-nano-banana-3)
 
 <a id="contributing"></a>
 

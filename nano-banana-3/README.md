@@ -394,7 +394,7 @@ The gallery contains 457 cases, including 70 with the original model instruction
 <a id="related-repositories"></a>
 ## 🔗 Related Repositories
 
-- [Nano Banana 2 prompt collection](../README.md)
+- [Nano Banana 2 prompt collection](../README.md#nano-banana-2-gallery)
 
 <a id="acknowledge"></a>
 ## 🙏 Acknowledge

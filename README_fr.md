@@ -21,9 +21,9 @@
 
 <div align="center">
 
-<a href="assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Vidéo de la bibliothèque de cas Nano Banana 3" width="720"></a>
+<a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Vidéo de la bibliothèque de cas Nano Banana 3" width="720"></a>
 
-<sub><a href="assets/promo/nb3-overall.mp4">▶ Voir la vidéo de 30 secondes</a></sub>
+<sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-overall.mp4">▶ Voir la vidéo de 30 secondes</a></sub>
 
 </div>
 
@@ -102,7 +102,7 @@ Les images sont générées par Nano Banana 3 via EvoLink : [créez une clé API
 ### 🎭 Live2D · 2D interactive
 
 <table>
-<tr><td width="50%" valign="top"><a href="assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="Cas Live2D de la communauté (27 s)" width="100%"></a><br><sub><a href="assets/promo/nb3-live2d.mp4">▶ Cas Live2D de la communauté (27 s)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Le skill Live2D (33 s)" width="100%"></a><br><sub><a href="assets/promo/live2d-skill.mp4">▶ Le skill Live2D (33 s)</a></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="Cas Live2D de la communauté (27 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4">▶ Cas Live2D de la communauté (27 s)</a></sub></td><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Le skill Live2D (33 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4">▶ Le skill Live2D (33 s)</a></sub></td></tr>
 </table>
 
 🎭 Créez le vôtre : [installer le skill Live2D](#agent-skills)
@@ -123,7 +123,7 @@ Les images sont générées par Nano Banana 3 via EvoLink : [créez une clé API
 ### 🌐 Sites web · Défilement et interactions
 
 <table>
-<tr><td width="50%" valign="top"><a href="assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="Sites de la communauté (30 s)" width="100%"></a><br><sub><a href="assets/promo/nb3-web.mp4">▶ Sites de la communauté (30 s)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="Le skill de parallaxe (34 s)" width="100%"></a><br><sub><a href="assets/promo/parallax-skill.mp4">▶ Le skill de parallaxe (34 s)</a></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="Sites de la communauté (30 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ Sites de la communauté (30 s)</a></sub></td><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="Le skill de parallaxe (34 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ Le skill de parallaxe (34 s)</a></sub></td></tr>
 </table>
 
 <a id="web-parallax-skill"></a>
@@ -166,7 +166,7 @@ La génération d’images utilise `EVOLINK_API_KEY` ou une connexion à EvoLink
 ### 🎮 Jeux et éléments graphiques sur fond transparent
 
 <table>
-<tr><td width="50%" valign="top"><a href="assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="Jeux de la communauté (28 s)" width="100%"></a><br><sub><a href="assets/promo/nb3-game.mp4">▶ Jeux de la communauté (28 s)</a></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="Jeux de la communauté (28 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ Jeux de la communauté (28 s)</a></sub></td></tr>
 </table>
 
 <table>

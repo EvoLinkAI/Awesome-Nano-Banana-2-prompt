@@ -21,9 +21,9 @@
 
 <div align="center">
 
-<a href="assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Nano Banana 3 사례 라이브러리 영상" width="720"></a>
+<a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Nano Banana 3 사례 라이브러리 영상" width="720"></a>
 
-<sub><a href="assets/promo/nb3-overall.mp4">▶ 30초 영상 보기</a></sub>
+<sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-overall.mp4">▶ 30초 영상 보기</a></sub>
 
 </div>
 
@@ -102,7 +102,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 ### 🎭 Live2D · 인터랙티브 2D
 
 <table>
-<tr><td width="50%" valign="top"><a href="assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="커뮤니티 Live2D 사례 (27초)" width="100%"></a><br><sub><a href="assets/promo/nb3-live2d.mp4">▶ 커뮤니티 Live2D 사례 (27초)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Live2D 스킬 (33초)" width="100%"></a><br><sub><a href="assets/promo/live2d-skill.mp4">▶ Live2D 스킬 (33초)</a></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="커뮤니티 Live2D 사례 (27초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4">▶ 커뮤니티 Live2D 사례 (27초)</a></sub></td><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Live2D 스킬 (33초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4">▶ Live2D 스킬 (33초)</a></sub></td></tr>
 </table>
 
 🎭 직접 만들기: [Live2D 스킬 설치](#agent-skills)
@@ -123,7 +123,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 ### 🌐 웹사이트 · 스크롤과 상호작용
 
 <table>
-<tr><td width="50%" valign="top"><a href="assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="커뮤니티 웹사이트 사례 (30초)" width="100%"></a><br><sub><a href="assets/promo/nb3-web.mp4">▶ 커뮤니티 웹사이트 사례 (30초)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="패럴랙스 스킬 (34초)" width="100%"></a><br><sub><a href="assets/promo/parallax-skill.mp4">▶ 패럴랙스 스킬 (34초)</a></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="커뮤니티 웹사이트 사례 (30초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ 커뮤니티 웹사이트 사례 (30초)</a></sub></td><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="패럴랙스 스킬 (34초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ 패럴랙스 스킬 (34초)</a></sub></td></tr>
 </table>
 
 <a id="web-parallax-skill"></a>
@@ -166,7 +166,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 ### 🎮 게임과 투명 배경 에셋
 
 <table>
-<tr><td width="50%" valign="top"><a href="assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="커뮤니티 게임 사례 (28초)" width="100%"></a><br><sub><a href="assets/promo/nb3-game.mp4">▶ 커뮤니티 게임 사례 (28초)</a></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="커뮤니티 게임 사례 (28초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ 커뮤니티 게임 사례 (28초)</a></sub></td></tr>
 </table>
 
 <table>

@@ -21,9 +21,9 @@
 
 <div align="center">
 
-<a href="assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Nano Banana 3 kullanım örnekleri kütüphanesi videosu" width="720"></a>
+<a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-overall.mp4"><img src="assets/promo/nb3-overall.gif" alt="Nano Banana 3 kullanım örnekleri kütüphanesi videosu" width="720"></a>
 
-<sub><a href="assets/promo/nb3-overall.mp4">▶ 30 saniyelik videoyu izleyin</a></sub>
+<sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-overall.mp4">▶ 30 saniyelik videoyu izleyin</a></sub>
 
 </div>
 
@@ -102,7 +102,7 @@ Görselleri EvoLink üzerinden Nano Banana 3 üretir: [bir API anahtarı oluştu
 ### 🎭 Live2D · Etkileşimli 2D
 
 <table>
-<tr><td width="50%" valign="top"><a href="assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="Topluluktan Live2D örnekleri (27 sn)" width="100%"></a><br><sub><a href="assets/promo/nb3-live2d.mp4">▶ Topluluktan Live2D örnekleri (27 sn)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Live2D becerisi (33 sn)" width="100%"></a><br><sub><a href="assets/promo/live2d-skill.mp4">▶ Live2D becerisi (33 sn)</a></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4"><img src="assets/promo/nb3-live2d.gif" alt="Topluluktan Live2D örnekleri (27 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4">▶ Topluluktan Live2D örnekleri (27 sn)</a></sub></td><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4"><img src="assets/promo/live2d-skill.gif" alt="Live2D becerisi (33 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4">▶ Live2D becerisi (33 sn)</a></sub></td></tr>
 </table>
 
 🎭 Kendiniz yapın: [Live2D becerisini kurun](#agent-skills)
@@ -123,7 +123,7 @@ Görselleri EvoLink üzerinden Nano Banana 3 üretir: [bir API anahtarı oluştu
 ### 🌐 Web siteleri · Kaydırma ve etkileşim
 
 <table>
-<tr><td width="50%" valign="top"><a href="assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="Topluluktan web siteleri (30 sn)" width="100%"></a><br><sub><a href="assets/promo/nb3-web.mp4">▶ Topluluktan web siteleri (30 sn)</a></sub></td><td width="50%" valign="top"><a href="assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="Parallax becerisi (34 sn)" width="100%"></a><br><sub><a href="assets/promo/parallax-skill.mp4">▶ Parallax becerisi (34 sn)</a></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4"><img src="assets/promo/nb3-web.gif" alt="Topluluktan web siteleri (30 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ Topluluktan web siteleri (30 sn)</a></sub></td><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4"><img src="assets/promo/parallax-skill.gif" alt="Parallax becerisi (34 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ Parallax becerisi (34 sn)</a></sub></td></tr>
 </table>
 
 <a id="web-parallax-skill"></a>
@@ -166,7 +166,7 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 ### 🎮 Oyunlar ve saydam arka planlı görseller
 
 <table>
-<tr><td width="50%" valign="top"><a href="assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="Topluluktan oyunlar (28 sn)" width="100%"></a><br><sub><a href="assets/promo/nb3-game.mp4">▶ Topluluktan oyunlar (28 sn)</a></sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4"><img src="assets/promo/nb3-game.gif" alt="Topluluktan oyunlar (28 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ Topluluktan oyunlar (28 sn)</a></sub></td></tr>
 </table>
 
 <table>

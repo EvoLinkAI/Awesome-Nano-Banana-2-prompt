@@ -1,5 +1,7 @@
 <a id="case-94"></a>
-### 案例 94: [把一张照片拆成网页滚动视差](https://x.com/nateherk/status/2130460840231121108) ( 作者 [@nateherk](https://x.com/nateherk))
+### 案例 94: [把一张照片拆成网页滚动视差](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@nateherk](https://x.com/nateherk))
+
+[查看原帖](https://x.com/nateherk/status/2130460840231121108)
 
 [返回案例画廊](../../README_zh-CN.md#case-94)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130460739060027392/vid/avc1/640x360/fRwO6dOfcK-3q_q-.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130460739060027392/vid/avc1/640x360/fRwO6dOfcK-3q_q-.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130460739060027392/img/XGFXEC0j3XSJBqR_.jpg" alt="把一张照片拆成网页滚动视差"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130460739060027392/img/XGFXEC0j3XSJBqR_.jpg" alt="把一张照片拆成网页滚动视差"></a>

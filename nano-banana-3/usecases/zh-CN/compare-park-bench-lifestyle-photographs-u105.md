@@ -1,5 +1,7 @@
 <a id="case-26"></a>
-### 案例 26: [长椅街拍写实双模型对照](https://x.com/sulfursz/status/2130378711027618257) ( 作者 [@sulfursz](https://x.com/sulfursz))
+### 案例 26: [长椅街拍写实双模型对照](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@sulfursz](https://x.com/sulfursz))
+
+[查看原帖](https://x.com/sulfursz/status/2130378711027618257)
 
 [返回案例画廊](../../README_zh-CN.md#case-26)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCfLyHa4AAhmDj.jpg" alt="长椅街拍写实双模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfLyHa4AAhmDj.jpg" alt="长椅街拍写实双模型对照"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfcBGbwAA2eWQ.jpg" alt="长椅街拍写实双模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfcBGbwAA2eWQ.jpg" alt="长椅街拍写实双模型对照"></a>
 
 ## 原始提示词
 

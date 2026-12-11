@@ -1,5 +1,7 @@
 <a id="case-4"></a>
-### Case 4: [Split an illustration with a single Japanese instruction](https://x.com/notoro_ai/status/2130362727872987549) ( by [@notoro_ai](https://x.com/notoro_ai))
+### Case 4: [Split an illustration with a single Japanese instruction](https://evolink.ai/nano-banana-3-prompts) ( by [@notoro_ai](https://x.com/notoro_ai))
+
+[Original post](https://x.com/notoro_ai/status/2130362727872987549)
 
 [Back to Gallery](../README.md#case-4)
 
@@ -9,17 +11,17 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCRmwXaoAAxVwf.jpg" alt="Split an illustration with a single Japanese instruction">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCRmwXaoAAxVwf.jpg" alt="Split an illustration with a single Japanese instruction"></a>
 
-<img src="https://pbs.twimg.com/media/HZCRmwcbwAA3X01.jpg" alt="Split an illustration with a single Japanese instruction">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCRmwcbwAA3X01.jpg" alt="Split an illustration with a single Japanese instruction"></a>
 
-<img src="https://pbs.twimg.com/media/HZCRmwZbsAA1TO1.jpg" alt="Split an illustration with a single Japanese instruction">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCRmwZbsAA1TO1.jpg" alt="Split an illustration with a single Japanese instruction"></a>
 
-<img src="https://pbs.twimg.com/media/HZCRmwZasAAhdW_.jpg" alt="Split an illustration with a single Japanese instruction">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCRmwZasAAhdW_.jpg" alt="Split an illustration with a single Japanese instruction"></a>
 
-<img src="https://pbs.twimg.com/media/HZCRmwbacAEOpyD.jpg" alt="Split an illustration with a single Japanese instruction">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCRmwbacAEOpyD.jpg" alt="Split an illustration with a single Japanese instruction"></a>
 
-<img src="https://pbs.twimg.com/media/HZCRmwVbQAAkenb.jpg" alt="Split an illustration with a single Japanese instruction">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCRmwVbQAAkenb.jpg" alt="Split an illustration with a single Japanese instruction"></a>
 
 ## Original prompt
 

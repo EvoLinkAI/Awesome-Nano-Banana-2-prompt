@@ -1,5 +1,7 @@
 <a id="case-420"></a>
-### Case 420: [Change one price on a restaurant flyer](https://x.com/kicdcry/status/2130815003389542484) (by [@kicdcry](https://x.com/kicdcry))
+### Case 420: [Change one price on a restaurant flyer](https://evolink.ai/nano-banana-3-prompts) (by [@kicdcry](https://x.com/kicdcry))
+
+[Original post](https://x.com/kicdcry/status/2130815003389542484)
 
 [Back to Gallery](../README.md#case-420)
 
@@ -9,7 +11,7 @@ Type: Demo | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/poster-1.jpg" alt="Change one price on a restaurant flyer"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/poster-1.jpg" alt="Change one price on a restaurant flyer"></a>
 
 ## Prompt
 

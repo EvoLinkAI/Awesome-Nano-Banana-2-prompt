@@ -1,5 +1,7 @@
 <a id="case-117"></a>
-### 案例 117: [Google 研究者公开视觉感知输出与点云解码步骤](https://x.com/vgabeur/status/2130358820664918338) ( 作者 [@vgabeur](https://x.com/vgabeur))
+### 案例 117: [Google 研究者公开视觉感知输出与点云解码步骤](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@vgabeur](https://x.com/vgabeur))
+
+[查看原帖](https://x.com/vgabeur/status/2130358820664918338)
 
 [返回案例画廊](../../README_zh-CN.md#case-117)
 
@@ -11,6 +13,6 @@
 
 [播放完整视频 1](https://video-s.twimg.com/amplify_video/2130348079664779264/vid/avc1/960x720/5qQJ39lFl9IO9x_k.mp4?tag=14)
 
-<a href="https://video-s.twimg.com/amplify_video/2130348079664779264/vid/avc1/960x720/5qQJ39lFl9IO9x_k.mp4?tag=14"><img src="https://pbs.twimg.com/amplify_video_thumb/2130348079664779264/img/-VteJao-SR031XBr.jpg" alt="Google 研究者公开视觉感知输出与点云解码步骤"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130348079664779264/img/-VteJao-SR031XBr.jpg" alt="Google 研究者公开视觉感知输出与点云解码步骤"></a>
 
-<img src="https://pbs.twimg.com/media/HZCBd6tbsAAQlgO.jpg" alt="Google 研究者公开视觉感知输出与点云解码步骤">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCBd6tbsAAQlgO.jpg" alt="Google 研究者公开视觉感知输出与点云解码步骤"></a>

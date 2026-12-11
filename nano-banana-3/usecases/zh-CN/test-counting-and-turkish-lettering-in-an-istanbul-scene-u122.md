@@ -1,5 +1,7 @@
 <a id="case-162"></a>
-### 案例 162: [伊斯坦布尔场景中的计数、土耳其文字与地理常识测试](https://x.com/hakki_alkan/status/2130372124871209330) ( 作者 [@hakki_alkan](https://x.com/hakki_alkan))
+### 案例 162: [伊斯坦布尔场景中的计数、土耳其文字与地理常识测试](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@hakki_alkan](https://x.com/hakki_alkan))
+
+[查看原帖](https://x.com/hakki_alkan/status/2130372124871209330)
 
 [返回案例画廊](../../README_zh-CN.md#case-162)
 
@@ -11,8 +13,8 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130371530723057664/vid/avc1/480x852/qS2csuelL5RPe-AQ.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130371530723057664/vid/avc1/480x852/qS2csuelL5RPe-AQ.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130371530723057664/img/eHpMxNL3pzfcKK0e.jpg" alt="伊斯坦布尔场景中的计数、土耳其文字与地理常识测试"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130371530723057664/img/eHpMxNL3pzfcKK0e.jpg" alt="伊斯坦布尔场景中的计数、土耳其文字与地理常识测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCeVl2WkAAXUgD.jpg" alt="伊斯坦布尔场景中的计数、土耳其文字与地理常识测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCeVl2WkAAXUgD.jpg" alt="伊斯坦布尔场景中的计数、土耳其文字与地理常识测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCeVl2XsAA65ua.jpg" alt="伊斯坦布尔场景中的计数、土耳其文字与地理常识测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCeVl2XsAA65ua.jpg" alt="伊斯坦布尔场景中的计数、土耳其文字与地理常识测试"></a>

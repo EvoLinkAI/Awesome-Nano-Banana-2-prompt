@@ -1,5 +1,7 @@
 <a id="case-462"></a>
-### Case 462: [Put a parallax scene on DVD](https://x.com/chiu_hans/status/2130835374448824532) (by [@chiu_hans](https://x.com/chiu_hans))
+### Case 462: [Put a parallax scene on DVD](https://evolink.ai/nano-banana-3-prompts) (by [@chiu_hans](https://x.com/chiu_hans))
+
+[Original post](https://x.com/chiu_hans/status/2130835374448824532)
 
 [Back to Gallery](../README.md#case-462)
 
@@ -9,4 +11,4 @@ Type: Demo | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130835374448824532/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130835374448824532/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130835374448824532/poster-1.jpg" alt="Put a parallax scene on DVD"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130835374448824532/poster-1.jpg" alt="Put a parallax scene on DVD"></a>

@@ -1,5 +1,7 @@
 <a id="case-35"></a>
-### Case 35: [Create ornate gothic lace lettering](https://x.com/nmatares/status/2130348780839215546) ( by [@nmatares](https://x.com/nmatares))
+### Case 35: [Create ornate gothic lace lettering](https://evolink.ai/nano-banana-3-prompts) ( by [@nmatares](https://x.com/nmatares))
+
+[Original post](https://x.com/nmatares/status/2130348780839215546)
 
 [Back to Gallery](../README.md#case-35)
 
@@ -9,7 +11,7 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZATh7NaIAAsnTs.jpg" alt="Create ornate gothic lace lettering">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZATh7NaIAAsnTs.jpg" alt="Create ornate gothic lace lettering"></a>
 
 ## Original prompt
 

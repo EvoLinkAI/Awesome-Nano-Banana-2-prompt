@@ -1,5 +1,7 @@
 <a id="case-67"></a>
-### 案例 67: [连续修改照片四次，人脸还能保持吗？](https://x.com/DatBo0i_/status/2130381342525542856) ( 作者 [@DatBo0i_](https://x.com/DatBo0i_))
+### 案例 67: [连续修改照片四次，人脸还能保持吗？](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@DatBo0i_](https://x.com/DatBo0i_))
+
+[查看原帖](https://x.com/DatBo0i_/status/2130381342525542856)
 
 [返回案例画廊](../../README_zh-CN.md#case-67)
 
@@ -9,4 +11,4 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCiSEBWcAAtAdb.jpg" alt="连续修改照片四次，人脸还能保持吗？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiSEBWcAAtAdb.jpg" alt="连续修改照片四次，人脸还能保持吗？"></a>

@@ -1,5 +1,7 @@
 <a id="case-28"></a>
-### Case 28: [Compare back-seat selfies at night](https://x.com/Octoberry/status/2130376200535322638) ( by [@Octoberry](https://x.com/Octoberry))
+### Case 28: [Compare back-seat selfies at night](https://evolink.ai/nano-banana-3-prompts) ( by [@Octoberry](https://x.com/Octoberry))
+
+[Original post](https://x.com/Octoberry/status/2130376200535322638)
 
 [Back to Gallery](../README.md#case-28)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCd1a_WcAAuHYz.jpg" alt="Compare back-seat selfies at night">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCd1a_WcAAuHYz.jpg" alt="Compare back-seat selfies at night"></a>
 
-<img src="https://pbs.twimg.com/media/HZCd2yyWQAAHD6r.jpg" alt="Compare back-seat selfies at night">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCd2yyWQAAHD6r.jpg" alt="Compare back-seat selfies at night"></a>
 
 ## Original prompt
 

@@ -1,5 +1,7 @@
 <a id="case-96"></a>
-### 案例 96: [用透明素材生成滚动视差网站](https://x.com/genevieve__h/status/2130348417347948565) ( 作者 [@genevieve__h](https://x.com/genevieve__h))
+### 案例 96: [用透明素材生成滚动视差网站](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@genevieve__h](https://x.com/genevieve__h))
+
+[查看原帖](https://x.com/genevieve__h/status/2130348417347948565)
 
 [返回案例画廊](../../README_zh-CN.md#case-96)
 
@@ -11,8 +13,8 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130343944542208000/vid/avc1/638x360/tvC821404F0hTsVy.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130343944542208000/vid/avc1/638x360/tvC821404F0hTsVy.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130343944542208000/img/fHi5BR2yQ0r0XMdy.jpg" alt="用透明素材生成滚动视差网站"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130343944542208000/img/fHi5BR2yQ0r0XMdy.jpg" alt="用透明素材生成滚动视差网站"></a>
 
 [播放完整视频 2](https://video.twimg.com/amplify_video/2130352472547807232/vid/avc1/640x360/k-8wBS_eJLVxEVPP.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130352472547807232/vid/avc1/640x360/k-8wBS_eJLVxEVPP.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130352472547807232/img/94UnSJ4qZaKpiJPi.jpg" alt="用透明素材生成滚动视差网站"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130352472547807232/img/94UnSJ4qZaKpiJPi.jpg" alt="用透明素材生成滚动视差网站"></a>

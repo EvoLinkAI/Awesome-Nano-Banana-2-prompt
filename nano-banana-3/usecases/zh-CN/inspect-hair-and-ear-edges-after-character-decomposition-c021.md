@@ -1,5 +1,7 @@
 <a id="case-46"></a>
-### 案例 46: [人物拆层时最难处理的发丝和耳朵](https://x.com/88probs/status/2130384728968548373) ( 作者 [@88probs](https://x.com/88probs))
+### 案例 46: [人物拆层时最难处理的发丝和耳朵](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@88probs](https://x.com/88probs))
+
+[查看原帖](https://x.com/88probs/status/2130384728968548373)
 
 [返回案例画廊](../../README_zh-CN.md#case-46)
 
@@ -9,4 +11,4 @@
 
 类型: Limit | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCc-AMXMAAIWsb.jpg" alt="人物拆层时最难处理的发丝和耳朵">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCc-AMXMAAIWsb.jpg" alt="人物拆层时最难处理的发丝和耳朵"></a>

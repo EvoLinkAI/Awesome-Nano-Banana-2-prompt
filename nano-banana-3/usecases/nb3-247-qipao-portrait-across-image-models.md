@@ -1,5 +1,7 @@
 <a id="case-247"></a>
-### Case 247: [Qipao Portrait across Image Models](https://x.com/XuShifu100/status/2130706537761161631) (by [@XuShifu100](https://x.com/XuShifu100))
+### Case 247: [Qipao Portrait across Image Models](https://evolink.ai/nano-banana-3-prompts) (by [@XuShifu100](https://x.com/XuShifu100))
+
+[Original post](https://x.com/XuShifu100/status/2130706537761161631)
 
 [Back to Gallery](../README.md#case-247)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130706537761161631/image-1.jpg" alt="Qipao Portrait across Image Models">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130706537761161631/image-1.jpg" alt="Qipao Portrait across Image Models"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130706537761161631/image-2.jpg" alt="Qipao Portrait across Image Models">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130706537761161631/image-2.jpg" alt="Qipao Portrait across Image Models"></a>
 
 ## Prompt
 

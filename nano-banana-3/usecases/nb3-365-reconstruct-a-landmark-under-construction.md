@@ -1,5 +1,7 @@
 <a id="case-365"></a>
-### Case 365: [Reconstruct a landmark under construction](https://x.com/Preda2005/status/2130792721384431774) (by [@Preda2005](https://x.com/Preda2005))
+### Case 365: [Reconstruct a landmark under construction](https://evolink.ai/nano-banana-3-prompts) (by [@Preda2005](https://x.com/Preda2005))
+
+[Original post](https://x.com/Preda2005/status/2130792721384431774)
 
 [Back to Gallery](../README.md#case-365)
 
@@ -9,7 +11,7 @@
 
 Type: Demo | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792721384431774/image-1.jpg" alt="Reconstruct a landmark under construction">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792721384431774/image-1.jpg" alt="Reconstruct a landmark under construction"></a>
 
 ## Prompt
 

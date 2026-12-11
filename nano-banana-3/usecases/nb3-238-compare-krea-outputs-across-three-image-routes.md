@@ -1,5 +1,7 @@
 <a id="case-238"></a>
-### Case 238: [Compare Krea outputs across three image routes](https://x.com/WolfRiccardo/status/2130704485890814209) (by [@WolfRiccardo](https://x.com/WolfRiccardo))
+### Case 238: [Compare Krea outputs across three image routes](https://evolink.ai/nano-banana-3-prompts) (by [@WolfRiccardo](https://x.com/WolfRiccardo))
+
+[Original post](https://x.com/WolfRiccardo/status/2130704485890814209)
 
 [Back to Gallery](../README.md#case-238)
 
@@ -7,8 +9,8 @@
 
 Type: Evaluation | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130704485890814209/image-1.jpg" alt="Compare Krea outputs across three image routes">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130704485890814209/image-1.jpg" alt="Compare Krea outputs across three image routes"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130704485890814209/image-2.jpg" alt="Compare Krea outputs across three image routes">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130704485890814209/image-2.jpg" alt="Compare Krea outputs across three image routes"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130704485890814209/image-3.jpg" alt="Compare Krea outputs across three image routes">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130704485890814209/image-3.jpg" alt="Compare Krea outputs across three image routes"></a>

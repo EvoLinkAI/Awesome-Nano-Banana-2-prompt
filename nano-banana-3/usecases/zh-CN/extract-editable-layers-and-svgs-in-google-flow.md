@@ -1,5 +1,7 @@
 <a id="case-187"></a>
-### 案例 187: [Google Flow：拆图层并提取可编辑的 SVG](https://x.com/FlowbyGoogle/status/2130435097681883138) (作者 [@FlowbyGoogle](https://x.com/FlowbyGoogle))
+### 案例 187: [Google Flow：拆图层并提取可编辑的 SVG](https://evolink.ai/nano-banana-3-prompts) (作者 [@FlowbyGoogle](https://x.com/FlowbyGoogle))
+
+[查看原帖](https://x.com/FlowbyGoogle/status/2130435097681883138)
 
 [返回案例画廊](../../README_zh-CN.md#case-187)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130434592641626112/vid/avc1/1080x1350/f9RtvOr76Q-76Bz1.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130434592641626112/vid/avc1/1080x1350/f9RtvOr76Q-76Bz1.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130434592641626112/img/Zy8ImOyOgWvNizPr.jpg" alt="Google Flow：拆图层并提取可编辑的 SVG"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130434592641626112/img/Zy8ImOyOgWvNizPr.jpg" alt="Google Flow：拆图层并提取可编辑的 SVG"></a>

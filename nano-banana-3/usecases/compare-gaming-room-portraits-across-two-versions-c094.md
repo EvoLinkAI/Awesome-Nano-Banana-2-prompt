@@ -1,5 +1,7 @@
 <a id="case-16"></a>
-### Case 16: [Compare gaming-room portraits across two versions](https://x.com/Just_sharon7/status/2130379048442593657) ( by [@Just_sharon7](https://x.com/Just_sharon7))
+### Case 16: [Compare gaming-room portraits across two versions](https://evolink.ai/nano-banana-3-prompts) ( by [@Just_sharon7](https://x.com/Just_sharon7))
+
+[Original post](https://x.com/Just_sharon7/status/2130379048442593657)
 
 [Back to Gallery](../README.md#case-16)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCgUyeWAAASXo6.jpg" alt="Compare gaming-room portraits across two versions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgUyeWAAASXo6.jpg" alt="Compare gaming-room portraits across two versions"></a>
 
-<img src="https://pbs.twimg.com/media/HZCgWEWWQAA0ZsA.jpg" alt="Compare gaming-room portraits across two versions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgWEWWQAA0ZsA.jpg" alt="Compare gaming-room portraits across two versions"></a>
 
 ## Original prompt
 

@@ -1,5 +1,7 @@
 <a id="case-233"></a>
-### Case 233: [Compare five practical image workflows](https://x.com/figmaweave/status/2130703343454769584) (by [@figmaweave](https://x.com/figmaweave))
+### Case 233: [Compare five practical image workflows](https://evolink.ai/nano-banana-3-prompts) (by [@figmaweave](https://x.com/figmaweave))
+
+[Original post](https://x.com/figmaweave/status/2130703343454769584)
 
 [Back to Gallery](../README.md#case-233)
 
@@ -9,4 +11,4 @@ Type: Evaluation | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130703343454769584/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130703343454769584/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130703343454769584/poster-1.jpg" alt="Compare five practical image workflows"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130703343454769584/poster-1.jpg" alt="Compare five practical image workflows"></a>

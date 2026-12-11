@@ -1,5 +1,7 @@
 <a id="case-123"></a>
-### Case 123: [Turn an ancient debate into a five-panel comic](https://x.com/joshwoodward/status/2130411009047490569) ( by [@joshwoodward](https://x.com/joshwoodward))
+### Case 123: [Turn an ancient debate into a five-panel comic](https://evolink.ai/nano-banana-3-prompts) ( by [@joshwoodward](https://x.com/joshwoodward))
+
+[Original post](https://x.com/joshwoodward/status/2130411009047490569)
 
 [Back to Gallery](../README.md#case-123)
 
@@ -9,4 +11,4 @@
 
 Type: Integration | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZC9P55bcAEHFqQ.jpg" alt="Turn an ancient debate into a five-panel comic">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZC9P55bcAEHFqQ.jpg" alt="Turn an ancient debate into a five-panel comic"></a>

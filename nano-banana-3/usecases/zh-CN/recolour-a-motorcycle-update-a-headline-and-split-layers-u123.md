@@ -1,5 +1,7 @@
 <a id="case-80"></a>
-### 案例 80: [摩托海报的局部换色、保留字体与拆透明图层](https://x.com/direkturcrypto/status/2130371686025638301) ( 作者 [@direkturcrypto](https://x.com/direkturcrypto))
+### 案例 80: [摩托海报的局部换色、保留字体与拆透明图层](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@direkturcrypto](https://x.com/direkturcrypto))
+
+[查看原帖](https://x.com/direkturcrypto/status/2130371686025638301)
 
 [返回案例画廊](../../README_zh-CN.md#case-80)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130371657122635776/vid/avc1/480x600/69WNJ_tXNFuFkNB2.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130371657122635776/vid/avc1/480x600/69WNJ_tXNFuFkNB2.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130371657122635776/img/P5eeJ0Nv7Dqdyvr8.jpg" alt="摩托海报的局部换色、保留字体与拆透明图层"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130371657122635776/img/P5eeJ0Nv7Dqdyvr8.jpg" alt="摩托海报的局部换色、保留字体与拆透明图层"></a>

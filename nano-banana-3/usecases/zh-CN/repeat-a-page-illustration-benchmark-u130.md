@@ -1,5 +1,7 @@
 <a id="case-163"></a>
-### 案例 163: [沿用以往同一页面的图片基准题](https://x.com/daromeon/status/2130369663637029190) ( 作者 [@daromeon](https://x.com/daromeon))
+### 案例 163: [沿用以往同一页面的图片基准题](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@daromeon](https://x.com/daromeon))
+
+[查看原帖](https://x.com/daromeon/status/2130369663637029190)
 
 [返回案例画廊](../../README_zh-CN.md#case-163)
 
@@ -9,6 +11,6 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCXWP3bwAAJueI.jpg" alt="沿用以往同一页面的图片基准题">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCXWP3bwAAJueI.jpg" alt="沿用以往同一页面的图片基准题"></a>
 
-<img src="https://pbs.twimg.com/media/HZCXe1PasAAawia.jpg" alt="沿用以往同一页面的图片基准题">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCXe1PasAAawia.jpg" alt="沿用以往同一页面的图片基准题"></a>

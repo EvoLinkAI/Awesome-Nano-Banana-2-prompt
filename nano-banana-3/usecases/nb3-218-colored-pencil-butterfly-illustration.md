@@ -1,5 +1,7 @@
 <a id="case-218"></a>
-### Case 218: [Colored-Pencil Butterfly Illustration](https://x.com/boss_leo_liu/status/2130699717059449209) (by [@boss_leo_liu](https://x.com/boss_leo_liu))
+### Case 218: [Colored-Pencil Butterfly Illustration](https://evolink.ai/nano-banana-3-prompts) (by [@boss_leo_liu](https://x.com/boss_leo_liu))
+
+[Original post](https://x.com/boss_leo_liu/status/2130699717059449209)
 
 [Back to Gallery](../README.md#case-218)
 
@@ -9,9 +11,9 @@
 
 Type: Demo | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-1.jpg" alt="Colored-Pencil Butterfly Illustration">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-1.jpg" alt="Colored-Pencil Butterfly Illustration"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-2.jpg" alt="Colored-Pencil Butterfly Illustration">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-2.jpg" alt="Colored-Pencil Butterfly Illustration"></a>
 
 ## Prompt
 

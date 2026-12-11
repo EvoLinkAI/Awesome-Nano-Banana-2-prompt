@@ -1,5 +1,7 @@
 <a id="case-290"></a>
-### Case 290: [Live2D-style animation with petal physics](https://x.com/jorgecif/status/2130754775117619673) (by [@jorgecif](https://x.com/jorgecif))
+### Case 290: [Live2D-style animation with petal physics](https://evolink.ai/nano-banana-3-prompts) (by [@jorgecif](https://x.com/jorgecif))
+
+[Original post](https://x.com/jorgecif/status/2130754775117619673)
 
 [Back to Gallery](../README.md#case-290)
 
@@ -7,4 +9,4 @@
 
 Type: Integration | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="Live2D-style animation with petal physics">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130754775117619673/image-1.jpg" alt="Live2D-style animation with petal physics"></a>

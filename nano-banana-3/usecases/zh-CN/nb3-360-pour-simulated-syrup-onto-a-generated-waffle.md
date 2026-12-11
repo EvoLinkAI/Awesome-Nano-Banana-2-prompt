@@ -1,5 +1,7 @@
 <a id="case-360"></a>
-### 案例 360: [在生成的华夫饼图上模拟倒糖浆](https://x.com/gcduncombe/status/2130791560921190458) (作者 [@gcduncombe](https://x.com/gcduncombe))
+### 案例 360: [在生成的华夫饼图上模拟倒糖浆](https://evolink.ai/nano-banana-3-prompts) (作者 [@gcduncombe](https://x.com/gcduncombe))
+
+[查看原帖](https://x.com/gcduncombe/status/2130791560921190458)
 
 [返回案例画廊](../../README_zh-CN.md#case-360)
 
@@ -9,4 +11,4 @@
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130791560921190458/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130791560921190458/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130791560921190458/poster-1.jpg" alt="在生成的华夫饼图上模拟倒糖浆"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130791560921190458/poster-1.jpg" alt="在生成的华夫饼图上模拟倒糖浆"></a>

@@ -1,5 +1,7 @@
 <a id="case-418"></a>
-### Case 418: [Parallax Video from a Static Image](https://x.com/maobao_ai/status/2130814761554288987) (by [@maobao_ai](https://x.com/maobao_ai))
+### Case 418: [Parallax Video from a Static Image](https://evolink.ai/nano-banana-3-prompts) (by [@maobao_ai](https://x.com/maobao_ai))
+
+[Original post](https://x.com/maobao_ai/status/2130814761554288987)
 
 [Back to Gallery](../README.md#case-418)
 
@@ -11,4 +13,4 @@ Type: Integration | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814761554288987/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814761554288987/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814761554288987/poster-1.jpg" alt="Parallax Video from a Static Image"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814761554288987/poster-1.jpg" alt="Parallax Video from a Static Image"></a>

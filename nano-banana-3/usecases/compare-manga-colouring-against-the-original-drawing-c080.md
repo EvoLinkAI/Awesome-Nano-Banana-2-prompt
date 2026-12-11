@@ -1,5 +1,7 @@
 <a id="case-142"></a>
-### Case 142: [Compare manga colouring against the original drawing](https://x.com/amjustadam/status/2130352934609437093) ( by [@amjustadam](https://x.com/amjustadam))
+### Case 142: [Compare manga colouring against the original drawing](https://evolink.ai/nano-banana-3-prompts) ( by [@amjustadam](https://x.com/amjustadam))
+
+[Original post](https://x.com/amjustadam/status/2130352934609437093)
 
 [Back to Gallery](../README.md#case-142)
 
@@ -9,10 +11,10 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCItCSXcAApnnd.jpg" alt="Compare manga colouring against the original drawing">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCItCSXcAApnnd.jpg" alt="Compare manga colouring against the original drawing"></a>
 
-<img src="https://pbs.twimg.com/media/HZCIta5WcAEdVfM.jpg" alt="Compare manga colouring against the original drawing">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCIta5WcAEdVfM.jpg" alt="Compare manga colouring against the original drawing"></a>
 
-<img src="https://pbs.twimg.com/media/HZCItoZWoAA5R6l.jpg" alt="Compare manga colouring against the original drawing">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCItoZWoAA5R6l.jpg" alt="Compare manga colouring against the original drawing"></a>
 
-<img src="https://pbs.twimg.com/media/HZCIt2QWwAAExcP.jpg" alt="Compare manga colouring against the original drawing">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCIt2QWwAAExcP.jpg" alt="Compare manga colouring against the original drawing"></a>

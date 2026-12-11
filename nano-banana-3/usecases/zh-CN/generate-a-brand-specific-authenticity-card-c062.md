@@ -1,5 +1,7 @@
 <a id="case-5"></a>
-### 案例 5: [换一个品牌名生成对应的样机图](https://x.com/AmirMushich/status/2130392121224081425) ( 作者 [@AmirMushich](https://x.com/AmirMushich))
+### 案例 5: [换一个品牌名生成对应的样机图](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@AmirMushich](https://x.com/AmirMushich))
+
+[查看原帖](https://x.com/AmirMushich/status/2130392121224081425)
 
 [返回案例画廊](../../README_zh-CN.md#case-5)
 
@@ -9,25 +11,25 @@
 
 类型: Demo | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
-<img src="https://pbs.twimg.com/media/HZCnJWNWUAAl2LO.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCnJWNWUAAl2LO.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
-<img src="https://pbs.twimg.com/media/HZCnZ0LXIAAU8qw.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCnZ0LXIAAU8qw.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
-<img src="https://pbs.twimg.com/media/HZCoL8UXkAAxFrC.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCoL8UXkAAxFrC.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
-<img src="https://pbs.twimg.com/media/HZCogBrXwAAqPgf.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCogBrXwAAqPgf.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
-<img src="https://pbs.twimg.com/media/HZCo_W_WEAAIPkt.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCo_W_WEAAIPkt.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
-<img src="https://pbs.twimg.com/media/HZCplA7WoAAkRQ7.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCplA7WoAAkRQ7.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
-<img src="https://pbs.twimg.com/media/HZCpo2cXQAAMNvz.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCpo2cXQAAMNvz.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
-<img src="https://pbs.twimg.com/media/HZCpr_IWAAA7-5s.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCpr_IWAAA7-5s.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
-<img src="https://pbs.twimg.com/media/HZCrQobXwAA2osd.jpg" alt="换一个品牌名生成对应的样机图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCrQobXwAA2osd.jpg" alt="换一个品牌名生成对应的样机图"></a>
 
 ## 原始提示词
 

@@ -1,5 +1,7 @@
 <a id="case-14"></a>
-### Case 14: [Compare two models across nine visual scenarios](https://x.com/ZondarkAI/status/2130381504899666001) ( by [@ZondarkAI](https://x.com/ZondarkAI))
+### Case 14: [Compare two models across nine visual scenarios](https://evolink.ai/nano-banana-3-prompts) ( by [@ZondarkAI](https://x.com/ZondarkAI))
+
+[Original post](https://x.com/ZondarkAI/status/2130381504899666001)
 
 [Back to Gallery](../README.md#case-14)
 
@@ -9,23 +11,23 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="Compare two models across nine visual scenarios">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="Compare two models across nine visual scenarios"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfQ_NbcAEi4Dw.jpg" alt="Compare two models across nine visual scenarios">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfQ_NbcAEi4Dw.jpg" alt="Compare two models across nine visual scenarios"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfWBYaoAEjD3v.jpg" alt="Compare two models across nine visual scenarios">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfWBYaoAEjD3v.jpg" alt="Compare two models across nine visual scenarios"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfeYnacAAxwO8.jpg" alt="Compare two models across nine visual scenarios">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfeYnacAAxwO8.jpg" alt="Compare two models across nine visual scenarios"></a>
 
-<img src="https://pbs.twimg.com/media/HZCh60absAEK90c.jpg" alt="Compare two models across nine visual scenarios">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCh60absAEK90c.jpg" alt="Compare two models across nine visual scenarios"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiAtSbMAA-BKa.jpg" alt="Compare two models across nine visual scenarios">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiAtSbMAA-BKa.jpg" alt="Compare two models across nine visual scenarios"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiDCbakAAXJMl.jpg" alt="Compare two models across nine visual scenarios">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiDCbakAAXJMl.jpg" alt="Compare two models across nine visual scenarios"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiE73bAAAUrxW.jpg" alt="Compare two models across nine visual scenarios">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiE73bAAAUrxW.jpg" alt="Compare two models across nine visual scenarios"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiGbNaEAEcO_B.jpg" alt="Compare two models across nine visual scenarios">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiGbNaEAEcO_B.jpg" alt="Compare two models across nine visual scenarios"></a>
 
 ## Original prompt
 

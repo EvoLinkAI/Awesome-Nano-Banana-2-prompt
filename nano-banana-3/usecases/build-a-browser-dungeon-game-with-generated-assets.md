@@ -1,5 +1,7 @@
 <a id="case-182"></a>
-### Case 182: [Build a browser dungeon game with generated assets](https://x.com/akokoi1/status/2130520010221355298) (by [@akokoi1](https://x.com/akokoi1))
+### Case 182: [Build a browser dungeon game with generated assets](https://evolink.ai/nano-banana-3-prompts) (by [@akokoi1](https://x.com/akokoi1))
+
+[Original post](https://x.com/akokoi1/status/2130520010221355298)
 
 [Back to Gallery](../README.md#case-182)
 
@@ -11,7 +13,7 @@ Type: Integration | Date: 2026-12-09
 
 [Watch full video 1](https://video.twimg.com/amplify_video/2130514362028998656/vid/avc1/1644x1080/8saeBMrTUkCCGILq.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130514362028998656/vid/avc1/1644x1080/8saeBMrTUkCCGILq.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130514362028998656/img/afMIvEgVt4YpEfty.jpg" alt="Build a browser dungeon game with generated assets"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130514362028998656/img/afMIvEgVt4YpEfty.jpg" alt="Build a browser dungeon game with generated assets"></a>
 
 ## Original prompt
 

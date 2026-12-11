@@ -1,5 +1,7 @@
 <a id="case-105"></a>
-### Case 105: [Build the Cyber Steel game prototype](https://x.com/LyalinDotCom/status/2130384421673123843) ( by [@LyalinDotCom](https://x.com/LyalinDotCom))
+### Case 105: [Build the Cyber Steel game prototype](https://evolink.ai/nano-banana-3-prompts) ( by [@LyalinDotCom](https://x.com/LyalinDotCom))
+
+[Original post](https://x.com/LyalinDotCom/status/2130384421673123843)
 
 [Back to Gallery](../README.md#case-105)
 
@@ -9,8 +11,8 @@
 
 Type: Integration | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZClCduWkAAdJNG.jpg" alt="Build the Cyber Steel game prototype">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZClCduWkAAdJNG.jpg" alt="Build the Cyber Steel game prototype"></a>
 
-<img src="https://pbs.twimg.com/media/HZClCddXkAI82_I.jpg" alt="Build the Cyber Steel game prototype">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZClCddXkAI82_I.jpg" alt="Build the Cyber Steel game prototype"></a>
 
-<img src="https://pbs.twimg.com/media/HZClCddWUAAoGhw.jpg" alt="Build the Cyber Steel game prototype">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZClCddWUAAoGhw.jpg" alt="Build the Cyber Steel game prototype"></a>

@@ -1,5 +1,7 @@
 <a id="case-451"></a>
-### 案例 451: [把骑马山景转为参考插画风格](https://x.com/ttywisp/status/2130831898741965087) (作者 [@ttywisp](https://x.com/ttywisp))
+### 案例 451: [把骑马山景转为参考插画风格](https://evolink.ai/nano-banana-3-prompts) (作者 [@ttywisp](https://x.com/ttywisp))
+
+[查看原帖](https://x.com/ttywisp/status/2130831898741965087)
 
 [返回案例画廊](../../README_zh-CN.md#case-451)
 
@@ -7,7 +9,7 @@
 
 类型: Demo | 日期: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831898741965087/image-1.png" alt="把骑马山景转为参考插画风格">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831898741965087/image-1.png" alt="把骑马山景转为参考插画风格"></a>
 
 ## 提示词
 

@@ -1,5 +1,7 @@
 <a id="case-149"></a>
-### 案例 149: [霓虹香蕉像素画：相同提示词的两种输出](https://x.com/blueemi99/status/2130383465271177640) ( 作者 [@blueemi99](https://x.com/blueemi99))
+### 案例 149: [霓虹香蕉像素画：相同提示词的两种输出](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@blueemi99](https://x.com/blueemi99))
+
+[查看原帖](https://x.com/blueemi99/status/2130383465271177640)
 
 [返回案例画廊](../../README_zh-CN.md#case-149)
 
@@ -9,6 +11,6 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCkdcAWgAA6anT.jpg" alt="霓虹香蕉像素画：相同提示词的两种输出">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCkdcAWgAA6anT.jpg" alt="霓虹香蕉像素画：相同提示词的两种输出"></a>
 
-<img src="https://pbs.twimg.com/media/HZCkdbyWEAEidBv.jpg" alt="霓虹香蕉像素画：相同提示词的两种输出">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCkdbyWEAEidBv.jpg" alt="霓虹香蕉像素画：相同提示词的两种输出"></a>

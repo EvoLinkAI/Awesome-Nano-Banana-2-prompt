@@ -1,5 +1,7 @@
 <a id="case-9"></a>
-### 案例 9: [把指定链接的二维码放进地铁广告图](https://x.com/fofrAI/status/2130366047903740068) ( 作者 [@fofrAI](https://x.com/fofrAI))
+### 案例 9: [把指定链接的二维码放进地铁广告图](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@fofrAI](https://x.com/fofrAI))
+
+[查看原帖](https://x.com/fofrAI/status/2130366047903740068)
 
 [返回案例画廊](../../README_zh-CN.md#case-9)
 
@@ -9,7 +11,7 @@
 
 类型: Demo | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCTWVpWIAAn54w.jpg" alt="把指定链接的二维码放进地铁广告图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCTWVpWIAAn54w.jpg" alt="把指定链接的二维码放进地铁广告图"></a>
 
 ## 原始提示词
 

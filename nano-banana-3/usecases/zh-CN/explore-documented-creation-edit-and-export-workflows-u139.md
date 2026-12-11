@@ -1,5 +1,7 @@
 <a id="case-82"></a>
-### 案例 82: [官方文档功能配合视频示例的速览，录屏有部分指令](https://x.com/crlaze/status/2130365831267979384) ( 作者 [@crlaze](https://x.com/crlaze))
+### 案例 82: [官方文档功能配合视频示例的速览，录屏有部分指令](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@crlaze](https://x.com/crlaze))
+
+[查看原帖](https://x.com/crlaze/status/2130365831267979384)
 
 [返回案例画廊](../../README_zh-CN.md#case-82)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130363960197066752/vid/avc1/480x600/6jWHpO9--heQh7c4.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130363960197066752/vid/avc1/480x600/6jWHpO9--heQh7c4.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130363960197066752/img/NZLK9RpBiDcqEjIa.jpg" alt="官方文档功能配合视频示例的速览，录屏有部分指令"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130363960197066752/img/NZLK9RpBiDcqEjIa.jpg" alt="官方文档功能配合视频示例的速览，录屏有部分指令"></a>

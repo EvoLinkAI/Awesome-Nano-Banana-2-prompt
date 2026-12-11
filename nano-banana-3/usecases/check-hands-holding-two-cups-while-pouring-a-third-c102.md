@@ -1,5 +1,7 @@
 <a id="case-21"></a>
-### Case 21: [Check hands holding two cups while pouring a third](https://x.com/ozansihay/status/2130335900798222386) ( by [@ozansihay](https://x.com/ozansihay))
+### Case 21: [Check hands holding two cups while pouring a third](https://evolink.ai/nano-banana-3-prompts) ( by [@ozansihay](https://x.com/ozansihay))
+
+[Original post](https://x.com/ozansihay/status/2130335900798222386)
 
 [Back to Gallery](../README.md#case-21)
 
@@ -9,11 +11,11 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg" alt="Check hands holding two cups while pouring a third">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg" alt="Check hands holding two cups while pouring a third"></a>
 
-<img src="https://pbs.twimg.com/media/HZB5LSlWwAAqOW5.jpg" alt="Check hands holding two cups while pouring a third">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB5LSlWwAAqOW5.jpg" alt="Check hands holding two cups while pouring a third"></a>
 
-<img src="https://pbs.twimg.com/media/HZB5MmRWQAA0So6.jpg" alt="Check hands holding two cups while pouring a third">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB5MmRWQAA0So6.jpg" alt="Check hands holding two cups while pouring a third"></a>
 
 ## Original prompt
 

@@ -1,5 +1,7 @@
 <a id="case-19"></a>
-### 案例 19: [七杯土耳其咖啡的计数与位置测试](https://x.com/ozansihay/status/2130340076517261519) ( 作者 [@ozansihay](https://x.com/ozansihay))
+### 案例 19: [七杯土耳其咖啡的计数与位置测试](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@ozansihay](https://x.com/ozansihay))
+
+[查看原帖](https://x.com/ozansihay/status/2130340076517261519)
 
 [返回案例画廊](../../README_zh-CN.md#case-19)
 
@@ -9,13 +11,13 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="七杯土耳其咖啡的计数与位置测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="七杯土耳其咖啡的计数与位置测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZB84i0WIAAI7UW.jpg" alt="七杯土耳其咖啡的计数与位置测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB84i0WIAAI7UW.jpg" alt="七杯土耳其咖啡的计数与位置测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZB86v5XQAAUhDb.jpg" alt="七杯土耳其咖啡的计数与位置测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB86v5XQAAUhDb.jpg" alt="七杯土耳其咖啡的计数与位置测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZB88OCXgAE8k-s.jpg" alt="七杯土耳其咖啡的计数与位置测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB88OCXgAE8k-s.jpg" alt="七杯土耳其咖啡的计数与位置测试"></a>
 
 ## 原始提示词
 

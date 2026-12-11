@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-兩個 Agent Skill，用 Nano Banana 3 直接做出成品。把指令貼進 Claude Code、Codex、Cursor 或其他程式開發 Agent，再告訴它要做什麼。
+三個 Agent Skill，用 Nano Banana 3 直接做出成品。把指令貼進 Claude Code、Codex、Cursor 或其他程式開發 Agent，再告訴它要做什麼。
 
 **🌐 視差網站**：給一段需求或一張圖，做出會隨捲動變化的 4K 2.5D 視差網站。
 
@@ -43,6 +43,18 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+```
+
+**🎞️ 2.5D 動態海報**：一張圖拆成透明圖層，做成 2.5D 視差影片，並附上圖層素材；給了產品或文案，還會做一支文字藏在主體後面的 3D 文字海報。
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+```
+
+一條指令裝全部：
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
 ```
 
 接著這樣說，例如：`用 nano-banana-parallax 幫一間山中茶館做一個視差網站`，或 `用 nano-banana-live2d 把這張角色圖做成 Live2D 風格形象`。

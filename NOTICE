@@ -8,3 +8,9 @@ skills/nano-banana-parallax
   (commit 482f4ef), Copyright 2026 Google LLC, licensed under the Apache
   License, Version 2.0. The per-skill NOTICE file lists every change.
   Not an official Google product; not affiliated with or endorsed by Google.
+
+skills/nano-banana-25d-poster
+  scripts/render_parallax.py is adapted from https://github.com/maobao-ai/banana3-25d-parallax
+  and scripts/build_poster.py from https://github.com/maobao-ai/banana3-3d-poster,
+  both MIT License, Copyright (c) 2026 maobao-ai. The skill's own LICENSE and NOTICE
+  files keep that license and list the changes.

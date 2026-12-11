@@ -8,8 +8,11 @@ You are an AI agent. Follow these steps to install a skill from this repository.
 |-------|-------------------------------|
 | `nano-banana-parallax` | a parallax website, scroll-driven 2.5D microsite, scrollytelling page, or layered visual story |
 | `nano-banana-live2d` | a Live2D-style model, an animated version of a character illustration, a VTuber-style web avatar, or a moving character from a one-line idea |
+| `nano-banana-25d-poster` | a 2.5D poster, a parallax video from one image, "split this image into layers and animate it", or a 3D text poster with the headline behind the subject |
 
-The steps below use `nano-banana-parallax`; for the Live2D skill, replace it with `nano-banana-live2d` everywhere.
+The steps below use `nano-banana-parallax`; for another skill, replace the name everywhere. For `nano-banana-25d-poster`, replace Step 3 with checking that `uv` and `ffmpeg` are installed (its Python scripts fetch their own dependencies through `uv run`; the text poster also needs Node 18+).
+
+To install every skill at once: `npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y`
 
 ## Step 2: Install
 

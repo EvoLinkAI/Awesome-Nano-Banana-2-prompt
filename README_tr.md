@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Nano Banana 3 ile bitmiş iş çıkaran iki ajan becerisi. Bir komutu Claude Code, Codex, Cursor veya başka bir kodlama ajanına yapıştırın, ardından ne yapmak istediğinizi söyleyin.
+Nano Banana 3 ile bitmiş iş çıkaran üç ajan becerisi. Bir komutu Claude Code, Codex, Cursor veya başka bir kodlama ajanına yapıştırın, ardından ne yapmak istediğinizi söyleyin.
 
 **🌐 Parallax web sitesi**: bir brief veya tek bir görselden, kaydırdıkça hareket eden 4K 2.5D parallax web sitesi.
 
@@ -43,6 +43,18 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+```
+
+**🎞️ 2.5D hareketli poster**: tek bir görsel şeffaf katmanlara ayrılır ve 2.5D paralaks videoya dönüşür; katmanlar da verilir. Ürün veya slogan verirseniz, yazının öznenin arkasından geçtiği bir 3D metin posteri de hazırlar.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+```
+
+Hepsini tek komutla:
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
 ```
 
 Sonra örneğin şöyle isteyin: `nano-banana-parallax ile dağdaki bir çay evi için parallax web sitesi yap` veya `nano-banana-live2d ile bu karakter görselini Live2D tarzı bir avatara dönüştür`.

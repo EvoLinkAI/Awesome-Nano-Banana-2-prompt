@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Nano Banana 3 で完成品まで作る 2 つのエージェントスキルです。コマンドを Claude Code、Codex、Cursor などのコーディングエージェントに貼り付けて、作りたいものを伝えてください。
+Nano Banana 3 で完成品まで作る 3 つのエージェントスキルです。コマンドを Claude Code、Codex、Cursor などのコーディングエージェントに貼り付けて、作りたいものを伝えてください。
 
 **🌐 パララックスサイト**：指示文か画像 1 枚から、スクロールで動く 4K の 2.5D パララックスサイトを作ります。
 
@@ -43,6 +43,18 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+```
+
+**🎞️ 2.5D モーションポスター**：画像 1 枚を透明レイヤーに分け、2.5D パララックス動画とレイヤー素材を作ります。商品やコピーを渡すと、被写体の後ろに文字が回り込む 3D テキストポスターも作ります。
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+```
+
+すべてを 1 コマンドで：
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
 ```
 
 たとえば次のように頼みます：`nano-banana-parallax で山の茶屋のパララックスサイトを作って`、`nano-banana-live2d でこのキャラクター画像を Live2D 風アバターにして`。

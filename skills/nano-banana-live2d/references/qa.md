@@ -54,12 +54,12 @@ All taken from the test runs; see [evals.md](evals.md).
 | `R2b-tilt.jpg` | ±12 degree tilt: long hair and tails hang naturally instead of rotating like a board |
 | `R3-gaze.jpg` | 9 gaze directions: irises stay inside the eye, lashes stay over the iris, no flat cut edges |
 | `R4-eyes-mouth.jpg` | Half and fully closed eyes without ghosting; open mouth at 0.5 / 1.0 is clean; blush sits on the cheeks |
-| `R4b-expressions.jpg` | All 7 expressions read correctly; "sleepy" has no ghosting |
+| `R4b-expressions.jpg` | All 8 expressions read correctly; "sleepy" has no ghosting |
 | `R5-layers-exploded*.png`, `R5-wireframe.png` | Breakdown is readable and labels do not overlap |
 | `R6-languages.jpg` | Chinese, English and Japanese UI with no empty strings (`emptyStrings_*` in `qa.json` are 0) |
 | `R7-mobile-ja.png` | Portrait bust-up framing; buttons do not cover the face |
 | `qa.json` | `errors` empty, `fpsDesktop` ≥ 55 |
-| `demo-1080p.mp4` + `demo-steps.json` | About 30 s: follow, click, expressions, talk, languages, breakdown, wireframe, green screen; `demo-steps.json` lists the start second of each segment for editing |
+| `demo-1080p.mp4` + `demo-steps.json` | Rig viewer: about 90 s with a visible cursor: follow, click, expressions, motions, slider pins, wind, part toggles, mesh and breakdown, backgrounds, languages (`--video-lang zh/en/ja`, default ja). Classic UI: about 30 s. `demo-steps.json` lists the start second of each segment for editing |
 
 ## Output files
 

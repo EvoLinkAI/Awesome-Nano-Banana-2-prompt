@@ -16,7 +16,7 @@ import sharp from 'sharp';
 const { values: v } = parseArgs({
   options: {
     html: { type: 'string' }, out: { type: 'string' }, video: { type: 'boolean' },
-    'video-seconds': { type: 'string' }, 'video-only': { type: 'boolean' },
+    'video-seconds': { type: 'string' }, 'video-only': { type: 'boolean' }, 'video-lang': { type: 'string' },
   },
 });
 if (!v.html || !v.out) { console.log('usage: qa_capture.mjs --html <index.html> --out <dir> [--video] [--video-only]'); process.exit(1); }
@@ -108,7 +108,7 @@ async function stills(browser) {
   }
   await grid(states.map((x) => x.f), states.map((x) => x.l), 3, path.join(OUT, 'R4-eyes-mouth.jpg'));
   const exprs = [];
-  for (const e of ['normal', 'smile', 'wink', 'surprised', 'sleepy', 'angry', 'shy']) {
+  for (const e of ['normal', 'smile', 'tsun', 'shy', 'wink', 'surprised', 'sleepy', 'angry']) {
     const f = path.join(D, `expr_${e}.png`);
     await page.evaluate((ex) => { window.live2d.setAuto({ blink: false, breath: false }); window.live2d.setMode('follow'); window.live2d.state.pointer = null; window.live2d.setExpression(ex); window.live2d.frozen = false; }, e);
     await page.evaluate(() => { window.live2d.state.t = 0; window.live2d.settle(1.5); window.live2d.frozen = true; });
@@ -167,6 +167,100 @@ async function stills(browser) {
   return report;
 }
 
+// Rig-viewer UI (assets/viewer): a scripted tour with a visible cursor, ~50 s
+const CURSOR = `addEventListener('DOMContentLoaded', () => {
+  const c = document.createElement('div');
+  c.style.cssText = 'position:fixed;left:0;top:0;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:rgba(90,140,255,.38);border:2px solid rgba(160,190,255,.9);pointer-events:none;z-index:99999;transition:transform .12s, background .12s';
+  document.body.appendChild(c);
+  addEventListener('pointermove', (e) => { c.style.left = e.clientX + 'px'; c.style.top = e.clientY + 'px'; }, true);
+  addEventListener('pointerdown', () => { c.style.transform = 'scale(.7)'; c.style.background = 'rgba(255,125,157,.5)'; }, true);
+  addEventListener('pointerup', () => { c.style.transform = ''; c.style.background = 'rgba(90,140,255,.38)'; }, true);
+});`;
+async function demoVideoRig(browser, lang) {
+  const vdir = path.join(OUT, 'video-raw'); fs.mkdirSync(vdir, { recursive: true });
+  const size = { width: 1920, height: 1080 };
+  const ctx = await browser.newContext({ viewport: size, recordVideo: { dir: vdir, size } });
+  await ctx.addInitScript(CURSOR);
+  const page = await ctx.newPage();
+  await page.goto(url(`?lang=${lang}`));
+  await page.waitForFunction(() => window.live2d && window.live2d.ready);
+  await sleep(600);
+  const steps = [];
+  const start = Date.now();
+  const mark = (s) => steps.push({ t: Number(((Date.now() - start) / 1000).toFixed(2)), s });
+  let cur = [size.width / 2, size.height / 2];
+  const ease = (u) => (u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2);
+  const glide = async (x, y, ms = 360) => {
+    const [x0, y0] = cur, t0 = Date.now();
+    while (Date.now() - t0 < ms) { const u = ease((Date.now() - t0) / ms); await page.mouse.move(x0 + (x - x0) * u, y0 + (y - y0) * u); await sleep(16); }
+    await page.mouse.move(x, y); cur = [x, y];
+  };
+  const path_ = async (ms, fn) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { const [x, y] = fn((Date.now() - t0) / ms); await page.mouse.move(x, y); cur = [x, y]; await sleep(16); } };
+  const center = async (sel) => { const b = await page.locator(sel).first().boundingBox(); return [b.x + b.width / 2, b.y + b.height / 2, b]; };
+  const press = async (sel, hold = 0) => { const [x, y] = await center(sel); await glide(x, y); await page.mouse.down(); await sleep(90); await page.mouse.up(); if (hold) await sleep(hold); };
+  const drag = async (sel, fracs, msEach = 700) => {
+    const [, , b] = await center(sel);
+    const at = (f) => [b.x + b.width * f, b.y + b.height / 2];
+    await glide(...at(fracs[0])); await page.mouse.down();
+    for (const f of fracs.slice(1)) { const [x0] = cur, [x1, y1] = at(f); await path_(msEach, (u) => [x0 + (x1 - x0) * ease(u), y1]); }
+    await page.mouse.up();
+  };
+  const head = await page.evaluate(() => { const b = window.live2d.headBox(); return [b.x + b.w / 2, b.y + b.h * 0.45]; });
+  const body = [head[0], size.height * 0.62];
+  const row = (k) => `#params .srow:has(span[data-i18n="${k}"]) input`;
+
+  mark('mouse follow');
+  await glide(head[0] + 400, head[1] - 120, 700);
+  await path_(5200, (p) => [head[0] + 520 * Math.cos(p * Math.PI * 3), head[1] + 230 * Math.sin(p * Math.PI * 3)]);
+  mark('click: hop + reaction');
+  await glide(...body); await page.mouse.down(); await sleep(80); await page.mouse.up(); await sleep(1300);
+  await page.mouse.down(); await sleep(80); await page.mouse.up(); await sleep(1300);
+  mark('expressions');
+  for (const e of ['smile', 'tsun', 'shy', 'wink', 'surprised', 'sleepy', 'normal']) await press(`#exprs [data-expr="${e}"]`, 820);
+  mark('motions');
+  await press('#motions [data-motion="nod"]', 1700);
+  await press('#motions [data-motion="tilt"]', 2500);
+  await press('#motions [data-motion="breeze"]', 4200);
+  await press('#motions [data-motion="hop"]', 1300);
+  if (await page.isVisible('#motions [data-motion="talk"]')) { await press('#motions [data-motion="talk"]', 3200); await press('#motions [data-motion="talk"]', 300); }
+  mark('parameter sliders (drag pins a parameter)');
+  await page.evaluate(() => window.live2d.setMode('idle'));
+  await drag(row('p_ax'), [0.5, 0.05, 0.95, 0.5], 800);
+  await drag(row('p_az'), [0.5, 0.1, 0.9, 0.5], 700);
+  await drag(row('p_ebx'), [0.5, 0.0, 1.0, 0.5], 600);
+  await drag(row('p_eyeL'), [0.83, 0.0, 0.83], 500);
+  if (await page.isVisible(row('p_mOpen'))) await drag(row('p_mOpen'), [0.0, 0.9, 0.3, 0.8, 0.0], 380);
+  await drag(row('p_cheek'), [0.0, 1.0], 700); await sleep(500);
+  await drag(row('p_bz'), [0.5, 0.05, 0.95, 0.5], 800);
+  await press('#btn-preset', 900);
+  mark('physics: wind');
+  await drag(row('s_wind'), [0.0, 0.8], 900); await sleep(3200);
+  await drag(row('s_wind'), [0.8, 0.0], 500);
+  mark('part layers on/off');
+  await page.locator('#params').evaluate((el) => el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' })); await sleep(700);
+  for (const id of ['front_hair', 'side_lock_L', 'side_lock_R']) { if (await page.isVisible(`.layer[data-id="${id}"]`)) await press(`.layer[data-id="${id}"] input`, 500); }
+  await sleep(900);
+  for (const id of ['side_lock_R', 'side_lock_L', 'front_hair']) { if (await page.isVisible(`.layer[data-id="${id}"]`)) await press(`.layer[data-id="${id}"] input`, 350); }
+  await page.locator('#params').evaluate((el) => el.scrollTo({ top: 0, behavior: 'smooth' }));
+  mark('mesh + layer breakdown');
+  await page.evaluate(() => window.live2d.setMode('follow'));
+  await press('[data-act="wire"]', 1800);
+  await press('[data-act="layers"]', 3200);
+  await press('[data-act="wire"]', 1200);
+  await press('[data-act="layers"]', 1500);
+  mark('backgrounds');
+  for (let i = 0; i < 4; i++) await press('#btn-bg', 1100);
+  mark('languages');
+  await press('#langs [data-lang="zh"]', 1100);
+  await press('#langs [data-lang="en"]', 1100);
+  await press(`#langs [data-lang="${lang}"]`, 500);
+  await path_(2200, (p) => [head[0] - 450 + 900 * p, head[1] + 120 * Math.sin(p * 6)]);
+  mark('end');
+  const vpath = await page.video().path();
+  await ctx.close();
+  return { vpath, steps };
+}
+
 async function demoVideo(browser, seconds) {
   const vdir = path.join(OUT, 'video-raw'); fs.mkdirSync(vdir, { recursive: true });
   const size = { width: 1920, height: 1080 };
@@ -174,6 +268,15 @@ async function demoVideo(browser, seconds) {
   const page = await ctx.newPage();
   await page.goto(url('?lang=en'));
   await page.waitForFunction(() => window.live2d && window.live2d.ready);
+  if (await page.$('#motions')) {
+    // new rig-viewer UI: record the scripted tour instead
+    await ctx.close();
+    const { vpath, steps } = await demoVideoRig(browser, v['video-lang'] || 'ja');
+    fs.writeFileSync(path.join(OUT, 'demo-steps.json'), JSON.stringify(steps, null, 2));
+    const mp4 = path.join(OUT, 'demo-1080p.mp4');
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', vpath, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '17', '-movflags', '+faststart', mp4]);
+    return { mp4, steps };
+  }
   const steps = [];
   const mark = (s) => steps.push({ t: Number(((Date.now() - start) / 1000).toFixed(2)), s });
   const start = Date.now();
@@ -225,6 +328,7 @@ const report = v['video-only'] && fs.existsSync(prevPath)
 try {
   if (!v['video-only']) Object.assign(report, await stills(browser));
   if (v.video || v['video-only']) report.video = await demoVideo(browser, Number(v['video-seconds'] || 26));
+  if (report.video && report.video.rig) delete report.video.rig;
 } finally { await browser.close(); }
 report.verdict = (report.errors?.length || 0) === 0 ? 'PASS' : 'FAIL';
 fs.writeFileSync(path.join(OUT, 'qa.json'), JSON.stringify(report, null, 2));

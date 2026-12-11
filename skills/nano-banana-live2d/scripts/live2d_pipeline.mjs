@@ -159,7 +159,7 @@ const Z = {
   cutout: 0, behind_back_hair: 5, back_hair: 10, behind_body: 15, body: 20, above_body: 25, head_base: 30, eye_white: 40, iris: 41,
   eyes_closed: 42, brows: 45, mouth_closed: 50, mouth_open: 51, front_hair: 60, above_front_hair: 70,
 };
-const EXTRA_ROLES = new Set(['hair_tail', 'accessory_head', 'accessory_body']);
+const EXTRA_ROLES = new Set(['hair_tail', 'side_lock', 'accessory_head', 'accessory_body', 'arm']);
 // Small face parts are generated on a zoomed 3:4 head crop and pasted back: on a full-body canvas
 // Nano Banana 3 tends to re-frame (zoom) a small bald head, which breaks registration.
 const FACE_LAYERS = new Set(['head_base', 'eye_white', 'iris', 'eyes_closed', 'brows', 'mouth_closed', 'mouth_open']);
@@ -485,9 +485,13 @@ async function cmdPlan(v) {
   const tier = v.tier || profile.tier || 'standard';
   if (!TIERS[tier]) throw new Error(`Unknown tier ${tier}; use standard or lite`);
   const notes = profile.baseline || {};
-  const removeExtra = (profile.extras || []).map((e) => e.removeHint || e.id).filter(Boolean);
+  // an extra's removeHint goes to every part layer, or only to the layers named in its `removeFrom`
+  const removeFor = (id) => (profile.extras || [])
+    .filter((e) => !e.removeFrom || e.removeFrom.includes(id)).map((e) => e.removeHint || e.id).filter((h, i, a) => h && a.indexOf(h) === i);
   const layers = TIERS[tier].map((id) => {
-    let prompt = LAYERS[id].strategy === 'edit-cut' ? LAYERS[id].prompt : `${GUARD} ${LAYERS[id].prompt}`;
+    const basePrompt = profile.layerPrompts?.[id] || LAYERS[id].prompt;
+    let prompt = LAYERS[id].strategy === 'edit-cut' ? basePrompt : `${GUARD} ${basePrompt}`;
+    const removeExtra = removeFor(id);
     if (id === 'head_base' && notes.skin) prompt += ` Skin reference: ${notes.skin}.`;
     if (id === 'head_base' && notes.jaw) prompt += ` Jawline style: ${notes.jaw}.`;
     // extras live in their own layer, so part layers must leave them out; the silhouette (cutout)
@@ -503,8 +507,9 @@ async function cmdPlan(v) {
   for (const e of profile.extras || []) {
     if (!EXTRA_ROLES.has(e.role)) throw new Error(`Extra ${e.id}: role must be one of ${[...EXTRA_ROLES].join(', ')}`);
     layers.push({
-      id: e.id, role: e.role, z: Z[e.z] ?? Z.above_body, rest: true,
+      id: e.id, role: e.role, z: typeof e.z === 'number' ? e.z : Z[e.z] ?? Z.above_body, rest: true,
       prompt: `${GUARD} ${e.prompt}`,
+      ...(e.label ? { label: e.label } : {}), ...(e.depth != null ? { depth: e.depth } : {}), ...(e.swing != null ? { swing: e.swing } : {}),
     });
   }
   layers.sort((a, b) => a.z - b.z);
@@ -899,7 +904,7 @@ async function cmdCalibrate(v) {
   if (!eyes?.L || !eyes?.R) problems.push('eye_white: could not find both eyes');
   if (iris && (!iris.L || !iris.R)) problems.push('iris: could not find both irises');
   if (mouth && mouth.y < eyeY) problems.push('mouth is above the eye line');
-  const parts = plan.layers.filter((l) => imgs[l.id] && !l.utility).map((l) => ({ id: l.id, role: l.role, z: l.z, rest: l.rest }));
+  const parts = plan.layers.filter((l) => imgs[l.id] && !l.utility).map((l) => ({ id: l.id, role: l.role, z: l.z, rest: l.rest, ...(l.label ? { label: l.label } : {}), ...(l.depth != null ? { depth: l.depth } : {}), ...(l.swing != null ? { swing: l.swing } : {}) }));
   const rig = {
     schema: 'evolink-live2d/v1', width: MASTER_W, height: MASTER_H,
     meta: {
@@ -1077,7 +1082,7 @@ async function cmdBuild(v) {
   };
   const model = { ...rig, width: W, height: H, landmarks: sc(rig.landmarks), parts };
   delete model.problems;
-  const viewerDir = path.join(SKILL_ROOT, 'assets', 'viewer');
+  const viewerDir = path.join(SKILL_ROOT, 'assets', v.ui === 'classic' ? 'viewer-classic' : 'viewer');
   const tpl = fs.readFileSync(path.join(viewerDir, 'template.html'), 'utf8');
   const i18n = fs.readFileSync(path.join(viewerDir, 'i18n.js'), 'utf8');
   const runtime = fs.readFileSync(path.join(viewerDir, 'runtime.js'), 'utf8');
@@ -1144,7 +1149,7 @@ async function main() {
       ledger: { type: 'string' }, input: { type: 'string' }, profile: { type: 'string' }, tier: { type: 'string' },
       master: { type: 'string' }, plan: { type: 'string' }, concurrency: { type: 'string' }, budget: { type: 'string' },
       only: { type: 'string' }, force: { type: 'boolean' }, in: { type: 'string' }, tolerance: { type: 'string' },
-      'no-lock': { type: 'boolean' }, 'color-lock': { type: 'boolean' }, 'no-clip': { type: 'boolean' }, 'clip-radius': { type: 'string' }, dir: { type: 'string' }, height: { type: 'string' }, quality: { type: 'string' },
+      'no-lock': { type: 'boolean' }, 'color-lock': { type: 'boolean' }, 'no-clip': { type: 'boolean' }, 'clip-radius': { type: 'string' }, dir: { type: 'string' }, height: { type: 'string' }, quality: { type: 'string' }, ui: { type: 'string' },
       help: { type: 'boolean' },
     },
   });

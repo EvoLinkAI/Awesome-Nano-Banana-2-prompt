@@ -87,6 +87,7 @@ character.
 | `baseline` | recommended | Added to the face-base prompt; reduces colour drift and heavy jawlines |
 | `extras` | as needed | See below |
 | `layerNotes` | as needed | Appended to one layer's prompt, for example which layer owns a hair ornament |
+| `layerPrompts` | as needed | Replaces one base layer's prompt (the alignment guard is still added), e.g. a torso without arms |
 | `tuning` | no | Runtime amplitude multipliers, see [runtime.md](runtime.md) |
 
 `extras` roles:
@@ -96,12 +97,26 @@ character.
 | `hair_tail` | Follows the head; swings strongly from its own top edge | twin tails, ponytail, long locks |
 | `accessory_head` | Follows the head; springs around its bottom centre | headphones, hats, hairbands, animal ears |
 | `accessory_body` | Follows the body; swings from its top edge | cape hem, tail, hanging charms |
+| `side_lock` | Follows the head; sways from its own top edge, in front of the face edge | long front side locks |
+| `arm` | Follows the body; pendulum from the shoulder | a whole sleeve with the hand |
 
-`z` values: `behind_back_hair` (5), `behind_body` (15), `above_body` (25), `above_front_hair` (70). Twin tails
-hanging behind the arms use `behind_body`; a hat or headphones on top of the hair use `above_front_hair`.
+`z` values: `behind_back_hair` (5), `behind_body` (15), `above_body` (25), `above_front_hair` (70), or a number
+for a finer order (arms 23/24, side locks 65/66, ribbon 71/72, ahoge 73). Twin tails hanging behind the arms use
+`behind_body`; a hat or headphones on top of the hair use `above_front_hair`.
 
-`removeHint` is appended to every part layer so they leave the accessory out. It is not appended to the
-cutout or to edit layers.
+`removeHint` is appended to every part layer so they leave the accessory out, or only to the layers listed in
+`removeFrom`. It is not appended to the cutout or to edit layers. Optional `label` (`{zh,en,ja}`) names the
+part in the UI; `depth` and `swing` override the role's parallax depth and sway gain.
+
+### Fine split (17 parts)
+
+For a detailed rig, add extras and regenerate only the two layers they come out of (`front_hair`, `body`):
+`ahoge` (`accessory_head`, swing 2.2), `side_lock_L/R` (`side_lock`, removeFrom front_hair + body), a ribbon
+split into `ribbon_bow` (`accessory_head`) and `ribbon_tails` (`hair_tail`, depth 0.3, swing 1.8), and
+`arm_L/R` (`arm`, removeFrom body) plus `layerPrompts.body` asking for the torso without arms and
+`layerPrompts.front_hair` asking for bangs and crown only. Measured on Yukina: 9 extra calls ($0.54), every new
+layer A3 2.3 to 6.4. Nano Banana 3 may swap left and right arms; check the breakdown and swap the two raw
+files if needed. Layers already generated are kept, so the older layers' prompts need not change.
 
 ## Part layers and the three generation methods
 

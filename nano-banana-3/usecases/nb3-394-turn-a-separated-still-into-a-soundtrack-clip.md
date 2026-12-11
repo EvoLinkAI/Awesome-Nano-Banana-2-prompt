@@ -1,5 +1,7 @@
 <a id="case-394"></a>
-### Case 394: [Turn a separated still into a soundtrack clip](https://x.com/korodesign/status/2130804155422015812) (by [@korodesign](https://x.com/korodesign))
+### Case 394: [Turn a separated still into a soundtrack clip](https://evolink.ai/nano-banana-3-prompts) (by [@korodesign](https://x.com/korodesign))
+
+[Original post](https://x.com/korodesign/status/2130804155422015812)
 
 [Back to Gallery](../README.md#case-394)
 
@@ -9,4 +11,4 @@ Type: Integration | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130804155422015812/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130804155422015812/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130804155422015812/poster-1.jpg" alt="Turn a separated still into a soundtrack clip"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130804155422015812/poster-1.jpg" alt="Turn a separated still into a soundtrack clip"></a>

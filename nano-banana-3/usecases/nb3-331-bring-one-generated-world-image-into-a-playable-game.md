@@ -1,5 +1,7 @@
 <a id="case-331"></a>
-### Case 331: [Bring one generated world image into a playable game](https://x.com/Aygramm_/status/2130776329855615454) (by [@Aygramm_](https://x.com/Aygramm_))
+### Case 331: [Bring one generated world image into a playable game](https://evolink.ai/nano-banana-3-prompts) (by [@Aygramm_](https://x.com/Aygramm_))
+
+[Original post](https://x.com/Aygramm_/status/2130776329855615454)
 
 [Back to Gallery](../README.md#case-331)
 
@@ -9,4 +11,4 @@ Type: Integration | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130776329855615454/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130776329855615454/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130776329855615454/poster-1.jpg" alt="Bring one generated world image into a playable game"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130776329855615454/poster-1.jpg" alt="Bring one generated world image into a playable game"></a>

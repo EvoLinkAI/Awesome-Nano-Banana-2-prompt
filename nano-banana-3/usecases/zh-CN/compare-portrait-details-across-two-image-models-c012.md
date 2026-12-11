@@ -1,5 +1,7 @@
 <a id="case-139"></a>
-### 案例 139: [人像对比：眼镜、腕表和衣料能还原多少？](https://x.com/masahirochaen/status/2130494258587328866) ( 作者 [@masahirochaen](https://x.com/masahirochaen))
+### 案例 139: [人像对比：眼镜、腕表和衣料能还原多少？](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@masahirochaen](https://x.com/masahirochaen))
+
+[查看原帖](https://x.com/masahirochaen/status/2130494258587328866)
 
 [返回案例画廊](../../README_zh-CN.md#case-139)
 
@@ -9,6 +11,6 @@
 
 类型: Evaluation | 日期: 2026-12-09
 
-<img src="https://pbs.twimg.com/media/HZEJOxIbAAEuB9s.jpg" alt="人像对比：眼镜、腕表和衣料能还原多少？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZEJOxIbAAEuB9s.jpg" alt="人像对比：眼镜、腕表和衣料能还原多少？"></a>
 
-<img src="https://pbs.twimg.com/media/HZEJPIWacAAhZDz.jpg" alt="人像对比：眼镜、腕表和衣料能还原多少？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZEJPIWacAAhZDz.jpg" alt="人像对比：眼镜、腕表和衣料能还原多少？"></a>

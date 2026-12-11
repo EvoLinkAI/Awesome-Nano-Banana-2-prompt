@@ -1,5 +1,7 @@
 <a id="case-187"></a>
-### Case 187: [Extract editable layers and SVGs in Google Flow](https://x.com/FlowbyGoogle/status/2130435097681883138) (by [@FlowbyGoogle](https://x.com/FlowbyGoogle))
+### Case 187: [Extract editable layers and SVGs in Google Flow](https://evolink.ai/nano-banana-3-prompts) (by [@FlowbyGoogle](https://x.com/FlowbyGoogle))
+
+[Original post](https://x.com/FlowbyGoogle/status/2130435097681883138)
 
 [Back to Gallery](../README.md#case-187)
 
@@ -11,4 +13,4 @@ Type: Integration | Date: 2026-12-08
 
 [Watch full video 1](https://video.twimg.com/amplify_video/2130434592641626112/vid/avc1/1080x1350/f9RtvOr76Q-76Bz1.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130434592641626112/vid/avc1/1080x1350/f9RtvOr76Q-76Bz1.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130434592641626112/img/Zy8ImOyOgWvNizPr.jpg" alt="Extract editable layers and SVGs in Google Flow"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130434592641626112/img/Zy8ImOyOgWvNizPr.jpg" alt="Extract editable layers and SVGs in Google Flow"></a>

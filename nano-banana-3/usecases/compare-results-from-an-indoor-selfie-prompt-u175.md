@@ -1,5 +1,7 @@
 <a id="case-32"></a>
-### Case 32: [Compare results from an indoor selfie prompt](https://x.com/Bhavani_00007/status/2130355094504046741) ( by [@Bhavani_00007](https://x.com/Bhavani_00007))
+### Case 32: [Compare results from an indoor selfie prompt](https://evolink.ai/nano-banana-3-prompts) ( by [@Bhavani_00007](https://x.com/Bhavani_00007))
+
+[Original post](https://x.com/Bhavani_00007/status/2130355094504046741)
 
 [Back to Gallery](../README.md#case-32)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCJ4eOaQAAp5M5.jpg" alt="Compare results from an indoor selfie prompt">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCJ4eOaQAAp5M5.jpg" alt="Compare results from an indoor selfie prompt"></a>
 
-<img src="https://pbs.twimg.com/media/HZCJ7i-aIAAdier.jpg" alt="Compare results from an indoor selfie prompt">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCJ7i-aIAAdier.jpg" alt="Compare results from an indoor selfie prompt"></a>
 
 ## Original prompt
 

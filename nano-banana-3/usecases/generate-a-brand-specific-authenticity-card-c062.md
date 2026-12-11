@@ -1,5 +1,7 @@
 <a id="case-5"></a>
-### Case 5: [Generate a brand-specific authenticity card](https://x.com/AmirMushich/status/2130392121224081425) ( by [@AmirMushich](https://x.com/AmirMushich))
+### Case 5: [Generate a brand-specific authenticity card](https://evolink.ai/nano-banana-3-prompts) ( by [@AmirMushich](https://x.com/AmirMushich))
+
+[Original post](https://x.com/AmirMushich/status/2130392121224081425)
 
 [Back to Gallery](../README.md#case-5)
 
@@ -9,25 +11,25 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCmjkhWgAANvo1.jpg" alt="Generate a brand-specific authenticity card"></a>
 
-<img src="https://pbs.twimg.com/media/HZCnJWNWUAAl2LO.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCnJWNWUAAl2LO.jpg" alt="Generate a brand-specific authenticity card"></a>
 
-<img src="https://pbs.twimg.com/media/HZCnZ0LXIAAU8qw.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCnZ0LXIAAU8qw.jpg" alt="Generate a brand-specific authenticity card"></a>
 
-<img src="https://pbs.twimg.com/media/HZCoL8UXkAAxFrC.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCoL8UXkAAxFrC.jpg" alt="Generate a brand-specific authenticity card"></a>
 
-<img src="https://pbs.twimg.com/media/HZCogBrXwAAqPgf.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCogBrXwAAqPgf.jpg" alt="Generate a brand-specific authenticity card"></a>
 
-<img src="https://pbs.twimg.com/media/HZCo_W_WEAAIPkt.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCo_W_WEAAIPkt.jpg" alt="Generate a brand-specific authenticity card"></a>
 
-<img src="https://pbs.twimg.com/media/HZCplA7WoAAkRQ7.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCplA7WoAAkRQ7.jpg" alt="Generate a brand-specific authenticity card"></a>
 
-<img src="https://pbs.twimg.com/media/HZCpo2cXQAAMNvz.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCpo2cXQAAMNvz.jpg" alt="Generate a brand-specific authenticity card"></a>
 
-<img src="https://pbs.twimg.com/media/HZCpr_IWAAA7-5s.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCpr_IWAAA7-5s.jpg" alt="Generate a brand-specific authenticity card"></a>
 
-<img src="https://pbs.twimg.com/media/HZCrQobXwAA2osd.jpg" alt="Generate a brand-specific authenticity card">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCrQobXwAA2osd.jpg" alt="Generate a brand-specific authenticity card"></a>
 
 ## Original prompt
 

@@ -1,5 +1,7 @@
 <a id="case-14"></a>
-### 案例 14: [逆光水面、多人场景与特写的并排测试](https://x.com/ZondarkAI/status/2130381504899666001) ( 作者 [@ZondarkAI](https://x.com/ZondarkAI))
+### 案例 14: [逆光水面、多人场景与特写的并排测试](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@ZondarkAI](https://x.com/ZondarkAI))
+
+[查看原帖](https://x.com/ZondarkAI/status/2130381504899666001)
 
 [返回案例画廊](../../README_zh-CN.md#case-14)
 
@@ -9,23 +11,23 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="逆光水面、多人场景与特写的并排测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfOxvaQAA-LwS.jpg" alt="逆光水面、多人场景与特写的并排测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfQ_NbcAEi4Dw.jpg" alt="逆光水面、多人场景与特写的并排测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfQ_NbcAEi4Dw.jpg" alt="逆光水面、多人场景与特写的并排测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfWBYaoAEjD3v.jpg" alt="逆光水面、多人场景与特写的并排测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfWBYaoAEjD3v.jpg" alt="逆光水面、多人场景与特写的并排测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfeYnacAAxwO8.jpg" alt="逆光水面、多人场景与特写的并排测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfeYnacAAxwO8.jpg" alt="逆光水面、多人场景与特写的并排测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCh60absAEK90c.jpg" alt="逆光水面、多人场景与特写的并排测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCh60absAEK90c.jpg" alt="逆光水面、多人场景与特写的并排测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiAtSbMAA-BKa.jpg" alt="逆光水面、多人场景与特写的并排测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiAtSbMAA-BKa.jpg" alt="逆光水面、多人场景与特写的并排测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiDCbakAAXJMl.jpg" alt="逆光水面、多人场景与特写的并排测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiDCbakAAXJMl.jpg" alt="逆光水面、多人场景与特写的并排测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiE73bAAAUrxW.jpg" alt="逆光水面、多人场景与特写的并排测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiE73bAAAUrxW.jpg" alt="逆光水面、多人场景与特写的并排测试"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiGbNaEAEcO_B.jpg" alt="逆光水面、多人场景与特写的并排测试">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiGbNaEAEcO_B.jpg" alt="逆光水面、多人场景与特写的并排测试"></a>
 
 ## 原始提示词
 

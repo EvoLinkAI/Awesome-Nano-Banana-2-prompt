@@ -1,5 +1,7 @@
 <a id="case-127"></a>
-### Case 127: [Generate different optical illusions](https://x.com/dingchilling/status/2130375460483932162) ( by [@dingchilling](https://x.com/dingchilling))
+### Case 127: [Generate different optical illusions](https://evolink.ai/nano-banana-3-prompts) ( by [@dingchilling](https://x.com/dingchilling))
+
+[Original post](https://x.com/dingchilling/status/2130375460483932162)
 
 [Back to Gallery](../README.md#case-127)
 
@@ -9,12 +11,12 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCXYG7bsAA6S4A.jpg" alt="Generate different optical illusions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCXYG7bsAA6S4A.jpg" alt="Generate different optical illusions"></a>
 
-<img src="https://pbs.twimg.com/media/HZCZ06abEAANwWO.jpg" alt="Generate different optical illusions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCZ06abEAANwWO.jpg" alt="Generate different optical illusions"></a>
 
-<img src="https://pbs.twimg.com/media/HZCaH5jbYAAwHNE.jpg" alt="Generate different optical illusions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaH5jbYAAwHNE.jpg" alt="Generate different optical illusions"></a>
 
-<img src="https://pbs.twimg.com/media/HZCaMv5bQAAdzb4.jpg" alt="Generate different optical illusions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaMv5bQAAdzb4.jpg" alt="Generate different optical illusions"></a>
 
-<img src="https://pbs.twimg.com/media/HZCaPPhbwAAuwc4.jpg" alt="Generate different optical illusions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaPPhbwAAuwc4.jpg" alt="Generate different optical illusions"></a>

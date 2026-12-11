@@ -1,5 +1,7 @@
 <a id="case-11"></a>
-### Case 11: [Place handwriting on one of three coloured bananas](https://x.com/fofrAI/status/2130349299880153094) ( by [@fofrAI](https://x.com/fofrAI))
+### Case 11: [Place handwriting on one of three coloured bananas](https://evolink.ai/nano-banana-3-prompts) ( by [@fofrAI](https://x.com/fofrAI))
+
+[Original post](https://x.com/fofrAI/status/2130349299880153094)
 
 [Back to Gallery](../README.md#case-11)
 
@@ -9,7 +11,7 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg" alt="Place handwriting on one of three coloured bananas">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCFIB5XIAAfKVp.jpg" alt="Place handwriting on one of three coloured bananas"></a>
 
 ## Original prompt
 

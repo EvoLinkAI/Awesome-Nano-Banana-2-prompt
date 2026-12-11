@@ -1,5 +1,7 @@
 <a id="case-33"></a>
-### Case 33: [Compare a miniature city inside a pocket watch](https://x.com/RezAIT00/status/2130350139990511650) ( by [@RezAIT00](https://x.com/RezAIT00))
+### Case 33: [Compare a miniature city inside a pocket watch](https://evolink.ai/nano-banana-3-prompts) ( by [@RezAIT00](https://x.com/RezAIT00))
+
+[Original post](https://x.com/RezAIT00/status/2130350139990511650)
 
 [Back to Gallery](../README.md#case-33)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCFj_VWEAAQuXx.jpg" alt="Compare a miniature city inside a pocket watch">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCFj_VWEAAQuXx.jpg" alt="Compare a miniature city inside a pocket watch"></a>
 
-<img src="https://pbs.twimg.com/media/HZCFy4RXoAAXQaZ.jpg" alt="Compare a miniature city inside a pocket watch">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCFy4RXoAAXQaZ.jpg" alt="Compare a miniature city inside a pocket watch"></a>
 
 ## Original prompt
 

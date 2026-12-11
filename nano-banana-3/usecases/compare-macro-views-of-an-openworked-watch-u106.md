@@ -1,5 +1,7 @@
 <a id="case-27"></a>
-### Case 27: [Compare macro views of an openworked watch](https://x.com/maxxmalist/status/2130378622100009461) ( by [@maxxmalist](https://x.com/maxxmalist))
+### Case 27: [Compare macro views of an openworked watch](https://evolink.ai/nano-banana-3-prompts) ( by [@maxxmalist](https://x.com/maxxmalist))
+
+[Original post](https://x.com/maxxmalist/status/2130378622100009461)
 
 [Back to Gallery](../README.md#case-27)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCfp9yXkAAjDET.jpg" alt="Compare macro views of an openworked watch">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfp9yXkAAjDET.jpg" alt="Compare macro views of an openworked watch"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfq4bWUAARurR.jpg" alt="Compare macro views of an openworked watch">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfq4bWUAARurR.jpg" alt="Compare macro views of an openworked watch"></a>
 
 ## Original prompt
 

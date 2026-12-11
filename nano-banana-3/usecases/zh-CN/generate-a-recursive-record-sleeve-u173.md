@@ -1,5 +1,7 @@
 <a id="case-31"></a>
-### 案例 31: [旧唱片店的递归唱片封面](https://x.com/fofrAI/status/2130355228239122825) ( 作者 [@fofrAI](https://x.com/fofrAI))
+### 案例 31: [旧唱片店的递归唱片封面](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@fofrAI](https://x.com/fofrAI))
+
+[查看原帖](https://x.com/fofrAI/status/2130355228239122825)
 
 [返回案例画廊](../../README_zh-CN.md#case-31)
 
@@ -9,7 +11,7 @@
 
 类型: Demo | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg" alt="旧唱片店的递归唱片封面">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg" alt="旧唱片店的递归唱片封面"></a>
 
 ## 原始提示词
 

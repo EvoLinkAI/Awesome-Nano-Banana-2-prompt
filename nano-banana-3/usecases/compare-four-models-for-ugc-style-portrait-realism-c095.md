@@ -1,5 +1,7 @@
 <a id="case-17"></a>
-### Case 17: [Compare four models for UGC-style portrait realism](https://x.com/DavidRunsAds/status/2130372434050072600) ( by [@DavidRunsAds](https://x.com/DavidRunsAds))
+### Case 17: [Compare four models for UGC-style portrait realism](https://evolink.ai/nano-banana-3-prompts) ( by [@DavidRunsAds](https://x.com/DavidRunsAds))
+
+[Original post](https://x.com/DavidRunsAds/status/2130372434050072600)
 
 [Back to Gallery](../README.md#case-17)
 
@@ -9,13 +11,13 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCaFnoXcAEUpcq.jpg" alt="Compare four models for UGC-style portrait realism">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaFnoXcAEUpcq.jpg" alt="Compare four models for UGC-style portrait realism"></a>
 
-<img src="https://pbs.twimg.com/media/HZCaJLYXwAAH4gG.jpg" alt="Compare four models for UGC-style portrait realism">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaJLYXwAAH4gG.jpg" alt="Compare four models for UGC-style portrait realism"></a>
 
-<img src="https://pbs.twimg.com/media/HZCaKkRXAAAVvJ5.jpg" alt="Compare four models for UGC-style portrait realism">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaKkRXAAAVvJ5.jpg" alt="Compare four models for UGC-style portrait realism"></a>
 
-<img src="https://pbs.twimg.com/media/HZCaMmAWEAAMTDU.jpg" alt="Compare four models for UGC-style portrait realism">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaMmAWEAAMTDU.jpg" alt="Compare four models for UGC-style portrait realism"></a>
 
 ## Original prompt
 

@@ -1,5 +1,7 @@
 <a id="case-27"></a>
-### 案例 27: [镂空腕表微距对照](https://x.com/maxxmalist/status/2130378622100009461) ( 作者 [@maxxmalist](https://x.com/maxxmalist))
+### 案例 27: [镂空腕表微距对照](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@maxxmalist](https://x.com/maxxmalist))
+
+[查看原帖](https://x.com/maxxmalist/status/2130378622100009461)
 
 [返回案例画廊](../../README_zh-CN.md#case-27)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCfp9yXkAAjDET.jpg" alt="镂空腕表微距对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfp9yXkAAjDET.jpg" alt="镂空腕表微距对照"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfq4bWUAARurR.jpg" alt="镂空腕表微距对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfq4bWUAARurR.jpg" alt="镂空腕表微距对照"></a>
 
 ## 原始提示词
 

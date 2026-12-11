@@ -1,5 +1,7 @@
 <a id="case-111"></a>
-### 案例 111: [AI SDK 与 Nano Banana 3 透明背景的开发集成](https://x.com/aisdk/status/2130408540271726957) ( 作者 [@aisdk](https://x.com/aisdk))
+### 案例 111: [AI SDK 与 Nano Banana 3 透明背景的开发集成](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@aisdk](https://x.com/aisdk))
+
+[查看原帖](https://x.com/aisdk/status/2130408540271726957)
 
 [返回案例画廊](../../README_zh-CN.md#case-111)
 
@@ -9,4 +11,4 @@
 
 类型: Integration | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZC7RyRaMAAGTFZ.jpg" alt="AI SDK 与 Nano Banana 3 透明背景的开发集成">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZC7RyRaMAAGTFZ.jpg" alt="AI SDK 与 Nano Banana 3 透明背景的开发集成"></a>

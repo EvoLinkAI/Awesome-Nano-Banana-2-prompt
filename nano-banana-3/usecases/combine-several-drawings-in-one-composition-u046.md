@@ -1,5 +1,7 @@
 <a id="case-130"></a>
-### Case 130: [Combine several drawings in one composition](https://x.com/mushi_mushi_ex/status/2130425353743319120) ( by [@mushi_mushi_ex](https://x.com/mushi_mushi_ex))
+### Case 130: [Combine several drawings in one composition](https://evolink.ai/nano-banana-3-prompts) ( by [@mushi_mushi_ex](https://x.com/mushi_mushi_ex))
+
+[Original post](https://x.com/mushi_mushi_ex/status/2130425353743319120)
 
 [Back to Gallery](../README.md#case-130)
 
@@ -9,4 +11,4 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZDKeCXboAALqzD.jpg" alt="Combine several drawings in one composition">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDKeCXboAALqzD.jpg" alt="Combine several drawings in one composition"></a>

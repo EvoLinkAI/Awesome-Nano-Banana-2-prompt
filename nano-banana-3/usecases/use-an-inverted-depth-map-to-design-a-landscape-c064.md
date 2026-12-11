@@ -1,5 +1,7 @@
 <a id="case-7"></a>
-### Case 7: [Use an inverted depth map to design a landscape](https://x.com/fofrAI/status/2130455749734363175) ( by [@fofrAI](https://x.com/fofrAI))
+### Case 7: [Use an inverted depth map to design a landscape](https://evolink.ai/nano-banana-3-prompts) ( by [@fofrAI](https://x.com/fofrAI))
+
+[Original post](https://x.com/fofrAI/status/2130455749734363175)
 
 [Back to Gallery](../README.md#case-7)
 
@@ -9,7 +11,7 @@
 
 Type: Demo | Date: 2026-12-09
 
-<img src="https://pbs.twimg.com/media/HZDmEjBXMAEpuOG.jpg" alt="Use an inverted depth map to design a landscape">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDmEjBXMAEpuOG.jpg" alt="Use an inverted depth map to design a landscape"></a>
 
 ## Original prompt
 

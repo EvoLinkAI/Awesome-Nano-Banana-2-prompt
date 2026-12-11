@@ -1,5 +1,7 @@
 <a id="case-433"></a>
-### Case 433: [Revise a gig date and its SVG ticket price](https://x.com/Bezalel_X/status/2130822231240462627) (by [@Bezalel_X](https://x.com/Bezalel_X))
+### Case 433: [Revise a gig date and its SVG ticket price](https://evolink.ai/nano-banana-3-prompts) (by [@Bezalel_X](https://x.com/Bezalel_X))
+
+[Original post](https://x.com/Bezalel_X/status/2130822231240462627)
 
 [Back to Gallery](../README.md#case-433)
 
@@ -9,4 +11,4 @@ Type: Demo | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130822231240462627/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130822231240462627/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130822231240462627/poster-1.jpg" alt="Revise a gig date and its SVG ticket price"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130822231240462627/poster-1.jpg" alt="Revise a gig date and its SVG ticket price"></a>

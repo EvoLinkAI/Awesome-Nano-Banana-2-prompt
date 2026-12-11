@@ -1,5 +1,7 @@
 <a id="case-23"></a>
-### Case 23: [Relight a Tokyo jazz bar with four generated maps](https://x.com/m4lkxx/status/2130493992408437166) ( by [@m4lkxx](https://x.com/m4lkxx))
+### Case 23: [Relight a Tokyo jazz bar with four generated maps](https://evolink.ai/nano-banana-3-prompts) ( by [@m4lkxx](https://x.com/m4lkxx))
+
+[Original post](https://x.com/m4lkxx/status/2130493992408437166)
 
 [Back to Gallery](../README.md#case-23)
 
@@ -11,7 +13,7 @@ Type: Integration | Date: 2026-12-09
 
 [Watch full video 1](https://video.twimg.com/amplify_video/2130492111992561664/vid/avc1/640x360/TGGvp5EM1LfFFysW.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130492111992561664/vid/avc1/640x360/TGGvp5EM1LfFFysW.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130492111992561664/img/Aj1UHooDq7YsPtXo.jpg" alt="Relight a Tokyo jazz bar with four generated maps"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130492111992561664/img/Aj1UHooDq7YsPtXo.jpg" alt="Relight a Tokyo jazz bar with four generated maps"></a>
 
 ## Original prompt
 

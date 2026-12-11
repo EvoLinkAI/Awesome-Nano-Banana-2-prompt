@@ -1,5 +1,7 @@
 <a id="case-38"></a>
-### 案例 38: [把一个角色拆成 17 层要多少钱？](https://x.com/rickye55/status/2130463088210047455) ( 作者 [@rickye55](https://x.com/rickye55))
+### 案例 38: [把一个角色拆成 17 层要多少钱？](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@rickye55](https://x.com/rickye55))
+
+[查看原帖](https://x.com/rickye55/status/2130463088210047455)
 
 [返回案例画廊](../../README_zh-CN.md#case-38)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130462499057147905/vid/avc1/480x852/4s3x6dMy5Fjw-Y8r.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130462499057147905/vid/avc1/480x852/4s3x6dMy5Fjw-Y8r.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130462499057147905/img/kmzjvsgRThifPX9M.jpg" alt="把一个角色拆成 17 层要多少钱？"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130462499057147905/img/kmzjvsgRThifPX9M.jpg" alt="把一个角色拆成 17 层要多少钱？"></a>

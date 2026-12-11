@@ -1,5 +1,7 @@
 <a id="case-286"></a>
-### Case 286: [Compare neon-lit retro armor portraits](https://x.com/jeff_brito/status/2130753204337938805) (by [@jeff_brito](https://x.com/jeff_brito))
+### Case 286: [Compare neon-lit retro armor portraits](https://evolink.ai/nano-banana-3-prompts) (by [@jeff_brito](https://x.com/jeff_brito))
+
+[Original post](https://x.com/jeff_brito/status/2130753204337938805)
 
 [Back to Gallery](../README.md#case-286)
 
@@ -7,9 +9,9 @@
 
 Type: Evaluation | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753204337938805/image-1.jpg" alt="Compare neon-lit retro armor portraits">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753204337938805/image-1.jpg" alt="Compare neon-lit retro armor portraits"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753204337938805/image-2.jpg" alt="Compare neon-lit retro armor portraits">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753204337938805/image-2.jpg" alt="Compare neon-lit retro armor portraits"></a>
 
 ## Prompt
 

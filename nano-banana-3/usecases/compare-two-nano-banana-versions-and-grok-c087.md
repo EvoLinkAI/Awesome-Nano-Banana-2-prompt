@@ -1,5 +1,7 @@
 <a id="case-145"></a>
-### Case 145: [Compare two Nano Banana versions and Grok](https://x.com/rhedak1/status/2130458328312787375) ( by [@rhedak1](https://x.com/rhedak1))
+### Case 145: [Compare two Nano Banana versions and Grok](https://evolink.ai/nano-banana-3-prompts) ( by [@rhedak1](https://x.com/rhedak1))
+
+[Original post](https://x.com/rhedak1/status/2130458328312787375)
 
 [Back to Gallery](../README.md#case-145)
 
@@ -9,10 +11,10 @@
 
 Type: Evaluation | Date: 2026-12-09
 
-<img src="https://pbs.twimg.com/media/HZDoZJkaMAAfBxt.jpg" alt="Compare two Nano Banana versions and Grok">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDoZJkaMAAfBxt.jpg" alt="Compare two Nano Banana versions and Grok"></a>
 
-<img src="https://pbs.twimg.com/media/HZDobyKbEAADFW7.jpg" alt="Compare two Nano Banana versions and Grok">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDobyKbEAADFW7.jpg" alt="Compare two Nano Banana versions and Grok"></a>
 
-<img src="https://pbs.twimg.com/media/HZDoe59asAAU7tv.jpg" alt="Compare two Nano Banana versions and Grok">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDoe59asAAU7tv.jpg" alt="Compare two Nano Banana versions and Grok"></a>
 
-<img src="https://pbs.twimg.com/media/HZDq3iVagAE3Hos.jpg" alt="Compare two Nano Banana versions and Grok">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDq3iVagAE3Hos.jpg" alt="Compare two Nano Banana versions and Grok"></a>

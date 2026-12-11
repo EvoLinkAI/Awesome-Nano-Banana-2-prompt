@@ -1,5 +1,7 @@
 <a id="case-33"></a>
-### 案例 33: [用微距图呈现怀表机芯里的微缩城市](https://x.com/RezAIT00/status/2130350139990511650) ( 作者 [@RezAIT00](https://x.com/RezAIT00))
+### 案例 33: [用微距图呈现怀表机芯里的微缩城市](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@RezAIT00](https://x.com/RezAIT00))
+
+[查看原帖](https://x.com/RezAIT00/status/2130350139990511650)
 
 [返回案例画廊](../../README_zh-CN.md#case-33)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCFj_VWEAAQuXx.jpg" alt="用微距图呈现怀表机芯里的微缩城市">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCFj_VWEAAQuXx.jpg" alt="用微距图呈现怀表机芯里的微缩城市"></a>
 
-<img src="https://pbs.twimg.com/media/HZCFy4RXoAAXQaZ.jpg" alt="用微距图呈现怀表机芯里的微缩城市">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCFy4RXoAAXQaZ.jpg" alt="用微距图呈现怀表机芯里的微缩城市"></a>
 
 ## 原始提示词
 

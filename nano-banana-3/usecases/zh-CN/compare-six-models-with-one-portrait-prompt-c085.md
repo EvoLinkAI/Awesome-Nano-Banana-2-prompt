@@ -1,5 +1,7 @@
 <a id="case-12"></a>
-### 案例 12: [同一提示词对比六个图像模型](https://x.com/xulijian1994/status/2130468549370187948) ( 作者 [@xulijian1994](https://x.com/xulijian1994))
+### 案例 12: [同一提示词对比六个图像模型](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@xulijian1994](https://x.com/xulijian1994))
+
+[查看原帖](https://x.com/xulijian1994/status/2130468549370187948)
 
 [返回案例画廊](../../README_zh-CN.md#case-12)
 
@@ -9,17 +11,17 @@
 
 类型: Evaluation | 日期: 2026-12-09
 
-<img src="https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg" alt="同一提示词对比六个图像模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg" alt="同一提示词对比六个图像模型"></a>
 
-<img src="https://pbs.twimg.com/media/HZDxziZaoAALfdC.jpg" alt="同一提示词对比六个图像模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDxziZaoAALfdC.jpg" alt="同一提示词对比六个图像模型"></a>
 
-<img src="https://pbs.twimg.com/media/HZDx0MbaQAA59no.jpg" alt="同一提示词对比六个图像模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDx0MbaQAA59no.jpg" alt="同一提示词对比六个图像模型"></a>
 
-<img src="https://pbs.twimg.com/media/HZDx1BpawAAEITI.jpg" alt="同一提示词对比六个图像模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDx1BpawAAEITI.jpg" alt="同一提示词对比六个图像模型"></a>
 
-<img src="https://pbs.twimg.com/media/HZDx1rLbAAAg5SB.jpg" alt="同一提示词对比六个图像模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDx1rLbAAAg5SB.jpg" alt="同一提示词对比六个图像模型"></a>
 
-<img src="https://pbs.twimg.com/media/HZDx2ONaMAAKO0a.jpg" alt="同一提示词对比六个图像模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDx2ONaMAAKO0a.jpg" alt="同一提示词对比六个图像模型"></a>
 
 ## 原始提示词
 

@@ -1,5 +1,7 @@
 <a id="case-170"></a>
-### 案例 170: [给鲸鱼角色加上视线追踪和尾部摆动](https://x.com/evanpunk2077/status/2130585240984846843) (作者 [@evanpunk2077](https://x.com/evanpunk2077))
+### 案例 170: [给鲸鱼角色加上视线追踪和尾部摆动](https://evolink.ai/nano-banana-3-prompts) (作者 [@evanpunk2077](https://x.com/evanpunk2077))
+
+[查看原帖](https://x.com/evanpunk2077/status/2130585240984846843)
 
 [返回案例画廊](../../README_zh-CN.md#case-170)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130582785484259329/vid/avc1/1920x1080/l1FCgDvaPkfam1L8.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130582785484259329/vid/avc1/1920x1080/l1FCgDvaPkfam1L8.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130582785484259329/img/EpFv1OhsnvIw8dp7.jpg" alt="给鲸鱼角色加上视线追踪和尾部摆动"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130582785484259329/img/EpFv1OhsnvIw8dp7.jpg" alt="给鲸鱼角色加上视线追踪和尾部摆动"></a>

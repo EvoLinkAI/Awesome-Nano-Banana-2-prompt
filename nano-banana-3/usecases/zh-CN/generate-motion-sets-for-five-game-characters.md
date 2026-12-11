@@ -1,5 +1,7 @@
 <a id="case-183"></a>
-### 案例 183: [为五个游戏角色生成动作素材](https://x.com/solotop999/status/2130483077894083055) (作者 [@solotop999](https://x.com/solotop999))
+### 案例 183: [为五个游戏角色生成动作素材](https://evolink.ai/nano-banana-3-prompts) (作者 [@solotop999](https://x.com/solotop999))
+
+[查看原帖](https://x.com/solotop999/status/2130483077894083055)
 
 [返回案例画廊](../../README_zh-CN.md#case-183)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130482503131746304/vid/avc1/896x932/aLTOb9QigOU5JXEX.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130482503131746304/vid/avc1/896x932/aLTOb9QigOU5JXEX.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130482503131746304/img/fq_bv5xZVTTRz-Ps.jpg" alt="为五个游戏角色生成动作素材"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130482503131746304/img/fq_bv5xZVTTRz-Ps.jpg" alt="为五个游戏角色生成动作素材"></a>

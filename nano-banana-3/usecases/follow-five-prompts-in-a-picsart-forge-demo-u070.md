@@ -1,5 +1,7 @@
 <a id="case-24"></a>
-### Case 24: [Follow five prompts in a Picsart forge demo](https://x.com/Picsart/status/2130405579319599363) ( by [@Picsart](https://x.com/Picsart))
+### Case 24: [Follow five prompts in a Picsart forge demo](https://evolink.ai/nano-banana-3-prompts) ( by [@Picsart](https://x.com/Picsart))
+
+[Original post](https://x.com/Picsart/status/2130405579319599363)
 
 [Back to Gallery](../README.md#case-24)
 
@@ -11,7 +13,7 @@ Type: Demo | Date: 2026-12-08
 
 [Watch full video 1](https://video.twimg.com/amplify_video/2130404447708643328/vid/avc1/640x360/VWB_cuXt8cqlgn6u.mp4?tag=29)
 
-<a href="https://video.twimg.com/amplify_video/2130404447708643328/vid/avc1/640x360/VWB_cuXt8cqlgn6u.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2130404447708643328/img/ZKBOz-zaHM-CSA4c.jpg" alt="Follow five prompts in a Picsart forge demo"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130404447708643328/img/ZKBOz-zaHM-CSA4c.jpg" alt="Follow five prompts in a Picsart forge demo"></a>
 
 ## Original prompt
 

@@ -1,5 +1,7 @@
 <a id="case-49"></a>
-### 案例 49: [把一张图拆为 16 层，再重排构图](https://x.com/onofumi_AI/status/2130442739833868510) ( 作者 [@onofumi_AI](https://x.com/onofumi_AI))
+### 案例 49: [把一张图拆为 16 层，再重排构图](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@onofumi_AI](https://x.com/onofumi_AI))
+
+[查看原帖](https://x.com/onofumi_AI/status/2130442739833868510)
 
 [返回案例画廊](../../README_zh-CN.md#case-49)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130442694174687233/vid/avc1/640x360/9mnUgsq7DeJ_0NJs.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130442694174687233/vid/avc1/640x360/9mnUgsq7DeJ_0NJs.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130442694174687233/img/noynSH34DBIv__Ed.jpg" alt="把一张图拆为 16 层，再重排构图"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130442694174687233/img/noynSH34DBIv__Ed.jpg" alt="把一张图拆为 16 层，再重排构图"></a>

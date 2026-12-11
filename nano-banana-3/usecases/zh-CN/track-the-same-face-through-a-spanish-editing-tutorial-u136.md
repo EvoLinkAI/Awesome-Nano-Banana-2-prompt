@@ -1,5 +1,7 @@
 <a id="case-81"></a>
-### 案例 81: [五次编辑保留人脸的西语实操教程](https://x.com/jasp/status/2130367122408980655) ( 作者 [@jasp](https://x.com/jasp))
+### 案例 81: [五次编辑保留人脸的西语实操教程](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@jasp](https://x.com/jasp))
+
+[查看原帖](https://x.com/jasp/status/2130367122408980655)
 
 [返回案例画廊](../../README_zh-CN.md#case-81)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130366580089384960/vid/avc1/480x852/eP2pY9wZM_-rnhoX.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130366580089384960/vid/avc1/480x852/eP2pY9wZM_-rnhoX.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130366580089384960/img/1IDCjfaPH12qQUaE.jpg" alt="五次编辑保留人脸的西语实操教程"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130366580089384960/img/1IDCjfaPH12qQUaE.jpg" alt="五次编辑保留人脸的西语实操教程"></a>

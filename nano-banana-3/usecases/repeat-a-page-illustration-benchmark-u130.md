@@ -1,5 +1,7 @@
 <a id="case-163"></a>
-### Case 163: [Repeat a page-illustration benchmark](https://x.com/daromeon/status/2130369663637029190) ( by [@daromeon](https://x.com/daromeon))
+### Case 163: [Repeat a page-illustration benchmark](https://evolink.ai/nano-banana-3-prompts) ( by [@daromeon](https://x.com/daromeon))
+
+[Original post](https://x.com/daromeon/status/2130369663637029190)
 
 [Back to Gallery](../README.md#case-163)
 
@@ -9,6 +11,6 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCXWP3bwAAJueI.jpg" alt="Repeat a page-illustration benchmark">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCXWP3bwAAJueI.jpg" alt="Repeat a page-illustration benchmark"></a>
 
-<img src="https://pbs.twimg.com/media/HZCXe1PasAAawia.jpg" alt="Repeat a page-illustration benchmark">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCXe1PasAAawia.jpg" alt="Repeat a page-illustration benchmark"></a>

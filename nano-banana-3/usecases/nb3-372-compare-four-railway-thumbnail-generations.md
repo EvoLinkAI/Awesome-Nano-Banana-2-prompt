@@ -1,5 +1,7 @@
 <a id="case-372"></a>
-### Case 372: [Compare four railway thumbnail generations](https://x.com/AutoIntelliMode/status/2130795374747234660) (by [@AutoIntelliMode](https://x.com/AutoIntelliMode))
+### Case 372: [Compare four railway thumbnail generations](https://evolink.ai/nano-banana-3-prompts) (by [@AutoIntelliMode](https://x.com/AutoIntelliMode))
+
+[Original post](https://x.com/AutoIntelliMode/status/2130795374747234660)
 
 [Back to Gallery](../README.md#case-372)
 
@@ -7,4 +9,4 @@
 
 Type: Evaluation | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130795374747234660/image-1.jpg" alt="Compare four railway thumbnail generations">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130795374747234660/image-1.jpg" alt="Compare four railway thumbnail generations"></a>

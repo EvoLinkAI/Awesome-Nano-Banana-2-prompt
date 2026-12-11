@@ -1,5 +1,7 @@
 <a id="case-12"></a>
-### Case 12: [Compare six models with one portrait prompt](https://x.com/xulijian1994/status/2130468549370187948) ( by [@xulijian1994](https://x.com/xulijian1994))
+### Case 12: [Compare six models with one portrait prompt](https://evolink.ai/nano-banana-3-prompts) ( by [@xulijian1994](https://x.com/xulijian1994))
+
+[Original post](https://x.com/xulijian1994/status/2130468549370187948)
 
 [Back to Gallery](../README.md#case-12)
 
@@ -9,17 +11,17 @@
 
 Type: Evaluation | Date: 2026-12-09
 
-<img src="https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg" alt="Compare six models with one portrait prompt">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDxy0qbwAAsYwl.jpg" alt="Compare six models with one portrait prompt"></a>
 
-<img src="https://pbs.twimg.com/media/HZDxziZaoAALfdC.jpg" alt="Compare six models with one portrait prompt">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDxziZaoAALfdC.jpg" alt="Compare six models with one portrait prompt"></a>
 
-<img src="https://pbs.twimg.com/media/HZDx0MbaQAA59no.jpg" alt="Compare six models with one portrait prompt">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDx0MbaQAA59no.jpg" alt="Compare six models with one portrait prompt"></a>
 
-<img src="https://pbs.twimg.com/media/HZDx1BpawAAEITI.jpg" alt="Compare six models with one portrait prompt">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDx1BpawAAEITI.jpg" alt="Compare six models with one portrait prompt"></a>
 
-<img src="https://pbs.twimg.com/media/HZDx1rLbAAAg5SB.jpg" alt="Compare six models with one portrait prompt">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDx1rLbAAAg5SB.jpg" alt="Compare six models with one portrait prompt"></a>
 
-<img src="https://pbs.twimg.com/media/HZDx2ONaMAAKO0a.jpg" alt="Compare six models with one portrait prompt">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDx2ONaMAAKO0a.jpg" alt="Compare six models with one portrait prompt"></a>
 
 ## Original prompt
 

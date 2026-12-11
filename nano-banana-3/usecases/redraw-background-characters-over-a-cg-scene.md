@@ -1,5 +1,7 @@
 <a id="case-203"></a>
-### Case 203: [Redraw background characters over a CG scene](https://x.com/kyuukanba/status/2130618358379024397) (by [@kyuukanba](https://x.com/kyuukanba))
+### Case 203: [Redraw background characters over a CG scene](https://evolink.ai/nano-banana-3-prompts) (by [@kyuukanba](https://x.com/kyuukanba))
+
+[Original post](https://x.com/kyuukanba/status/2130618358379024397)
 
 [Back to Gallery](../README.md#case-203)
 
@@ -9,6 +11,6 @@
 
 Type: Demo | Date: 2026-12-09
 
-<img src="https://pbs.twimg.com/media/HZF5uO7bgAAeQ6n.jpg" alt="Redraw background characters over a CG scene">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZF5uO7bgAAeQ6n.jpg" alt="Redraw background characters over a CG scene"></a>
 
-<img src="https://pbs.twimg.com/media/HZF5eB_a4AAj821.jpg" alt="Redraw background characters over a CG scene">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZF5eB_a4AAj821.jpg" alt="Redraw background characters over a CG scene"></a>

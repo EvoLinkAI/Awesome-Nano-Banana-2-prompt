@@ -1,5 +1,7 @@
 <a id="case-157"></a>
-### 案例 157: [同提示词对照 Nano Banana 3 与 GPT Image 2.6](https://x.com/sab8a/status/2130400786631066040) ( 作者 [@sab8a](https://x.com/sab8a))
+### 案例 157: [同提示词对照 Nano Banana 3 与 GPT Image 2.6](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@sab8a](https://x.com/sab8a))
+
+[查看原帖](https://x.com/sab8a/status/2130400786631066040)
 
 [返回案例画廊](../../README_zh-CN.md#case-157)
 
@@ -9,6 +11,6 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZC0OBnbQAAy9GL.jpg" alt="同提示词对照 Nano Banana 3 与 GPT Image 2.6">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZC0OBnbQAAy9GL.jpg" alt="同提示词对照 Nano Banana 3 与 GPT Image 2.6"></a>
 
-<img src="https://pbs.twimg.com/media/HZC0OYuaEAAyEFV.jpg" alt="同提示词对照 Nano Banana 3 与 GPT Image 2.6">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZC0OYuaEAAyEFV.jpg" alt="同提示词对照 Nano Banana 3 与 GPT Image 2.6"></a>

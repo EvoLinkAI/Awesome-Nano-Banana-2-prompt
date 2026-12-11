@@ -1,5 +1,7 @@
 <a id="case-451"></a>
-### Case 451: [Transfer an illustration style to horseback riders](https://x.com/ttywisp/status/2130831898741965087) (by [@ttywisp](https://x.com/ttywisp))
+### Case 451: [Transfer an illustration style to horseback riders](https://evolink.ai/nano-banana-3-prompts) (by [@ttywisp](https://x.com/ttywisp))
+
+[Original post](https://x.com/ttywisp/status/2130831898741965087)
 
 [Back to Gallery](../README.md#case-451)
 
@@ -7,7 +9,7 @@
 
 Type: Demo | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831898741965087/image-1.png" alt="Transfer an illustration style to horseback riders">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130831898741965087/image-1.png" alt="Transfer an illustration style to horseback riders"></a>
 
 ## Prompt
 

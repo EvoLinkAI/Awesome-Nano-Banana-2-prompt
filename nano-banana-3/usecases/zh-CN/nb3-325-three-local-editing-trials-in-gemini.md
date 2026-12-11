@@ -1,5 +1,7 @@
 <a id="case-325"></a>
-### 案例 325: [Gemini 三组局部编辑实测](https://x.com/Nianhog/status/2130771762526994735) (作者 [@Nianhog](https://x.com/Nianhog))
+### 案例 325: [Gemini 三组局部编辑实测](https://evolink.ai/nano-banana-3-prompts) (作者 [@Nianhog](https://x.com/Nianhog))
+
+[查看原帖](https://x.com/Nianhog/status/2130771762526994735)
 
 [返回案例画廊](../../README_zh-CN.md#case-325)
 
@@ -9,6 +11,6 @@
 
 类型: Evaluation | 日期: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130771762526994735/image-1.jpg" alt="Gemini 三组局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130771762526994735/image-1.jpg" alt="Gemini 三组局部编辑实测"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130771762526994735/image-2.jpg" alt="Gemini 三组局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130771762526994735/image-2.jpg" alt="Gemini 三组局部编辑实测"></a>

@@ -1,5 +1,7 @@
 <a id="case-15"></a>
-### 案例 15: [按相同单图费用比较两种模型](https://x.com/simonecanciello/status/2130379137022075200) ( 作者 [@simonecanciello](https://x.com/simonecanciello))
+### 案例 15: [按相同单图费用比较两种模型](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@simonecanciello](https://x.com/simonecanciello))
+
+[查看原帖](https://x.com/simonecanciello/status/2130379137022075200)
 
 [返回案例画廊](../../README_zh-CN.md#case-15)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCgiD7XYAAYty8.jpg" alt="按相同单图费用比较两种模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgiD7XYAAYty8.jpg" alt="按相同单图费用比较两种模型"></a>
 
-<img src="https://pbs.twimg.com/media/HZCgiD5XoAAn0AA.jpg" alt="按相同单图费用比较两种模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgiD5XoAAn0AA.jpg" alt="按相同单图费用比较两种模型"></a>
 
 ## 原始提示词
 

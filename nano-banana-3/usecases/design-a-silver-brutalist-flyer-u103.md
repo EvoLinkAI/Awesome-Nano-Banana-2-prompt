@@ -1,5 +1,7 @@
 <a id="case-25"></a>
-### Case 25: [Design a silver-brutalist flyer](https://x.com/blueemi99/status/2130379485128134925) ( by [@blueemi99](https://x.com/blueemi99))
+### Case 25: [Design a silver-brutalist flyer](https://evolink.ai/nano-banana-3-prompts) ( by [@blueemi99](https://x.com/blueemi99))
+
+[Original post](https://x.com/blueemi99/status/2130379485128134925)
 
 [Back to Gallery](../README.md#case-25)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCgrwbXwAAHjWs.jpg" alt="Design a silver-brutalist flyer">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgrwbXwAAHjWs.jpg" alt="Design a silver-brutalist flyer"></a>
 
-<img src="https://pbs.twimg.com/media/HZCgtTpXsAAjHAm.jpg" alt="Design a silver-brutalist flyer">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgtTpXsAAjHAm.jpg" alt="Design a silver-brutalist flyer"></a>
 
 ## Original prompt
 

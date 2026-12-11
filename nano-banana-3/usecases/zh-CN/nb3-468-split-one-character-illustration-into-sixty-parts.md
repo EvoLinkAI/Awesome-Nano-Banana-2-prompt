@@ -1,5 +1,7 @@
 <a id="case-468"></a>
-### 案例 468: [同一角色立绘从 33 层拆到 60 层](https://x.com/pengx17/status/2130716495596626313) (作者 [@pengx17](https://x.com/pengx17))
+### 案例 468: [同一角色立绘从 33 层拆到 60 层](https://evolink.ai/nano-banana-3-prompts) (作者 [@pengx17](https://x.com/pengx17))
+
+[查看原帖](https://x.com/pengx17/status/2130716495596626313)
 
 [返回案例画廊](../../README_zh-CN.md#case-468)
 
@@ -9,4 +11,4 @@
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130716495596626313/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130716495596626313/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130716495596626313/poster-1.jpg" alt="同一角色立绘从 33 层拆到 60 层"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130716495596626313/poster-1.jpg" alt="同一角色立绘从 33 层拆到 60 层"></a>

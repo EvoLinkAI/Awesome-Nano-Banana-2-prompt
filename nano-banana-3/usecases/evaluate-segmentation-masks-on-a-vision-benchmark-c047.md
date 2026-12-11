@@ -1,5 +1,7 @@
 <a id="case-140"></a>
-### Case 140: [Evaluate segmentation masks on a vision benchmark](https://x.com/skalskip92/status/2130449930921844847) ( by [@skalskip92](https://x.com/skalskip92))
+### Case 140: [Evaluate segmentation masks on a vision benchmark](https://evolink.ai/nano-banana-3-prompts) ( by [@skalskip92](https://x.com/skalskip92))
+
+[Original post](https://x.com/skalskip92/status/2130449930921844847)
 
 [Back to Gallery](../README.md#case-140)
 
@@ -9,4 +11,4 @@
 
 Type: Benchmark | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZDe8bFXsAAX4eM.jpg" alt="Evaluate segmentation masks on a vision benchmark">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDe8bFXsAAX4eM.jpg" alt="Evaluate segmentation masks on a vision benchmark"></a>

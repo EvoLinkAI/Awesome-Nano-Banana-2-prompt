@@ -1,5 +1,7 @@
 <a id="case-1"></a>
-### 案例 1: [替换品牌或商品，重做广告摄影布景](https://x.com/AmirMushich/status/2130427864667615647) ( 作者 [@AmirMushich](https://x.com/AmirMushich))
+### 案例 1: [替换品牌或商品，重做广告摄影布景](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@AmirMushich](https://x.com/AmirMushich))
+
+[查看原帖](https://x.com/AmirMushich/status/2130427864667615647)
 
 [返回案例画廊](../../README_zh-CN.md#case-1)
 
@@ -9,23 +11,23 @@
 
 类型: Demo | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg" alt="替换品牌或商品，重做广告摄影布景">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg" alt="替换品牌或商品，重做广告摄影布景"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMajkXUAA_M1e.jpg" alt="替换品牌或商品，重做广告摄影布景">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMajkXUAA_M1e.jpg" alt="替换品牌或商品，重做广告摄影布景"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMapnXwAAHu3M.jpg" alt="替换品牌或商品，重做广告摄影布景">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMapnXwAAHu3M.jpg" alt="替换品牌或商品，重做广告摄影布景"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMaphWAAAZ9jT.jpg" alt="替换品牌或商品，重做广告摄影布景">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMaphWAAAZ9jT.jpg" alt="替换品牌或商品，重做广告摄影布景"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMapmWoAA5NfZ.jpg" alt="替换品牌或商品，重做广告摄影布景">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMapmWoAA5NfZ.jpg" alt="替换品牌或商品，重做广告摄影布景"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMalSXkAAWX3e.jpg" alt="替换品牌或商品，重做广告摄影布景">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMalSXkAAWX3e.jpg" alt="替换品牌或商品，重做广告摄影布景"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMaj_XUAAeg5H.jpg" alt="替换品牌或商品，重做广告摄影布景">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMaj_XUAAeg5H.jpg" alt="替换品牌或商品，重做广告摄影布景"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMaqGWUAA4Uo_.jpg" alt="替换品牌或商品，重做广告摄影布景">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMaqGWUAA4Uo_.jpg" alt="替换品牌或商品，重做广告摄影布景"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMt6HWAAA3Ft6.jpg" alt="替换品牌或商品，重做广告摄影布景">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMt6HWAAA3Ft6.jpg" alt="替换品牌或商品，重做广告摄影布景"></a>
 
 ## 原始提示词
 

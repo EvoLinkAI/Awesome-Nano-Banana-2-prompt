@@ -1,5 +1,7 @@
 <a id="case-171"></a>
-### Case 171: [Turn an illustration into a KomaRig avatar](https://x.com/iamai_omni/status/2130515288827592842) (by [@iamai_omni](https://x.com/iamai_omni))
+### Case 171: [Turn an illustration into a KomaRig avatar](https://evolink.ai/nano-banana-3-prompts) (by [@iamai_omni](https://x.com/iamai_omni))
+
+[Original post](https://x.com/iamai_omni/status/2130515288827592842)
 
 [Back to Gallery](../README.md#case-171)
 
@@ -9,4 +11,4 @@
 
 Type: Integration | Date: 2026-12-09
 
-<img src="https://pbs.twimg.com/media/HZEcVrCakAAROjQ.jpg" alt="Turn an illustration into a KomaRig avatar">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZEcVrCakAAROjQ.jpg" alt="Turn an illustration into a KomaRig avatar"></a>

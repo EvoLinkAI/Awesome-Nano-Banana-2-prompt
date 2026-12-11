@@ -1,5 +1,7 @@
 <a id="case-16"></a>
-### 案例 16: [游戏少女卧室人像：新版和二代谁更接近设定？](https://x.com/Just_sharon7/status/2130379048442593657) ( 作者 [@Just_sharon7](https://x.com/Just_sharon7))
+### 案例 16: [游戏少女卧室人像：新版和二代谁更接近设定？](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@Just_sharon7](https://x.com/Just_sharon7))
+
+[查看原帖](https://x.com/Just_sharon7/status/2130379048442593657)
 
 [返回案例画廊](../../README_zh-CN.md#case-16)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCgUyeWAAASXo6.jpg" alt="游戏少女卧室人像：新版和二代谁更接近设定？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgUyeWAAASXo6.jpg" alt="游戏少女卧室人像：新版和二代谁更接近设定？"></a>
 
-<img src="https://pbs.twimg.com/media/HZCgWEWWQAA0ZsA.jpg" alt="游戏少女卧室人像：新版和二代谁更接近设定？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgWEWWQAA0ZsA.jpg" alt="游戏少女卧室人像：新版和二代谁更接近设定？"></a>
 
 ## 原始提示词
 

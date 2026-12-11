@@ -1,5 +1,7 @@
 <a id="case-138"></a>
-### Case 138: [Solve the same maze in two image models](https://x.com/ishuagra02/status/2130358937799082340) ( by [@ishuagra02](https://x.com/ishuagra02))
+### Case 138: [Solve the same maze in two image models](https://evolink.ai/nano-banana-3-prompts) ( by [@ishuagra02](https://x.com/ishuagra02))
+
+[Original post](https://x.com/ishuagra02/status/2130358937799082340)
 
 [Back to Gallery](../README.md#case-138)
 
@@ -9,6 +11,6 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCMzwcW4AAKpMd.png" alt="Solve the same maze in two image models">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCMzwcW4AAKpMd.png" alt="Solve the same maze in two image models"></a>
 
-<img src="https://pbs.twimg.com/media/HZCM1hvXYAAEGXf.jpg" alt="Solve the same maze in two image models">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCM1hvXYAAEGXf.jpg" alt="Solve the same maze in two image models"></a>

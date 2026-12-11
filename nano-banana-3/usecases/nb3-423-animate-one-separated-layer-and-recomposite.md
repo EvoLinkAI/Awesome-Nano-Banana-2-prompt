@@ -1,5 +1,7 @@
 <a id="case-423"></a>
-### Case 423: [Animate one separated layer and recomposite](https://x.com/nakazakifam/status/2130817583079186943) (by [@nakazakifam](https://x.com/nakazakifam))
+### Case 423: [Animate one separated layer and recomposite](https://evolink.ai/nano-banana-3-prompts) (by [@nakazakifam](https://x.com/nakazakifam))
+
+[Original post](https://x.com/nakazakifam/status/2130817583079186943)
 
 [Back to Gallery](../README.md#case-423)
 
@@ -9,4 +11,4 @@ Type: Integration | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817583079186943/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817583079186943/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817583079186943/poster-1.jpg" alt="Animate one separated layer and recomposite"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130817583079186943/poster-1.jpg" alt="Animate one separated layer and recomposite"></a>

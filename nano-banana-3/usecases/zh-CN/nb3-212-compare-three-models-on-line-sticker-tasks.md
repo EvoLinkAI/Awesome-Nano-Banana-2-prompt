@@ -1,5 +1,7 @@
 <a id="case-212"></a>
-### 案例 212: [对比三款模型的 LINE 贴纸制作](https://x.com/CartonnageArt_Y/status/2130698737785954728) (作者 [@CartonnageArt_Y](https://x.com/CartonnageArt_Y))
+### 案例 212: [对比三款模型的 LINE 贴纸制作](https://evolink.ai/nano-banana-3-prompts) (作者 [@CartonnageArt_Y](https://x.com/CartonnageArt_Y))
+
+[查看原帖](https://x.com/CartonnageArt_Y/status/2130698737785954728)
 
 [返回案例画廊](../../README_zh-CN.md#case-212)
 
@@ -9,13 +11,13 @@
 
 类型: Evaluation | 日期: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-1.jpg" alt="对比三款模型的 LINE 贴纸制作">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-1.jpg" alt="对比三款模型的 LINE 贴纸制作"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-2.jpg" alt="对比三款模型的 LINE 贴纸制作">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-2.jpg" alt="对比三款模型的 LINE 贴纸制作"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-3.jpg" alt="对比三款模型的 LINE 贴纸制作">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-3.jpg" alt="对比三款模型的 LINE 贴纸制作"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-4.jpg" alt="对比三款模型的 LINE 贴纸制作">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-4.jpg" alt="对比三款模型的 LINE 贴纸制作"></a>
 
 ## 提示词
 

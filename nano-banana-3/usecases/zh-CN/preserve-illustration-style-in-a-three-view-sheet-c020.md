@@ -1,5 +1,7 @@
 <a id="case-45"></a>
-### 案例 45: [做三视图时，怎样减少画风变化？](https://x.com/npressoworks/status/2130443864981053478) ( 作者 [@npressoworks](https://x.com/npressoworks))
+### 案例 45: [做三视图时，怎样减少画风变化？](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@npressoworks](https://x.com/npressoworks))
+
+[查看原帖](https://x.com/npressoworks/status/2130443864981053478)
 
 [返回案例画廊](../../README_zh-CN.md#case-45)
 
@@ -9,8 +11,8 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZDaKmCbQAAYF74.jpg" alt="做三视图时，怎样减少画风变化？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDaKmCbQAAYF74.jpg" alt="做三视图时，怎样减少画风变化？"></a>
 
-<img src="https://pbs.twimg.com/media/HZDaOjNaUAAB4zP.jpg" alt="做三视图时，怎样减少画风变化？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDaOjNaUAAB4zP.jpg" alt="做三视图时，怎样减少画风变化？"></a>
 
-<img src="https://pbs.twimg.com/media/HZDacQMagAAOLdv.jpg" alt="做三视图时，怎样减少画风变化？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDacQMagAAOLdv.jpg" alt="做三视图时，怎样减少画风变化？"></a>

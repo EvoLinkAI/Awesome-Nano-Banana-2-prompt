@@ -1,5 +1,7 @@
 <a id="case-55"></a>
-### 案例 55: [可编辑 SVG 的独立试用](https://x.com/ai_for_success/status/2130471932500017223) ( 作者 [@ai_for_success](https://x.com/ai_for_success))
+### 案例 55: [可编辑 SVG 的独立试用](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@ai_for_success](https://x.com/ai_for_success))
+
+[查看原帖](https://x.com/ai_for_success/status/2130471932500017223)
 
 [返回案例画廊](../../README_zh-CN.md#case-55)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130471592803311616/vid/avc1/640x360/zXhLaTWaz27847zX.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130471592803311616/vid/avc1/640x360/zXhLaTWaz27847zX.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130471592803311616/img/Z6MICQIDl7q9yRey.jpg" alt="可编辑 SVG 的独立试用"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130471592803311616/img/Z6MICQIDl7q9yRey.jpg" alt="可编辑 SVG 的独立试用"></a>

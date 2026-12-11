@@ -1,5 +1,7 @@
 <a id="case-302"></a>
-### Case 302: [Edit book-cover text in an exported SVG](https://x.com/NirDiamantAI/status/2130762068970082385) (by [@NirDiamantAI](https://x.com/NirDiamantAI))
+### Case 302: [Edit book-cover text in an exported SVG](https://evolink.ai/nano-banana-3-prompts) (by [@NirDiamantAI](https://x.com/NirDiamantAI))
+
+[Original post](https://x.com/NirDiamantAI/status/2130762068970082385)
 
 [Back to Gallery](../README.md#case-302)
 
@@ -9,4 +11,4 @@ Type: Demo | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130762068970082385/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130762068970082385/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130762068970082385/poster-1.jpg" alt="Edit book-cover text in an exported SVG"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130762068970082385/poster-1.jpg" alt="Edit book-cover text in an exported SVG"></a>

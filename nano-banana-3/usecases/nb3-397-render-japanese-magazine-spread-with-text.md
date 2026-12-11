@@ -1,5 +1,7 @@
 <a id="case-397"></a>
-### Case 397: [Render Japanese magazine spread with text](https://x.com/toshikaz55/status/2130806126996590868) (by [@toshikaz55](https://x.com/toshikaz55))
+### Case 397: [Render Japanese magazine spread with text](https://evolink.ai/nano-banana-3-prompts) (by [@toshikaz55](https://x.com/toshikaz55))
+
+[Original post](https://x.com/toshikaz55/status/2130806126996590868)
 
 [Back to Gallery](../README.md#case-397)
 
@@ -7,7 +9,7 @@
 
 Type: Demo | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130806126996590868/image-1.jpg" alt="Render Japanese magazine spread with text">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130806126996590868/image-1.jpg" alt="Render Japanese magazine spread with text"></a>
 
 ## Prompt
 

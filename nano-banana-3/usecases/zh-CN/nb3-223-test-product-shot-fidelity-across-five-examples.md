@@ -1,5 +1,7 @@
 <a id="case-223"></a>
-### 案例 223: [对比五组商品图的细节保真](https://x.com/spect3ral/status/2130701511420461338) (作者 [@spect3ral](https://x.com/spect3ral))
+### 案例 223: [对比五组商品图的细节保真](https://evolink.ai/nano-banana-3-prompts) (作者 [@spect3ral](https://x.com/spect3ral))
+
+[查看原帖](https://x.com/spect3ral/status/2130701511420461338)
 
 [返回案例画廊](../../README_zh-CN.md#case-223)
 
@@ -9,4 +11,4 @@
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/poster-1.jpg" alt="对比五组商品图的细节保真"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/poster-1.jpg" alt="对比五组商品图的细节保真"></a>

@@ -1,5 +1,7 @@
 <a id="case-32"></a>
-### 案例 32: [室内自拍双模型对照](https://x.com/Bhavani_00007/status/2130355094504046741) ( 作者 [@Bhavani_00007](https://x.com/Bhavani_00007))
+### 案例 32: [室内自拍双模型对照](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@Bhavani_00007](https://x.com/Bhavani_00007))
+
+[查看原帖](https://x.com/Bhavani_00007/status/2130355094504046741)
 
 [返回案例画廊](../../README_zh-CN.md#case-32)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCJ4eOaQAAp5M5.jpg" alt="室内自拍双模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCJ4eOaQAAp5M5.jpg" alt="室内自拍双模型对照"></a>
 
-<img src="https://pbs.twimg.com/media/HZCJ7i-aIAAdier.jpg" alt="室内自拍双模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCJ7i-aIAAdier.jpg" alt="室内自拍双模型对照"></a>
 
 ## 原始提示词
 

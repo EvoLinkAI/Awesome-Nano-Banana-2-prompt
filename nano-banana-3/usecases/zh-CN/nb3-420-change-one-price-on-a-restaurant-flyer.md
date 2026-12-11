@@ -1,5 +1,7 @@
 <a id="case-420"></a>
-### 案例 420: [只修改餐厅传单上的一个价格](https://x.com/kicdcry/status/2130815003389542484) (作者 [@kicdcry](https://x.com/kicdcry))
+### 案例 420: [只修改餐厅传单上的一个价格](https://evolink.ai/nano-banana-3-prompts) (作者 [@kicdcry](https://x.com/kicdcry))
+
+[查看原帖](https://x.com/kicdcry/status/2130815003389542484)
 
 [返回案例画廊](../../README_zh-CN.md#case-420)
 
@@ -9,7 +11,7 @@
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/poster-1.jpg" alt="只修改餐厅传单上的一个价格"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130815003389542484/poster-1.jpg" alt="只修改餐厅传单上的一个价格"></a>
 
 ## 提示词
 

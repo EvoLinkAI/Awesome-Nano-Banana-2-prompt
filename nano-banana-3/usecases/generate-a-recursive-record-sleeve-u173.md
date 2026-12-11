@@ -1,5 +1,7 @@
 <a id="case-31"></a>
-### Case 31: [Generate a recursive record sleeve](https://x.com/fofrAI/status/2130355228239122825) ( by [@fofrAI](https://x.com/fofrAI))
+### Case 31: [Generate a recursive record sleeve](https://evolink.ai/nano-banana-3-prompts) ( by [@fofrAI](https://x.com/fofrAI))
+
+[Original post](https://x.com/fofrAI/status/2130355228239122825)
 
 [Back to Gallery](../README.md#case-31)
 
@@ -9,7 +11,7 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg" alt="Generate a recursive record sleeve">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCIrzeW8AAbPR5.jpg" alt="Generate a recursive record sleeve"></a>
 
 ## Original prompt
 

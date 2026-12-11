@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Trois skills pour agents qui transforment Nano Banana 3 en résultat fini. Collez une commande dans Claude Code, Codex, Cursor ou un autre agent de code, puis dites-lui ce que vous voulez créer.
+Quatre skills pour agents qui transforment Nano Banana 3 en résultat fini. Collez une commande dans Claude Code, Codex, Cursor ou un autre agent de code, puis dites-lui ce que vous voulez créer.
 
 **🌐 Site en parallaxe** : à partir d’un brief ou d’une image, un site 2.5D en 4K qui s’anime au défilement.
 
@@ -49,6 +49,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+```
+
+**🛍️ Kit d'images e-commerce** : un produit devient un kit complet pour votre boutique. Nano Banana 3 crée la photo principale, la découpe en calques modifiables, place le produit dans de nouveaux décors avec de vraies ombres et retouche les variantes sur la même photo ; la skill met ensuite en page 12 pages produit et 10 variantes publicitaires (3:4 / 1:1 / 9:16), textes et prix modifiables.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
 ```
 
 Tous en une seule commande :

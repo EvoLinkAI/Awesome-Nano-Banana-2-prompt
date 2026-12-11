@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-三個 Agent Skill，用 Nano Banana 3 直接做出成品。把指令貼進 Claude Code、Codex、Cursor 或其他程式開發 Agent，再告訴它要做什麼。
+四個 Agent Skill，用 Nano Banana 3 直接做出成品。把指令貼進 Claude Code、Codex、Cursor 或其他程式開發 Agent，再告訴它要做什麼。
 
 **🌐 視差網站**：給一段需求或一張圖，做出會隨捲動變化的 4K 2.5D 視差網站。
 
@@ -50,6 +50,14 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
 ```
+
+**🛍️ 電商整套圖**：給一個產品，出一整套商店素材。Nano Banana 3 生成主圖，把主圖拆成可編輯圖層，把產品連同真實陰影放進新背景，在同一張圖上改出變體；再排成 12 張詳情頁和 10 張投放廣告圖（3:4 / 1:1 / 9:16），文案和價格都能改。
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+```
+
+<p align="center"><img src="skills/nano-banana-ecom-layers/examples/yuguang-candle-zh/overview.jpg" alt="一個虛構蠟燭品牌的 12 張詳情頁和 10 張投放廣告圖，每張畫面都是 Nano Banana 3 產出的整張照片" width="100%"></p>
 
 一條指令裝全部：
 

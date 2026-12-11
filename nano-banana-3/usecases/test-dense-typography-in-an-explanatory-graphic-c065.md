@@ -1,5 +1,7 @@
 <a id="case-121"></a>
-### Case 121: [Test dense typography in an explanatory graphic](https://x.com/Majin_AppSheet/status/2130444242925617457) ( by [@Majin_AppSheet](https://x.com/Majin_AppSheet))
+### Case 121: [Test dense typography in an explanatory graphic](https://evolink.ai/nano-banana-3-prompts) ( by [@Majin_AppSheet](https://x.com/Majin_AppSheet))
+
+[Original post](https://x.com/Majin_AppSheet/status/2130444242925617457)
 
 [Back to Gallery](../README.md#case-121)
 
@@ -9,4 +11,4 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZDbv19aIAAqc9X.jpg" alt="Test dense typography in an explanatory graphic">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDbv19aIAAqc9X.jpg" alt="Test dense typography in an explanatory graphic"></a>

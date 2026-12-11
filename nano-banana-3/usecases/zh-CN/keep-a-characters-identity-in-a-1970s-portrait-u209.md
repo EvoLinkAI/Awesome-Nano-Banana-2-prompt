@@ -1,5 +1,7 @@
 <a id="case-34"></a>
-### 案例 34: [保持角色身份的 1970 年代造型对照](https://x.com/SahilPanhotra/status/2130349850973933890) ( 作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
+### 案例 34: [保持角色身份的 1970 年代造型对照](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
+
+[查看原帖](https://x.com/SahilPanhotra/status/2130349850973933890)
 
 [返回案例画廊](../../README_zh-CN.md#case-34)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg" alt="保持角色身份的 1970 年代造型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg" alt="保持角色身份的 1970 年代造型对照"></a>
 
-<img src="https://pbs.twimg.com/media/HZCFyOLacAA80N7.jpg" alt="保持角色身份的 1970 年代造型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCFyOLacAA80N7.jpg" alt="保持角色身份的 1970 年代造型对照"></a>
 
 ## 原始提示词
 

@@ -1,5 +1,7 @@
 <a id="case-471"></a>
-### Case 471: [Swap the brand in a vertical film template](https://x.com/AmirMushich/status/2130669294908277159) (by [@AmirMushich](https://x.com/AmirMushich))
+### Case 471: [Swap the brand in a vertical film template](https://evolink.ai/nano-banana-3-prompts) (by [@AmirMushich](https://x.com/AmirMushich))
+
+[Original post](https://x.com/AmirMushich/status/2130669294908277159)
 
 [Back to Gallery](../README.md#case-471)
 
@@ -9,7 +11,7 @@ Type: Tutorial | Date: 2026-12-09
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130669294908277159/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130669294908277159/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130669294908277159/poster-1.jpg" alt="Swap the brand in a vertical film template"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130669294908277159/poster-1.jpg" alt="Swap the brand in a vertical film template"></a>
 
 ## Original prompt
 

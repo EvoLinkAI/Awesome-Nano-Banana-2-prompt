@@ -1,5 +1,7 @@
 <a id="case-36"></a>
-### 案例 36: [让模型展示写实、风格切换与幽默](https://x.com/chetaslua/status/2130344335061454889) ( 作者 [@chetaslua](https://x.com/chetaslua))
+### 案例 36: [让模型展示写实、风格切换与幽默](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@chetaslua](https://x.com/chetaslua))
+
+[查看原帖](https://x.com/chetaslua/status/2130344335061454889)
 
 [返回案例画廊](../../README_zh-CN.md#case-36)
 
@@ -9,7 +11,7 @@
 
 类型: Demo | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCAYEZa0AAg0p3.jpg" alt="让模型展示写实、风格切换与幽默">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCAYEZa0AAg0p3.jpg" alt="让模型展示写实、风格切换与幽默"></a>
 
 ## 原始提示词
 

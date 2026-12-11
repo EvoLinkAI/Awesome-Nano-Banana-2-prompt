@@ -1,5 +1,7 @@
 <a id="case-15"></a>
-### Case 15: [Compare twilight portraits at the author’s stated per-image cost](https://x.com/simonecanciello/status/2130379137022075200) ( by [@simonecanciello](https://x.com/simonecanciello))
+### Case 15: [Compare twilight portraits at the author’s stated per-image cost](https://evolink.ai/nano-banana-3-prompts) ( by [@simonecanciello](https://x.com/simonecanciello))
+
+[Original post](https://x.com/simonecanciello/status/2130379137022075200)
 
 [Back to Gallery](../README.md#case-15)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCgiD7XYAAYty8.jpg" alt="Compare twilight portraits at the author’s stated per-image cost">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgiD7XYAAYty8.jpg" alt="Compare twilight portraits at the author’s stated per-image cost"></a>
 
-<img src="https://pbs.twimg.com/media/HZCgiD5XoAAn0AA.jpg" alt="Compare twilight portraits at the author’s stated per-image cost">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCgiD5XoAAn0AA.jpg" alt="Compare twilight portraits at the author’s stated per-image cost"></a>
 
 ## Original prompt
 

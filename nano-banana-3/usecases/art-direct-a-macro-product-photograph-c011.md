@@ -1,5 +1,7 @@
 <a id="case-1"></a>
-### Case 1: [Art-direct a macro product photograph](https://x.com/AmirMushich/status/2130427864667615647) ( by [@AmirMushich](https://x.com/AmirMushich))
+### Case 1: [Art-direct a macro product photograph](https://evolink.ai/nano-banana-3-prompts) ( by [@AmirMushich](https://x.com/AmirMushich))
+
+[Original post](https://x.com/AmirMushich/status/2130427864667615647)
 
 [Back to Gallery](../README.md#case-1)
 
@@ -9,23 +11,23 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg" alt="Art-direct a macro product photograph">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMajrWQAA0LJ7.jpg" alt="Art-direct a macro product photograph"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMajkXUAA_M1e.jpg" alt="Art-direct a macro product photograph">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMajkXUAA_M1e.jpg" alt="Art-direct a macro product photograph"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMapnXwAAHu3M.jpg" alt="Art-direct a macro product photograph">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMapnXwAAHu3M.jpg" alt="Art-direct a macro product photograph"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMaphWAAAZ9jT.jpg" alt="Art-direct a macro product photograph">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMaphWAAAZ9jT.jpg" alt="Art-direct a macro product photograph"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMapmWoAA5NfZ.jpg" alt="Art-direct a macro product photograph">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMapmWoAA5NfZ.jpg" alt="Art-direct a macro product photograph"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMalSXkAAWX3e.jpg" alt="Art-direct a macro product photograph">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMalSXkAAWX3e.jpg" alt="Art-direct a macro product photograph"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMaj_XUAAeg5H.jpg" alt="Art-direct a macro product photograph">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMaj_XUAAeg5H.jpg" alt="Art-direct a macro product photograph"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMaqGWUAA4Uo_.jpg" alt="Art-direct a macro product photograph">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMaqGWUAA4Uo_.jpg" alt="Art-direct a macro product photograph"></a>
 
-<img src="https://pbs.twimg.com/media/HZDMt6HWAAA3Ft6.jpg" alt="Art-direct a macro product photograph">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDMt6HWAAA3Ft6.jpg" alt="Art-direct a macro product photograph"></a>
 
 ## Original prompt
 

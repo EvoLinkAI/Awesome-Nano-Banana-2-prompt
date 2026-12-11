@@ -1,5 +1,7 @@
 <a id="case-133"></a>
-### 案例 133: [服饰创作控制试跑](https://x.com/thebuggeddev/status/2130352585639112768) ( 作者 [@thebuggeddev](https://x.com/thebuggeddev))
+### 案例 133: [服饰创作控制试跑](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@thebuggeddev](https://x.com/thebuggeddev))
+
+[查看原帖](https://x.com/thebuggeddev/status/2130352585639112768)
 
 [返回案例画廊](../../README_zh-CN.md#case-133)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130351597410758656/vid/avc1/640x360/VvCeD3nhqo7eay66.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130351597410758656/vid/avc1/640x360/VvCeD3nhqo7eay66.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130351597410758656/img/RTKPyVOTE761n5Mv.jpg" alt="服饰创作控制试跑"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130351597410758656/img/RTKPyVOTE761n5Mv.jpg" alt="服饰创作控制试跑"></a>

@@ -1,5 +1,7 @@
 <a id="case-261"></a>
-### Case 261: [Generate a sprite sheet and encoded sound together](https://x.com/fofrAI/status/2130742061485711704) (by [@fofrAI](https://x.com/fofrAI))
+### Case 261: [Generate a sprite sheet and encoded sound together](https://evolink.ai/nano-banana-3-prompts) (by [@fofrAI](https://x.com/fofrAI))
+
+[Original post](https://x.com/fofrAI/status/2130742061485711704)
 
 [Back to Gallery](../README.md#case-261)
 
@@ -11,15 +13,15 @@ Type: Tutorial | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/poster-1.jpg" alt="Generate a sprite sheet and encoded sound together"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/poster-1.jpg" alt="Generate a sprite sheet and encoded sound together"></a>
 
 [Watch full video 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/video-2.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/video-2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/poster-2.jpg" alt="Generate a sprite sheet and encoded sound together"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/poster-2.jpg" alt="Generate a sprite sheet and encoded sound together"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/image-1.jpg" alt="Generate a sprite sheet and encoded sound together">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/image-1.jpg" alt="Generate a sprite sheet and encoded sound together"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/image-2.jpg" alt="Generate a sprite sheet and encoded sound together">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/image-2.jpg" alt="Generate a sprite sheet and encoded sound together"></a>
 
 ## Prompt
 

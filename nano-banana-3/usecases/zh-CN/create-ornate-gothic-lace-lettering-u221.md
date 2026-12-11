@@ -1,5 +1,7 @@
 <a id="case-35"></a>
-### 案例 35: [带透明网眼的哥特式蕾丝文字](https://x.com/nmatares/status/2130348780839215546) ( 作者 [@nmatares](https://x.com/nmatares))
+### 案例 35: [带透明网眼的哥特式蕾丝文字](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@nmatares](https://x.com/nmatares))
+
+[查看原帖](https://x.com/nmatares/status/2130348780839215546)
 
 [返回案例画廊](../../README_zh-CN.md#case-35)
 
@@ -9,7 +11,7 @@
 
 类型: Demo | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZATh7NaIAAsnTs.jpg" alt="带透明网眼的哥特式蕾丝文字">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZATh7NaIAAsnTs.jpg" alt="带透明网眼的哥特式蕾丝文字"></a>
 
 ## 原始提示词
 

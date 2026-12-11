@@ -1,5 +1,7 @@
 <a id="case-250"></a>
-### 案例 250: [星舰驾驶舱数据图重打光](https://x.com/ALSK_ai/status/2130707662077898957) (作者 [@ALSK_ai](https://x.com/ALSK_ai))
+### 案例 250: [星舰驾驶舱数据图重打光](https://evolink.ai/nano-banana-3-prompts) (作者 [@ALSK_ai](https://x.com/ALSK_ai))
+
+[查看原帖](https://x.com/ALSK_ai/status/2130707662077898957)
 
 [返回案例画廊](../../README_zh-CN.md#case-250)
 
@@ -9,13 +11,13 @@
 
 类型: Benchmark | 日期: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-1.jpg" alt="星舰驾驶舱数据图重打光">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-1.jpg" alt="星舰驾驶舱数据图重打光"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-2.jpg" alt="星舰驾驶舱数据图重打光">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-2.jpg" alt="星舰驾驶舱数据图重打光"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-3.jpg" alt="星舰驾驶舱数据图重打光">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-3.jpg" alt="星舰驾驶舱数据图重打光"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-4.jpg" alt="星舰驾驶舱数据图重打光">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130707662077898957/image-4.jpg" alt="星舰驾驶舱数据图重打光"></a>
 
 ## 提示词
 

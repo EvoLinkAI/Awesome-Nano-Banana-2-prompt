@@ -1,5 +1,7 @@
 <a id="case-200"></a>
-### 案例 200: [对照引用原帖查看漫画成图](https://x.com/XMihura/status/2130345158587597294) (作者 [@XMihura](https://x.com/XMihura))
+### 案例 200: [对照引用原帖查看漫画成图](https://evolink.ai/nano-banana-3-prompts) (作者 [@XMihura](https://x.com/XMihura))
+
+[查看原帖](https://x.com/XMihura/status/2130345158587597294)
 
 [返回案例画廊](../../README_zh-CN.md#case-200)
 
@@ -11,4 +13,4 @@
 
 类型: Demo | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCBcORXQAAp3ge.jpg" alt="对照引用原帖查看漫画成图">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCBcORXQAAp3ge.jpg" alt="对照引用原帖查看漫画成图"></a>

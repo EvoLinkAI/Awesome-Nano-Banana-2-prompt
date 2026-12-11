@@ -1,5 +1,7 @@
 <a id="case-113"></a>
-### 案例 113: [Antigravity 中用 Neon 和 Nano Banana 3 反复迭代网页](https://x.com/thtbee_/status/2130385636813377705) ( 作者 [@thtbee_](https://x.com/thtbee_))
+### 案例 113: [Antigravity 中用 Neon 和 Nano Banana 3 反复迭代网页](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@thtbee_](https://x.com/thtbee_))
+
+[查看原帖](https://x.com/thtbee_/status/2130385636813377705)
 
 [返回案例画廊](../../README_zh-CN.md#case-113)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130383220827140096/vid/avc1/640x360/xl6lSH3-OQXueDcn.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130383220827140096/vid/avc1/640x360/xl6lSH3-OQXueDcn.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130383220827140096/img/nBBtrnrauHqF4GC3.jpg" alt="Antigravity 中用 Neon 和 Nano Banana 3 反复迭代网页"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130383220827140096/img/nBBtrnrauHqF4GC3.jpg" alt="Antigravity 中用 Neon 和 Nano Banana 3 反复迭代网页"></a>

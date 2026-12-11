@@ -1,5 +1,7 @@
 <a id="case-389"></a>
-### 案例 389: [对照三代与 GPT 的抓拍人像](https://x.com/AdventureGenAI/status/2130802364919451969) (作者 [@AdventureGenAI](https://x.com/AdventureGenAI))
+### 案例 389: [对照三代与 GPT 的抓拍人像](https://evolink.ai/nano-banana-3-prompts) (作者 [@AdventureGenAI](https://x.com/AdventureGenAI))
+
+[查看原帖](https://x.com/AdventureGenAI/status/2130802364919451969)
 
 [返回案例画廊](../../README_zh-CN.md#case-389)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802364919451969/image-1.jpg" alt="对照三代与 GPT 的抓拍人像">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802364919451969/image-1.jpg" alt="对照三代与 GPT 的抓拍人像"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802364919451969/image-2.jpg" alt="对照三代与 GPT 的抓拍人像">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130802364919451969/image-2.jpg" alt="对照三代与 GPT 的抓拍人像"></a>
 
 ## 提示词
 

@@ -1,5 +1,7 @@
 <a id="case-28"></a>
-### 案例 28: [夜间后排自拍双模型对照](https://x.com/Octoberry/status/2130376200535322638) ( 作者 [@Octoberry](https://x.com/Octoberry))
+### 案例 28: [夜间后排自拍双模型对照](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@Octoberry](https://x.com/Octoberry))
+
+[查看原帖](https://x.com/Octoberry/status/2130376200535322638)
 
 [返回案例画廊](../../README_zh-CN.md#case-28)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCd1a_WcAAuHYz.jpg" alt="夜间后排自拍双模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCd1a_WcAAuHYz.jpg" alt="夜间后排自拍双模型对照"></a>
 
-<img src="https://pbs.twimg.com/media/HZCd2yyWQAAHD6r.jpg" alt="夜间后排自拍双模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCd2yyWQAAHD6r.jpg" alt="夜间后排自拍双模型对照"></a>
 
 ## 原始提示词
 

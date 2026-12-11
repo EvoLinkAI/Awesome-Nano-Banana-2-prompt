@@ -1,5 +1,7 @@
 <a id="case-8"></a>
-### Case 8: [Generate pages from an imaginary photography book](https://x.com/fofrAI/status/2130381776535347616) ( by [@fofrAI](https://x.com/fofrAI))
+### Case 8: [Generate pages from an imaginary photography book](https://evolink.ai/nano-banana-3-prompts) ( by [@fofrAI](https://x.com/fofrAI))
+
+[Original post](https://x.com/fofrAI/status/2130381776535347616)
 
 [Back to Gallery](../README.md#case-8)
 
@@ -9,21 +11,21 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCh6-BWoAAtbfb.jpg" alt="Generate pages from an imaginary photography book">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCh6-BWoAAtbfb.jpg" alt="Generate pages from an imaginary photography book"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiBZWWcAE5UdK.jpg" alt="Generate pages from an imaginary photography book">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiBZWWcAE5UdK.jpg" alt="Generate pages from an imaginary photography book"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiHvyXwAADcAZ.jpg" alt="Generate pages from an imaginary photography book">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiHvyXwAADcAZ.jpg" alt="Generate pages from an imaginary photography book"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiPDLXUAAjxjb.jpg" alt="Generate pages from an imaginary photography book">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiPDLXUAAjxjb.jpg" alt="Generate pages from an imaginary photography book"></a>
 
-<img src="https://pbs.twimg.com/media/HZCiiqJXMAAg8y_.jpg" alt="Generate pages from an imaginary photography book">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCiiqJXMAAg8y_.jpg" alt="Generate pages from an imaginary photography book"></a>
 
-<img src="https://pbs.twimg.com/media/HZCipq8XYAE7m39.jpg" alt="Generate pages from an imaginary photography book">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCipq8XYAE7m39.jpg" alt="Generate pages from an imaginary photography book"></a>
 
-<img src="https://pbs.twimg.com/media/HZCi02kXIAAGOBZ.jpg" alt="Generate pages from an imaginary photography book">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCi02kXIAAGOBZ.jpg" alt="Generate pages from an imaginary photography book"></a>
 
-<img src="https://pbs.twimg.com/media/HZCi5cXXYAAUu5Y.jpg" alt="Generate pages from an imaginary photography book">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCi5cXXYAAUu5Y.jpg" alt="Generate pages from an imaginary photography book"></a>
 
 ## Original prompt
 

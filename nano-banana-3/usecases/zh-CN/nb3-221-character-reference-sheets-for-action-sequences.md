@@ -1,5 +1,7 @@
 <a id="case-221"></a>
-### 案例 221: [白底角色设定图衔接动作视频](https://x.com/Saccc_c/status/2130701112219181112) (作者 [@Saccc_c](https://x.com/Saccc_c))
+### 案例 221: [白底角色设定图衔接动作视频](https://evolink.ai/nano-banana-3-prompts) (作者 [@Saccc_c](https://x.com/Saccc_c))
+
+[查看原帖](https://x.com/Saccc_c/status/2130701112219181112)
 
 [返回案例画廊](../../README_zh-CN.md#case-221)
 
@@ -9,4 +11,4 @@
 
 [观看完整视频 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701112219181112/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701112219181112/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701112219181112/poster-1.jpg" alt="白底角色设定图衔接动作视频"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701112219181112/poster-1.jpg" alt="白底角色设定图衔接动作视频"></a>

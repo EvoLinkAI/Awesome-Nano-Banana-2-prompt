@@ -1,5 +1,7 @@
 <a id="case-61"></a>
-### 案例 61: [独立工作室测试半透明 PNG 与可编辑 SVG](https://x.com/DynamicWebPaige/status/2130348573632147775) ( 作者 [@DynamicWebPaige](https://x.com/DynamicWebPaige))
+### 案例 61: [独立工作室测试半透明 PNG 与可编辑 SVG](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@DynamicWebPaige](https://x.com/DynamicWebPaige))
+
+[查看原帖](https://x.com/DynamicWebPaige/status/2130348573632147775)
 
 [返回案例画廊](../../README_zh-CN.md#case-61)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/tweet_video/HZCErVIbwAAuI4e.mp4)
 
-<a href="https://video.twimg.com/tweet_video/HZCErVIbwAAuI4e.mp4"><img src="https://pbs.twimg.com/tweet_video_thumb/HZCErVIbwAAuI4e.jpg" alt="独立工作室测试半透明 PNG 与可编辑 SVG"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/tweet_video_thumb/HZCErVIbwAAuI4e.jpg" alt="独立工作室测试半透明 PNG 与可编辑 SVG"></a>

@@ -1,5 +1,7 @@
 <a id="case-212"></a>
-### Case 212: [Compare three models on LINE sticker tasks](https://x.com/CartonnageArt_Y/status/2130698737785954728) (by [@CartonnageArt_Y](https://x.com/CartonnageArt_Y))
+### Case 212: [Compare three models on LINE sticker tasks](https://evolink.ai/nano-banana-3-prompts) (by [@CartonnageArt_Y](https://x.com/CartonnageArt_Y))
+
+[Original post](https://x.com/CartonnageArt_Y/status/2130698737785954728)
 
 [Back to Gallery](../README.md#case-212)
 
@@ -9,13 +11,13 @@
 
 Type: Evaluation | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-1.jpg" alt="Compare three models on LINE sticker tasks">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-1.jpg" alt="Compare three models on LINE sticker tasks"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-2.jpg" alt="Compare three models on LINE sticker tasks">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-2.jpg" alt="Compare three models on LINE sticker tasks"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-3.jpg" alt="Compare three models on LINE sticker tasks">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-3.jpg" alt="Compare three models on LINE sticker tasks"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-4.jpg" alt="Compare three models on LINE sticker tasks">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698737785954728/image-4.jpg" alt="Compare three models on LINE sticker tasks"></a>
 
 ## Prompt
 

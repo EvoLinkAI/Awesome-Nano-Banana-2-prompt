@@ -1,5 +1,7 @@
 <a id="case-151"></a>
-### 案例 151: [都用 4K 和高推理设置再看画质](https://x.com/notjazii/status/2130359890904559800) ( 作者 [@notjazii](https://x.com/notjazii))
+### 案例 151: [都用 4K 和高推理设置再看画质](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@notjazii](https://x.com/notjazii))
+
+[查看原帖](https://x.com/notjazii/status/2130359890904559800)
 
 [返回案例画廊](../../README_zh-CN.md#case-151)
 
@@ -9,12 +11,12 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCM1ECXsAAHkQb.jpg" alt="都用 4K 和高推理设置再看画质">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCM1ECXsAAHkQb.jpg" alt="都用 4K 和高推理设置再看画质"></a>
 
-<img src="https://pbs.twimg.com/media/HZCM3yRWsAAAZ5y.jpg" alt="都用 4K 和高推理设置再看画质">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCM3yRWsAAAZ5y.jpg" alt="都用 4K 和高推理设置再看画质"></a>
 
-<img src="https://pbs.twimg.com/media/HZCM4PlXAAAhEGg.jpg" alt="都用 4K 和高推理设置再看画质">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCM4PlXAAAhEGg.jpg" alt="都用 4K 和高推理设置再看画质"></a>
 
-<img src="https://pbs.twimg.com/media/HZCM47JXMAE9TfZ.jpg" alt="都用 4K 和高推理设置再看画质">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCM47JXMAE9TfZ.jpg" alt="都用 4K 和高推理设置再看画质"></a>
 
-<img src="https://pbs.twimg.com/media/HZCTrp4aAAAJy1W.jpg" alt="都用 4K 和高推理设置再看画质">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCTrp4aAAAJy1W.jpg" alt="都用 4K 和高推理设置再看画质"></a>

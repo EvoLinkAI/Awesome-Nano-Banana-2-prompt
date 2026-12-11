@@ -1,5 +1,7 @@
 <a id="case-171"></a>
-### 案例 171: [用 KomaRig 把立绘变成可交互角色](https://x.com/iamai_omni/status/2130515288827592842) (作者 [@iamai_omni](https://x.com/iamai_omni))
+### 案例 171: [用 KomaRig 把立绘变成可交互角色](https://evolink.ai/nano-banana-3-prompts) (作者 [@iamai_omni](https://x.com/iamai_omni))
+
+[查看原帖](https://x.com/iamai_omni/status/2130515288827592842)
 
 [返回案例画廊](../../README_zh-CN.md#case-171)
 
@@ -9,4 +11,4 @@
 
 类型: Integration | 日期: 2026-12-09
 
-<img src="https://pbs.twimg.com/media/HZEcVrCakAAROjQ.jpg" alt="用 KomaRig 把立绘变成可交互角色">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZEcVrCakAAROjQ.jpg" alt="用 KomaRig 把立绘变成可交互角色"></a>

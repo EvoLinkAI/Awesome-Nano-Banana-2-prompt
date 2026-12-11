@@ -1,5 +1,7 @@
 <a id="case-29"></a>
-### 案例 29: [夜间餐厅抓拍双模型对照](https://x.com/katedeyneka/status/2130373826408226819) ( 作者 [@katedeyneka](https://x.com/katedeyneka))
+### 案例 29: [夜间餐厅抓拍双模型对照](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@katedeyneka](https://x.com/katedeyneka))
+
+[查看原帖](https://x.com/katedeyneka/status/2130373826408226819)
 
 [返回案例画廊](../../README_zh-CN.md#case-29)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCa7tYa8AE7Ckb.jpg" alt="夜间餐厅抓拍双模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCa7tYa8AE7Ckb.jpg" alt="夜间餐厅抓拍双模型对照"></a>
 
-<img src="https://pbs.twimg.com/media/HZCa9LFakAAAV1x.jpg" alt="夜间餐厅抓拍双模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCa9LFakAAAV1x.jpg" alt="夜间餐厅抓拍双模型对照"></a>
 
 ## 原始提示词
 

@@ -1,5 +1,7 @@
 <a id="case-29"></a>
-### Case 29: [Compare a nighttime restaurant portrait](https://x.com/katedeyneka/status/2130373826408226819) ( by [@katedeyneka](https://x.com/katedeyneka))
+### Case 29: [Compare a nighttime restaurant portrait](https://evolink.ai/nano-banana-3-prompts) ( by [@katedeyneka](https://x.com/katedeyneka))
+
+[Original post](https://x.com/katedeyneka/status/2130373826408226819)
 
 [Back to Gallery](../README.md#case-29)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCa7tYa8AE7Ckb.jpg" alt="Compare a nighttime restaurant portrait">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCa7tYa8AE7Ckb.jpg" alt="Compare a nighttime restaurant portrait"></a>
 
-<img src="https://pbs.twimg.com/media/HZCa9LFakAAAV1x.jpg" alt="Compare a nighttime restaurant portrait">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCa9LFakAAAV1x.jpg" alt="Compare a nighttime restaurant portrait"></a>
 
 ## Original prompt
 

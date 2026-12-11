@@ -1,5 +1,7 @@
 <a id="case-17"></a>
-### 案例 17: [四种模型生成广告人物的写实感](https://x.com/DavidRunsAds/status/2130372434050072600) ( 作者 [@DavidRunsAds](https://x.com/DavidRunsAds))
+### 案例 17: [四种模型生成广告人物的写实感](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@DavidRunsAds](https://x.com/DavidRunsAds))
+
+[查看原帖](https://x.com/DavidRunsAds/status/2130372434050072600)
 
 [返回案例画廊](../../README_zh-CN.md#case-17)
 
@@ -9,13 +11,13 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCaFnoXcAEUpcq.jpg" alt="四种模型生成广告人物的写实感">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaFnoXcAEUpcq.jpg" alt="四种模型生成广告人物的写实感"></a>
 
-<img src="https://pbs.twimg.com/media/HZCaJLYXwAAH4gG.jpg" alt="四种模型生成广告人物的写实感">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaJLYXwAAH4gG.jpg" alt="四种模型生成广告人物的写实感"></a>
 
-<img src="https://pbs.twimg.com/media/HZCaKkRXAAAVvJ5.jpg" alt="四种模型生成广告人物的写实感">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaKkRXAAAVvJ5.jpg" alt="四种模型生成广告人物的写实感"></a>
 
-<img src="https://pbs.twimg.com/media/HZCaMmAWEAAMTDU.jpg" alt="四种模型生成广告人物的写实感">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCaMmAWEAAMTDU.jpg" alt="四种模型生成广告人物的写实感"></a>
 
 ## 原始提示词
 

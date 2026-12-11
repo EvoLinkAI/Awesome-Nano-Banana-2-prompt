@@ -1,5 +1,7 @@
 <a id="case-137"></a>
-### 案例 137: [魔方的镜中倒影能否成立？](https://x.com/AcerFur/status/2130396217389859326) ( 作者 [@AcerFur](https://x.com/AcerFur))
+### 案例 137: [魔方的镜中倒影能否成立？](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@AcerFur](https://x.com/AcerFur))
+
+[查看原帖](https://x.com/AcerFur/status/2130396217389859326)
 
 [返回案例画廊](../../README_zh-CN.md#case-137)
 
@@ -9,4 +11,4 @@
 
 类型: Limit | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCwBMrXQAAsOrD.jpg" alt="魔方的镜中倒影能否成立？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCwBMrXQAAsOrD.jpg" alt="魔方的镜中倒影能否成立？"></a>

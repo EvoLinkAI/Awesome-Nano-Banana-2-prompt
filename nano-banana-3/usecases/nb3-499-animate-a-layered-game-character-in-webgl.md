@@ -1,5 +1,7 @@
 <a id="case-499"></a>
-### Case 499: [Animate a layered game character in WebGL](https://x.com/haiz_ai/status/2130982532044964244) (by [@haiz_ai](https://x.com/haiz_ai))
+### Case 499: [Animate a layered game character in WebGL](https://evolink.ai/nano-banana-3-prompts) (by [@haiz_ai](https://x.com/haiz_ai))
+
+[Original post](https://x.com/haiz_ai/status/2130982532044964244)
 
 [Back to Gallery](../README.md#case-499)
 
@@ -13,6 +15,6 @@ Type: Demo | Date: 2026-12-10
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/poster-1.jpg" alt="Animate a layered game character in WebGL"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/poster-1.jpg" alt="Animate a layered game character in WebGL"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/image-1.jpg" alt="Animate a layered game character in WebGL">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/image-1.jpg" alt="Animate a layered game character in WebGL"></a>

@@ -1,5 +1,7 @@
 <a id="case-20"></a>
-### Case 20: [Compare four models using one identity reference](https://x.com/ozansihay/status/2130337478460469424) ( by [@ozansihay](https://x.com/ozansihay))
+### Case 20: [Compare four models using one identity reference](https://evolink.ai/nano-banana-3-prompts) ( by [@ozansihay](https://x.com/ozansihay))
+
+[Original post](https://x.com/ozansihay/status/2130337478460469424)
 
 [Back to Gallery](../README.md#case-20)
 
@@ -9,13 +11,13 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZB6a4_WwAAVw7D.jpg" alt="Compare four models using one identity reference">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB6a4_WwAAVw7D.jpg" alt="Compare four models using one identity reference"></a>
 
-<img src="https://pbs.twimg.com/media/HZB6cWtWwAAZW2S.jpg" alt="Compare four models using one identity reference">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB6cWtWwAAZW2S.jpg" alt="Compare four models using one identity reference"></a>
 
-<img src="https://pbs.twimg.com/media/HZB6mneWoAAgw71.jpg" alt="Compare four models using one identity reference">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB6mneWoAAgw71.jpg" alt="Compare four models using one identity reference"></a>
 
-<img src="https://pbs.twimg.com/media/HZB6nTCXUAEXxrd.jpg" alt="Compare four models using one identity reference">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB6nTCXUAEXxrd.jpg" alt="Compare four models using one identity reference"></a>
 
 ## Original prompt
 

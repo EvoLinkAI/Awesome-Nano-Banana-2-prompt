@@ -1,5 +1,7 @@
 <a id="case-132"></a>
-### 案例 132: [同一模型的三种视觉风格试跑](https://x.com/orcdev/status/2130381373022355563) ( 作者 [@orcdev](https://x.com/orcdev))
+### 案例 132: [同一模型的三种视觉风格试跑](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@orcdev](https://x.com/orcdev))
+
+[查看原帖](https://x.com/orcdev/status/2130381373022355563)
 
 [返回案例画廊](../../README_zh-CN.md#case-132)
 
@@ -9,12 +11,12 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZChmUaXAAAxOGb.jpg" alt="同一模型的三种视觉风格试跑">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZChmUaXAAAxOGb.jpg" alt="同一模型的三种视觉风格试跑"></a>
 
-<img src="https://pbs.twimg.com/media/HZChnFkX0AEr6vV.jpg" alt="同一模型的三种视觉风格试跑">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZChnFkX0AEr6vV.jpg" alt="同一模型的三种视觉风格试跑"></a>
 
-<img src="https://pbs.twimg.com/media/HZChn1-WkAAcw3t.jpg" alt="同一模型的三种视觉风格试跑">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZChn1-WkAAcw3t.jpg" alt="同一模型的三种视觉风格试跑"></a>
 
-<img src="https://pbs.twimg.com/media/HZChpQzWwAADW5K.jpg" alt="同一模型的三种视觉风格试跑">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZChpQzWwAADW5K.jpg" alt="同一模型的三种视觉风格试跑"></a>
 
-<img src="https://pbs.twimg.com/media/HZChqDSXAAA8sCs.jpg" alt="同一模型的三种视觉风格试跑">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZChqDSXAAA8sCs.jpg" alt="同一模型的三种视觉风格试跑"></a>

@@ -1,5 +1,7 @@
 <a id="case-41"></a>
-### Case 41: [Build an avatar in Gemini Tasks](https://x.com/tetumemo/status/2130472724711809204) ( by [@tetumemo](https://x.com/tetumemo))
+### Case 41: [Build an avatar in Gemini Tasks](https://evolink.ai/nano-banana-3-prompts) ( by [@tetumemo](https://x.com/tetumemo))
+
+[Original post](https://x.com/tetumemo/status/2130472724711809204)
 
 [Back to Gallery](../README.md#case-41)
 
@@ -11,6 +13,6 @@ Type: Integration | Date: 2026-12-09
 
 [Watch full video 1](https://video.twimg.com/amplify_video/2130471886056501248/vid/avc1/640x360/Cmxz1MEGPmuGw6kx.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130471886056501248/vid/avc1/640x360/Cmxz1MEGPmuGw6kx.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130471886056501248/img/I5bMFiu1DUtUDb1Q.jpg" alt="Build an avatar in Gemini Tasks"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130471886056501248/img/I5bMFiu1DUtUDb1Q.jpg" alt="Build an avatar in Gemini Tasks"></a>
 
-<img src="https://pbs.twimg.com/media/HZD1XQzaoAAJzyw.png" alt="Build an avatar in Gemini Tasks">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD1XQzaoAAJzyw.png" alt="Build an avatar in Gemini Tasks"></a>

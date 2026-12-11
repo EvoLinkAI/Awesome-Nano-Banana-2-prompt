@@ -1,5 +1,7 @@
 <a id="case-10"></a>
-### Case 10: [Generate a mock financial analyst screen](https://x.com/venturetwins/status/2130351340652273667) ( by [@venturetwins](https://x.com/venturetwins))
+### Case 10: [Generate a mock financial analyst screen](https://evolink.ai/nano-banana-3-prompts) ( by [@venturetwins](https://x.com/venturetwins))
+
+[Original post](https://x.com/venturetwins/status/2130351340652273667)
 
 [Back to Gallery](../README.md#case-10)
 
@@ -9,7 +11,7 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCGSBqbkAE3g9-.jpg" alt="Generate a mock financial analyst screen">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCGSBqbkAE3g9-.jpg" alt="Generate a mock financial analyst screen"></a>
 
 ## Original prompt
 

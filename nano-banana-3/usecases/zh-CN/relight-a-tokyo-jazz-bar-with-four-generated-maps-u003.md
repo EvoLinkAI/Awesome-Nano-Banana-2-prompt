@@ -1,5 +1,7 @@
 <a id="case-23"></a>
-### 案例 23: [东京爵士吧的底图与四种贴图](https://x.com/m4lkxx/status/2130493992408437166) ( 作者 [@m4lkxx](https://x.com/m4lkxx))
+### 案例 23: [东京爵士吧的底图与四种贴图](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@m4lkxx](https://x.com/m4lkxx))
+
+[查看原帖](https://x.com/m4lkxx/status/2130493992408437166)
 
 [返回案例画廊](../../README_zh-CN.md#case-23)
 
@@ -11,7 +13,7 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130492111992561664/vid/avc1/640x360/TGGvp5EM1LfFFysW.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130492111992561664/vid/avc1/640x360/TGGvp5EM1LfFFysW.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130492111992561664/img/Aj1UHooDq7YsPtXo.jpg" alt="东京爵士吧的底图与四种贴图"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130492111992561664/img/Aj1UHooDq7YsPtXo.jpg" alt="东京爵士吧的底图与四种贴图"></a>
 
 ## 原始提示词
 

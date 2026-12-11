@@ -1,5 +1,7 @@
 <a id="case-505"></a>
-### Case 505: [Create seamless parallax loops from transparent layers](https://x.com/studio_yebisu/status/2131104177816469835) (by [@studio_yebisu](https://x.com/studio_yebisu))
+### Case 505: [Create seamless parallax loops from transparent layers](https://evolink.ai/nano-banana-3-prompts) (by [@studio_yebisu](https://x.com/studio_yebisu))
+
+[Original post](https://x.com/studio_yebisu/status/2131104177816469835)
 
 [Back to Gallery](../README.md#case-505)
 
@@ -9,19 +11,19 @@ Type: Tutorial | Date: 2026-12-11
 
 [Watch full video 1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-1.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-1.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-1.jpg" alt="Create seamless parallax loops from transparent layers"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-1.jpg" alt="Create seamless parallax loops from transparent layers"></a>
 
 [Watch full video 2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-2.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-2.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-2.jpg" alt="Create seamless parallax loops from transparent layers"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-2.jpg" alt="Create seamless parallax loops from transparent layers"></a>
 
 [Watch full video 3](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-3.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-3.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-3.jpg" alt="Create seamless parallax loops from transparent layers"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-3.jpg" alt="Create seamless parallax loops from transparent layers"></a>
 
 [Watch full video 4](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-4.mp4)
 
-<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-4.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-4.jpg" alt="Create seamless parallax loops from transparent layers"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-4.jpg" alt="Create seamless parallax loops from transparent layers"></a>
 
 ## Prompt
 

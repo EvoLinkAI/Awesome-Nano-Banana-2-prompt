@@ -1,5 +1,7 @@
 <a id="case-392"></a>
-### 案例 392: [九项游戏素材与局部编辑实测](https://x.com/qianshuixia2026/status/2130803498111623586) (作者 [@qianshuixia2026](https://x.com/qianshuixia2026))
+### 案例 392: [九项游戏素材与局部编辑实测](https://evolink.ai/nano-banana-3-prompts) (作者 [@qianshuixia2026](https://x.com/qianshuixia2026))
+
+[查看原帖](https://x.com/qianshuixia2026/status/2130803498111623586)
 
 [返回案例画廊](../../README_zh-CN.md#case-392)
 
@@ -9,20 +11,20 @@
 
 类型: Benchmark | 日期: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-1.jpg" alt="九项游戏素材与局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-1.jpg" alt="九项游戏素材与局部编辑实测"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-2.jpg" alt="九项游戏素材与局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-2.jpg" alt="九项游戏素材与局部编辑实测"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-3.jpg" alt="九项游戏素材与局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-3.jpg" alt="九项游戏素材与局部编辑实测"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-4.jpg" alt="九项游戏素材与局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-4.jpg" alt="九项游戏素材与局部编辑实测"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-5.jpg" alt="九项游戏素材与局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-5.jpg" alt="九项游戏素材与局部编辑实测"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-6.jpg" alt="九项游戏素材与局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-6.jpg" alt="九项游戏素材与局部编辑实测"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-7.jpg" alt="九项游戏素材与局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-7.jpg" alt="九项游戏素材与局部编辑实测"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-8.jpg" alt="九项游戏素材与局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-8.jpg" alt="九项游戏素材与局部编辑实测"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-9.jpg" alt="九项游戏素材与局部编辑实测">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130803498111623586/image-9.jpg" alt="九项游戏素材与局部编辑实测"></a>

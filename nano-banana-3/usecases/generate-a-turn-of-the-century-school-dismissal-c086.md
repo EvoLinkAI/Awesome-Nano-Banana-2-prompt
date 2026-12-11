@@ -1,5 +1,7 @@
 <a id="case-13"></a>
-### Case 13: [Generate a turn-of-the-century school dismissal](https://x.com/wanxubo/status/2130463785249063316) ( by [@wanxubo](https://x.com/wanxubo))
+### Case 13: [Generate a turn-of-the-century school dismissal](https://evolink.ai/nano-banana-3-prompts) ( by [@wanxubo](https://x.com/wanxubo))
+
+[Original post](https://x.com/wanxubo/status/2130463785249063316)
 
 [Back to Gallery](../README.md#case-13)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-09
 
-<img src="https://pbs.twimg.com/media/HZDtgvgbcAA7MwZ.jpg" alt="Generate a turn-of-the-century school dismissal">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDtgvgbcAA7MwZ.jpg" alt="Generate a turn-of-the-century school dismissal"></a>
 
-<img src="https://pbs.twimg.com/media/HZDtgvda8AAERGZ.jpg" alt="Generate a turn-of-the-century school dismissal">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDtgvda8AAERGZ.jpg" alt="Generate a turn-of-the-century school dismissal"></a>
 
 ## Original prompt
 

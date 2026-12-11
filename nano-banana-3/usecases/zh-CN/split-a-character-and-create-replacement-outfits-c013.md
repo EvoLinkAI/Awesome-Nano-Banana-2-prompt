@@ -1,5 +1,7 @@
 <a id="case-2"></a>
-### 案例 2: [给同一人物换衣服，保留被遮住的身体轮廓](https://x.com/notoro_ai/status/2130477526321618957) ( 作者 [@notoro_ai](https://x.com/notoro_ai))
+### 案例 2: [给同一人物换衣服，保留被遮住的身体轮廓](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@notoro_ai](https://x.com/notoro_ai))
+
+[查看原帖](https://x.com/notoro_ai/status/2130477526321618957)
 
 [返回案例画廊](../../README_zh-CN.md#case-2)
 
@@ -11,17 +13,17 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130477026343854080/vid/avc1/480x630/eni69Nh-qCk70rE1.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130477026343854080/vid/avc1/480x630/eni69Nh-qCk70rE1.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130477026343854080/img/ecHTq9MEKuIxqsJ3.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130477026343854080/img/ecHTq9MEKuIxqsJ3.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5oLMaMAAxKbH.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5oLMaMAAxKbH.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5rKCakAAruw6.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5rKCakAAruw6.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5uL0asAAv7KM.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5uL0asAAv7KM.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5w8ka8AACGPR.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5w8ka8AACGPR.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5ypTbkAEp0qR.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5ypTbkAEp0qR.jpg" alt="给同一人物换衣服，保留被遮住的身体轮廓"></a>
 
 ## 原始提示词
 

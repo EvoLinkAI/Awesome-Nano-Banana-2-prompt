@@ -1,5 +1,7 @@
 <a id="case-218"></a>
-### 案例 218: [蝴蝶照片转彩铅涂鸦](https://x.com/boss_leo_liu/status/2130699717059449209) (作者 [@boss_leo_liu](https://x.com/boss_leo_liu))
+### 案例 218: [蝴蝶照片转彩铅涂鸦](https://evolink.ai/nano-banana-3-prompts) (作者 [@boss_leo_liu](https://x.com/boss_leo_liu))
+
+[查看原帖](https://x.com/boss_leo_liu/status/2130699717059449209)
 
 [返回案例画廊](../../README_zh-CN.md#case-218)
 
@@ -9,9 +11,9 @@
 
 类型: Demo | 日期: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-1.jpg" alt="蝴蝶照片转彩铅涂鸦">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-1.jpg" alt="蝴蝶照片转彩铅涂鸦"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-2.jpg" alt="蝴蝶照片转彩铅涂鸦">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130699717059449209/image-2.jpg" alt="蝴蝶照片转彩铅涂鸦"></a>
 
 ## 提示词
 

@@ -1,5 +1,7 @@
 <a id="case-254"></a>
-### Case 254: [Four Models under Two Photographic Briefs](https://x.com/kalamimi27/status/2130708673668538776) (by [@kalamimi27](https://x.com/kalamimi27))
+### Case 254: [Four Models under Two Photographic Briefs](https://evolink.ai/nano-banana-3-prompts) (by [@kalamimi27](https://x.com/kalamimi27))
+
+[Original post](https://x.com/kalamimi27/status/2130708673668538776)
 
 [Back to Gallery](../README.md#case-254)
 
@@ -11,21 +13,21 @@
 
 Type: Benchmark | Date: 2026-12-10
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-1.jpg" alt="Four Models under Two Photographic Briefs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-1.jpg" alt="Four Models under Two Photographic Briefs"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-2.jpg" alt="Four Models under Two Photographic Briefs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-2.jpg" alt="Four Models under Two Photographic Briefs"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-3.jpg" alt="Four Models under Two Photographic Briefs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-3.jpg" alt="Four Models under Two Photographic Briefs"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-4.jpg" alt="Four Models under Two Photographic Briefs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-4.jpg" alt="Four Models under Two Photographic Briefs"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-5.jpg" alt="Four Models under Two Photographic Briefs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-5.jpg" alt="Four Models under Two Photographic Briefs"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-6.jpg" alt="Four Models under Two Photographic Briefs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-6.jpg" alt="Four Models under Two Photographic Briefs"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-7.jpg" alt="Four Models under Two Photographic Briefs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-7.jpg" alt="Four Models under Two Photographic Briefs"></a>
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-8.jpg" alt="Four Models under Two Photographic Briefs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130708673668538776/image-8.jpg" alt="Four Models under Two Photographic Briefs"></a>
 
 ## Prompt
 

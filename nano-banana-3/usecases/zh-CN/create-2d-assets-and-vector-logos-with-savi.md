@@ -1,5 +1,7 @@
 <a id="case-188"></a>
-### 案例 188: [用 Savi 制作二维素材和矢量标志](https://x.com/spawn/status/2130381956391080041) (作者 [@spawn](https://x.com/spawn))
+### 案例 188: [用 Savi 制作二维素材和矢量标志](https://evolink.ai/nano-banana-3-prompts) (作者 [@spawn](https://x.com/spawn))
+
+[查看原帖](https://x.com/spawn/status/2130381956391080041)
 
 [返回案例画廊](../../README_zh-CN.md#case-188)
 
@@ -9,8 +11,8 @@
 
 类型: Integration | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCi7B-WEAArhJS.jpg" alt="用 Savi 制作二维素材和矢量标志">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCi7B-WEAArhJS.jpg" alt="用 Savi 制作二维素材和矢量标志"></a>
 
-<img src="https://pbs.twimg.com/media/HZCi-yZXMAEUwZV.jpg" alt="用 Savi 制作二维素材和矢量标志">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCi-yZXMAEUwZV.jpg" alt="用 Savi 制作二维素材和矢量标志"></a>
 
-<img src="https://pbs.twimg.com/media/HZCjAN9XMAA9-N0.jpg" alt="用 Savi 制作二维素材和矢量标志">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCjAN9XMAA9-N0.jpg" alt="用 Savi 制作二维素材和矢量标志"></a>

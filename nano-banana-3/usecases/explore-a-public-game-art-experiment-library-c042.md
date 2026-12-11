@@ -1,5 +1,7 @@
 <a id="case-108"></a>
-### Case 108: [Explore a public game-art experiment library](https://x.com/photonstorm/status/2130348942789390559) ( by [@photonstorm](https://x.com/photonstorm))
+### Case 108: [Explore a public game-art experiment library](https://evolink.ai/nano-banana-3-prompts) ( by [@photonstorm](https://x.com/photonstorm))
+
+[Original post](https://x.com/photonstorm/status/2130348942789390559)
 
 [Back to Gallery](../README.md#case-108)
 
@@ -11,4 +13,4 @@ Type: Evaluation | Date: 2026-12-08
 
 [Watch full video 1](https://video.twimg.com/amplify_video/2130347138626281472/vid/avc1/640x360/_u-rLx6hpq7Bb9bD.mp4?tag=29)
 
-<a href="https://video.twimg.com/amplify_video/2130347138626281472/vid/avc1/640x360/_u-rLx6hpq7Bb9bD.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2130347138626281472/img/24KNBg6i6lf3RgUA.jpg" alt="Explore a public game-art experiment library"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130347138626281472/img/24KNBg6i6lf3RgUA.jpg" alt="Explore a public game-art experiment library"></a>

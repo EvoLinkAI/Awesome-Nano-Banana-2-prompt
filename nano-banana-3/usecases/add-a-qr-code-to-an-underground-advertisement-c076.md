@@ -1,5 +1,7 @@
 <a id="case-9"></a>
-### Case 9: [Add a QR code to an Underground advertisement](https://x.com/fofrAI/status/2130366047903740068) ( by [@fofrAI](https://x.com/fofrAI))
+### Case 9: [Add a QR code to an Underground advertisement](https://evolink.ai/nano-banana-3-prompts) ( by [@fofrAI](https://x.com/fofrAI))
+
+[Original post](https://x.com/fofrAI/status/2130366047903740068)
 
 [Back to Gallery](../README.md#case-9)
 
@@ -9,7 +11,7 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCTWVpWIAAn54w.jpg" alt="Add a QR code to an Underground advertisement">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCTWVpWIAAn54w.jpg" alt="Add a QR code to an Underground advertisement"></a>
 
 ## Original prompt
 

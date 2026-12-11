@@ -1,5 +1,7 @@
 <a id="case-24"></a>
-### 案例 24: [铁匠铺的五组物件生成](https://x.com/Picsart/status/2130405579319599363) ( 作者 [@Picsart](https://x.com/Picsart))
+### 案例 24: [铁匠铺的五组物件生成](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@Picsart](https://x.com/Picsart))
+
+[查看原帖](https://x.com/Picsart/status/2130405579319599363)
 
 [返回案例画廊](../../README_zh-CN.md#case-24)
 
@@ -11,7 +13,7 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130404447708643328/vid/avc1/640x360/VWB_cuXt8cqlgn6u.mp4?tag=29)
 
-<a href="https://video.twimg.com/amplify_video/2130404447708643328/vid/avc1/640x360/VWB_cuXt8cqlgn6u.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2130404447708643328/img/ZKBOz-zaHM-CSA4c.jpg" alt="铁匠铺的五组物件生成"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130404447708643328/img/ZKBOz-zaHM-CSA4c.jpg" alt="铁匠铺的五组物件生成"></a>
 
 ## 原始提示词
 

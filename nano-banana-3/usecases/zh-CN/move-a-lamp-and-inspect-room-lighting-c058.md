@@ -1,5 +1,7 @@
 <a id="case-69"></a>
-### 案例 69: [移动灯具后检查房间里的光线](https://x.com/alexmichael/status/2130353575716851857) ( 作者 [@alexmichael](https://x.com/alexmichael))
+### 案例 69: [移动灯具后检查房间里的光线](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@alexmichael](https://x.com/alexmichael))
+
+[查看原帖](https://x.com/alexmichael/status/2130353575716851857)
 
 [返回案例画廊](../../README_zh-CN.md#case-69)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130353484960526336/vid/avc1/640x360/IvBhcqNe5oC0y45V.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130353484960526336/vid/avc1/640x360/IvBhcqNe5oC0y45V.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130353484960526336/img/FKkTxRp9jK4JG5KR.jpg" alt="移动灯具后检查房间里的光线"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130353484960526336/img/FKkTxRp9jK4JG5KR.jpg" alt="移动灯具后检查房间里的光线"></a>

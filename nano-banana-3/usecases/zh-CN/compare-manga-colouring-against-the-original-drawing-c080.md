@@ -1,5 +1,7 @@
 <a id="case-142"></a>
-### 案例 142: [给漫画上色，比较两种模型](https://x.com/amjustadam/status/2130352934609437093) ( 作者 [@amjustadam](https://x.com/amjustadam))
+### 案例 142: [给漫画上色，比较两种模型](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@amjustadam](https://x.com/amjustadam))
+
+[查看原帖](https://x.com/amjustadam/status/2130352934609437093)
 
 [返回案例画廊](../../README_zh-CN.md#case-142)
 
@@ -9,10 +11,10 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCItCSXcAApnnd.jpg" alt="给漫画上色，比较两种模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCItCSXcAApnnd.jpg" alt="给漫画上色，比较两种模型"></a>
 
-<img src="https://pbs.twimg.com/media/HZCIta5WcAEdVfM.jpg" alt="给漫画上色，比较两种模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCIta5WcAEdVfM.jpg" alt="给漫画上色，比较两种模型"></a>
 
-<img src="https://pbs.twimg.com/media/HZCItoZWoAA5R6l.jpg" alt="给漫画上色，比较两种模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCItoZWoAA5R6l.jpg" alt="给漫画上色，比较两种模型"></a>
 
-<img src="https://pbs.twimg.com/media/HZCIt2QWwAAExcP.jpg" alt="给漫画上色，比较两种模型">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCIt2QWwAAExcP.jpg" alt="给漫画上色，比较两种模型"></a>

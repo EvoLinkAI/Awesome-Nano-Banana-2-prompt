@@ -1,5 +1,7 @@
 <a id="case-173"></a>
-### 案例 173: [用 WebGL 网格驱动拆分的角色图层](https://x.com/kumi0708/status/2130554834600505825) (作者 [@kumi0708](https://x.com/kumi0708))
+### 案例 173: [用 WebGL 网格驱动拆分的角色图层](https://evolink.ai/nano-banana-3-prompts) (作者 [@kumi0708](https://x.com/kumi0708))
+
+[查看原帖](https://x.com/kumi0708/status/2130554834600505825)
 
 [返回案例画廊](../../README_zh-CN.md#case-173)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130554731814850560/vid/avc1/758x720/XV7JnxHaBB53KSqi.mp4?tag=14)
 
-<a href="https://video.twimg.com/amplify_video/2130554731814850560/vid/avc1/758x720/XV7JnxHaBB53KSqi.mp4?tag=14"><img src="https://pbs.twimg.com/amplify_video_thumb/2130554731814850560/img/Cumfr7VjCgNgw_ff.jpg" alt="用 WebGL 网格驱动拆分的角色图层"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130554731814850560/img/Cumfr7VjCgNgw_ff.jpg" alt="用 WebGL 网格驱动拆分的角色图层"></a>

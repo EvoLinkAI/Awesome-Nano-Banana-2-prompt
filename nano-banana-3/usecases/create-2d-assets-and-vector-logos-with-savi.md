@@ -1,5 +1,7 @@
 <a id="case-188"></a>
-### Case 188: [Create 2D assets and vector logos with Savi](https://x.com/spawn/status/2130381956391080041) (by [@spawn](https://x.com/spawn))
+### Case 188: [Create 2D assets and vector logos with Savi](https://evolink.ai/nano-banana-3-prompts) (by [@spawn](https://x.com/spawn))
+
+[Original post](https://x.com/spawn/status/2130381956391080041)
 
 [Back to Gallery](../README.md#case-188)
 
@@ -9,8 +11,8 @@
 
 Type: Integration | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCi7B-WEAArhJS.jpg" alt="Create 2D assets and vector logos with Savi">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCi7B-WEAArhJS.jpg" alt="Create 2D assets and vector logos with Savi"></a>
 
-<img src="https://pbs.twimg.com/media/HZCi-yZXMAEUwZV.jpg" alt="Create 2D assets and vector logos with Savi">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCi-yZXMAEUwZV.jpg" alt="Create 2D assets and vector logos with Savi"></a>
 
-<img src="https://pbs.twimg.com/media/HZCjAN9XMAA9-N0.jpg" alt="Create 2D assets and vector logos with Savi">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCjAN9XMAA9-N0.jpg" alt="Create 2D assets and vector logos with Savi"></a>

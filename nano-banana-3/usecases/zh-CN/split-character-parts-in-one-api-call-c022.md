@@ -1,5 +1,7 @@
 <a id="case-47"></a>
-### 案例 47: [一次 API 调用拆开角色部件](https://x.com/yugen_matuni/status/2130368934604054936) ( 作者 [@yugen_matuni](https://x.com/yugen_matuni))
+### 案例 47: [一次 API 调用拆开角色部件](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@yugen_matuni](https://x.com/yugen_matuni))
+
+[查看原帖](https://x.com/yugen_matuni/status/2130368934604054936)
 
 [返回案例画廊](../../README_zh-CN.md#case-47)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130368346352988160/vid/avc1/640x360/aLA2Z6_CXw9LXgRn.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130368346352988160/vid/avc1/640x360/aLA2Z6_CXw9LXgRn.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130368346352988160/img/jMGbX1ji4et-h-u5.jpg" alt="一次 API 调用拆开角色部件"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130368346352988160/img/jMGbX1ji4et-h-u5.jpg" alt="一次 API 调用拆开角色部件"></a>

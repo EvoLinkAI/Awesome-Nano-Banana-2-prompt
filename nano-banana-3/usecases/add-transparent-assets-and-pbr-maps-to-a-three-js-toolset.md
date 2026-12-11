@@ -1,5 +1,7 @@
 <a id="case-195"></a>
-### Case 195: [Add transparent assets and PBR maps to a Three.js toolset](https://x.com/majidmanzarpour/status/2130516370546721279) (by [@majidmanzarpour](https://x.com/majidmanzarpour))
+### Case 195: [Add transparent assets and PBR maps to a Three.js toolset](https://evolink.ai/nano-banana-3-prompts) (by [@majidmanzarpour](https://x.com/majidmanzarpour))
+
+[Original post](https://x.com/majidmanzarpour/status/2130516370546721279)
 
 [Back to Gallery](../README.md#case-195)
 

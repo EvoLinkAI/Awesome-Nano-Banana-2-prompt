@@ -1,5 +1,7 @@
 <a id="case-19"></a>
-### Case 19: [Count seven Turkish coffee cups and check their positions](https://x.com/ozansihay/status/2130340076517261519) ( by [@ozansihay](https://x.com/ozansihay))
+### Case 19: [Count seven Turkish coffee cups and check their positions](https://evolink.ai/nano-banana-3-prompts) ( by [@ozansihay](https://x.com/ozansihay))
+
+[Original post](https://x.com/ozansihay/status/2130340076517261519)
 
 [Back to Gallery](../README.md#case-19)
 
@@ -9,13 +11,13 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="Count seven Turkish coffee cups and check their positions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB82-sXYAANxO1.jpg" alt="Count seven Turkish coffee cups and check their positions"></a>
 
-<img src="https://pbs.twimg.com/media/HZB84i0WIAAI7UW.jpg" alt="Count seven Turkish coffee cups and check their positions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB84i0WIAAI7UW.jpg" alt="Count seven Turkish coffee cups and check their positions"></a>
 
-<img src="https://pbs.twimg.com/media/HZB86v5XQAAUhDb.jpg" alt="Count seven Turkish coffee cups and check their positions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB86v5XQAAUhDb.jpg" alt="Count seven Turkish coffee cups and check their positions"></a>
 
-<img src="https://pbs.twimg.com/media/HZB88OCXgAE8k-s.jpg" alt="Count seven Turkish coffee cups and check their positions">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB88OCXgAE8k-s.jpg" alt="Count seven Turkish coffee cups and check their positions"></a>
 
 ## Original prompt
 

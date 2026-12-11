@@ -1,5 +1,7 @@
 <a id="case-110"></a>
-### 案例 110: [Google 展示在 Antigravity 中开发游戏素材的工作流](https://x.com/kevinhou22/status/2130462517659041851) ( 作者 [@kevinhou22](https://x.com/kevinhou22))
+### 案例 110: [Google 展示在 Antigravity 中开发游戏素材的工作流](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@kevinhou22](https://x.com/kevinhou22))
+
+[查看原帖](https://x.com/kevinhou22/status/2130462517659041851)
 
 [返回案例画廊](../../README_zh-CN.md#case-110)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130462439288496128/vid/avc1/640x360/Qe09hYKRpY6_q9A3.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130462439288496128/vid/avc1/640x360/Qe09hYKRpY6_q9A3.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130462439288496128/img/kKqq0s0jBnrfUCMy.jpg" alt="Google 展示在 Antigravity 中开发游戏素材的工作流"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130462439288496128/img/kKqq0s0jBnrfUCMy.jpg" alt="Google 展示在 Antigravity 中开发游戏素材的工作流"></a>

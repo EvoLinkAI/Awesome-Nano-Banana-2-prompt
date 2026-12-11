@@ -1,5 +1,7 @@
 <a id="case-26"></a>
-### Case 26: [Compare park-bench lifestyle photographs](https://x.com/sulfursz/status/2130378711027618257) ( by [@sulfursz](https://x.com/sulfursz))
+### Case 26: [Compare park-bench lifestyle photographs](https://evolink.ai/nano-banana-3-prompts) ( by [@sulfursz](https://x.com/sulfursz))
+
+[Original post](https://x.com/sulfursz/status/2130378711027618257)
 
 [Back to Gallery](../README.md#case-26)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCfLyHa4AAhmDj.jpg" alt="Compare park-bench lifestyle photographs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfLyHa4AAhmDj.jpg" alt="Compare park-bench lifestyle photographs"></a>
 
-<img src="https://pbs.twimg.com/media/HZCfcBGbwAA2eWQ.jpg" alt="Compare park-bench lifestyle photographs">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCfcBGbwAA2eWQ.jpg" alt="Compare park-bench lifestyle photographs"></a>
 
 ## Original prompt
 

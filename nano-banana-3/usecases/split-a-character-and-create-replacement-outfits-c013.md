@@ -1,5 +1,7 @@
 <a id="case-2"></a>
-### Case 2: [Split a character and create replacement outfits](https://x.com/notoro_ai/status/2130477526321618957) ( by [@notoro_ai](https://x.com/notoro_ai))
+### Case 2: [Split a character and create replacement outfits](https://evolink.ai/nano-banana-3-prompts) ( by [@notoro_ai](https://x.com/notoro_ai))
+
+[Original post](https://x.com/notoro_ai/status/2130477526321618957)
 
 [Back to Gallery](../README.md#case-2)
 
@@ -11,17 +13,17 @@ Type: Demo | Date: 2026-12-09
 
 [Watch full video 1](https://video.twimg.com/amplify_video/2130477026343854080/vid/avc1/480x630/eni69Nh-qCk70rE1.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130477026343854080/vid/avc1/480x630/eni69Nh-qCk70rE1.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130477026343854080/img/ecHTq9MEKuIxqsJ3.jpg" alt="Split a character and create replacement outfits"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130477026343854080/img/ecHTq9MEKuIxqsJ3.jpg" alt="Split a character and create replacement outfits"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5oLMaMAAxKbH.jpg" alt="Split a character and create replacement outfits">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5oLMaMAAxKbH.jpg" alt="Split a character and create replacement outfits"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5rKCakAAruw6.jpg" alt="Split a character and create replacement outfits">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5rKCakAAruw6.jpg" alt="Split a character and create replacement outfits"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5uL0asAAv7KM.jpg" alt="Split a character and create replacement outfits">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5uL0asAAv7KM.jpg" alt="Split a character and create replacement outfits"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5w8ka8AACGPR.jpg" alt="Split a character and create replacement outfits">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5w8ka8AACGPR.jpg" alt="Split a character and create replacement outfits"></a>
 
-<img src="https://pbs.twimg.com/media/HZD5ypTbkAEp0qR.jpg" alt="Split a character and create replacement outfits">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZD5ypTbkAEp0qR.jpg" alt="Split a character and create replacement outfits"></a>
 
 ## Original prompt
 

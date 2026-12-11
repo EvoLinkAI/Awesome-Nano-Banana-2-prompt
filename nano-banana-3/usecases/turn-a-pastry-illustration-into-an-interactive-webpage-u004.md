@@ -1,5 +1,7 @@
 <a id="case-109"></a>
-### Case 109: [Turn a pastry illustration into an interactive webpage](https://x.com/viktoroddy/status/2130488528811548980) ( by [@viktoroddy](https://x.com/viktoroddy))
+### Case 109: [Turn a pastry illustration into an interactive webpage](https://evolink.ai/nano-banana-3-prompts) ( by [@viktoroddy](https://x.com/viktoroddy))
+
+[Original post](https://x.com/viktoroddy/status/2130488528811548980)
 
 [Back to Gallery](../README.md#case-109)
 
@@ -11,6 +13,6 @@ Type: Integration | Date: 2026-12-09
 
 [Watch full video 1](https://video.twimg.com/amplify_video/2130488467541159936/vid/avc1/640x360/PtT8FciJQ0X7XmD6.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130488467541159936/vid/avc1/640x360/PtT8FciJQ0X7XmD6.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130488467541159936/img/Fygdk50YFf5_hBe3.jpg" alt="Turn a pastry illustration into an interactive webpage"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130488467541159936/img/Fygdk50YFf5_hBe3.jpg" alt="Turn a pastry illustration into an interactive webpage"></a>
 
-<img src="https://pbs.twimg.com/media/HZEEvFhb0AA5fDc.jpg" alt="Turn a pastry illustration into an interactive webpage">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZEEvFhb0AA5fDc.jpg" alt="Turn a pastry illustration into an interactive webpage"></a>

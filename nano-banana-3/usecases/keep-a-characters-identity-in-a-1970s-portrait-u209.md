@@ -1,5 +1,7 @@
 <a id="case-34"></a>
-### Case 34: [Keep a character’s identity in a 1970s portrait](https://x.com/SahilPanhotra/status/2130349850973933890) ( by [@SahilPanhotra](https://x.com/SahilPanhotra))
+### Case 34: [Keep a character’s identity in a 1970s portrait](https://evolink.ai/nano-banana-3-prompts) ( by [@SahilPanhotra](https://x.com/SahilPanhotra))
+
+[Original post](https://x.com/SahilPanhotra/status/2130349850973933890)
 
 [Back to Gallery](../README.md#case-34)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg" alt="Keep a character’s identity in a 1970s portrait">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCFvl2akAAQfcK.jpg" alt="Keep a character’s identity in a 1970s portrait"></a>
 
-<img src="https://pbs.twimg.com/media/HZCFyOLacAA80N7.jpg" alt="Keep a character’s identity in a 1970s portrait">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCFyOLacAA80N7.jpg" alt="Keep a character’s identity in a 1970s portrait"></a>
 
 ## Original prompt
 

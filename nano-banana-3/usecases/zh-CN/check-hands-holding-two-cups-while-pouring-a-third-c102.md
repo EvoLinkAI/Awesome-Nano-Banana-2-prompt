@@ -1,5 +1,7 @@
 <a id="case-21"></a>
-### 案例 21: [茶摊师傅的手能否同时拿杯和倒茶？](https://x.com/ozansihay/status/2130335900798222386) ( 作者 [@ozansihay](https://x.com/ozansihay))
+### 案例 21: [茶摊师傅的手能否同时拿杯和倒茶？](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@ozansihay](https://x.com/ozansihay))
+
+[查看原帖](https://x.com/ozansihay/status/2130335900798222386)
 
 [返回案例画廊](../../README_zh-CN.md#case-21)
 
@@ -9,11 +11,11 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg" alt="茶摊师傅的手能否同时拿杯和倒茶？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB5J5mXgAAdwZF.jpg" alt="茶摊师傅的手能否同时拿杯和倒茶？"></a>
 
-<img src="https://pbs.twimg.com/media/HZB5LSlWwAAqOW5.jpg" alt="茶摊师傅的手能否同时拿杯和倒茶？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB5LSlWwAAqOW5.jpg" alt="茶摊师傅的手能否同时拿杯和倒茶？"></a>
 
-<img src="https://pbs.twimg.com/media/HZB5MmRWQAA0So6.jpg" alt="茶摊师傅的手能否同时拿杯和倒茶？">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB5MmRWQAA0So6.jpg" alt="茶摊师傅的手能否同时拿杯和倒茶？"></a>
 
 ## 原始提示词
 

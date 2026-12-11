@@ -1,5 +1,7 @@
 <a id="case-136"></a>
-### Case 136: [Turn the launch blog into a visual summary](https://x.com/fofrAI/status/2130348639533092909) ( by [@fofrAI](https://x.com/fofrAI))
+### Case 136: [Turn the launch blog into a visual summary](https://evolink.ai/nano-banana-3-prompts) ( by [@fofrAI](https://x.com/fofrAI))
+
+[Original post](https://x.com/fofrAI/status/2130348639533092909)
 
 [Back to Gallery](../README.md#case-136)
 
@@ -9,4 +11,4 @@
 
 Type: Demo | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCEX5EX0AAeixY.jpg" alt="Turn the launch blog into a visual summary">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCEX5EX0AAeixY.jpg" alt="Turn the launch blog into a visual summary"></a>

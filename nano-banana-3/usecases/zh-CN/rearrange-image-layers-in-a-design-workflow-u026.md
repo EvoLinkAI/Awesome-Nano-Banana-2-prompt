@@ -1,5 +1,7 @@
 <a id="case-57"></a>
-### 案例 57: [分层后拖放图像元素的创作者演示](https://x.com/TheMattBerman/status/2130445397961187577) ( 作者 [@TheMattBerman](https://x.com/TheMattBerman))
+### 案例 57: [分层后拖放图像元素的创作者演示](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@TheMattBerman](https://x.com/TheMattBerman))
+
+[查看原帖](https://x.com/TheMattBerman/status/2130445397961187577)
 
 [返回案例画廊](../../README_zh-CN.md#case-57)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130445011367911424/vid/avc1/480x360/7tnMuTux9A37JDOl.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130445011367911424/vid/avc1/480x360/7tnMuTux9A37JDOl.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130445011367911424/img/XnZlgYM88_a4VAdR.jpg" alt="分层后拖放图像元素的创作者演示"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130445011367911424/img/XnZlgYM88_a4VAdR.jpg" alt="分层后拖放图像元素的创作者演示"></a>

@@ -1,5 +1,7 @@
 <a id="case-22"></a>
-### Case 22: [Compare a watchmaker scene on twenty-one criteria](https://x.com/Inmerson/status/2130334358170968540) ( by [@Inmerson](https://x.com/Inmerson))
+### Case 22: [Compare a watchmaker scene on twenty-one criteria](https://evolink.ai/nano-banana-3-prompts) ( by [@Inmerson](https://x.com/Inmerson))
+
+[Original post](https://x.com/Inmerson/status/2130334358170968540)
 
 [Back to Gallery](../README.md#case-22)
 
@@ -9,9 +11,9 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZB3y1pXUAAFL3O.jpg" alt="Compare a watchmaker scene on twenty-one criteria">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB3y1pXUAAFL3O.jpg" alt="Compare a watchmaker scene on twenty-one criteria"></a>
 
-<img src="https://pbs.twimg.com/media/HZB3zi3XcAAQBKv.jpg" alt="Compare a watchmaker scene on twenty-one criteria">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB3zi3XcAAQBKv.jpg" alt="Compare a watchmaker scene on twenty-one criteria"></a>
 
 ## Original prompt
 

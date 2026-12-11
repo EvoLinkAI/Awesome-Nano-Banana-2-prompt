@@ -1,5 +1,7 @@
 <a id="case-20"></a>
-### 案例 20: [同一张人物参考照片的四模型对照](https://x.com/ozansihay/status/2130337478460469424) ( 作者 [@ozansihay](https://x.com/ozansihay))
+### 案例 20: [同一张人物参考照片的四模型对照](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@ozansihay](https://x.com/ozansihay))
+
+[查看原帖](https://x.com/ozansihay/status/2130337478460469424)
 
 [返回案例画廊](../../README_zh-CN.md#case-20)
 
@@ -9,13 +11,13 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZB6a4_WwAAVw7D.jpg" alt="同一张人物参考照片的四模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB6a4_WwAAVw7D.jpg" alt="同一张人物参考照片的四模型对照"></a>
 
-<img src="https://pbs.twimg.com/media/HZB6cWtWwAAZW2S.jpg" alt="同一张人物参考照片的四模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB6cWtWwAAZW2S.jpg" alt="同一张人物参考照片的四模型对照"></a>
 
-<img src="https://pbs.twimg.com/media/HZB6mneWoAAgw71.jpg" alt="同一张人物参考照片的四模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB6mneWoAAgw71.jpg" alt="同一张人物参考照片的四模型对照"></a>
 
-<img src="https://pbs.twimg.com/media/HZB6nTCXUAEXxrd.jpg" alt="同一张人物参考照片的四模型对照">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB6nTCXUAEXxrd.jpg" alt="同一张人物参考照片的四模型对照"></a>
 
 ## 原始提示词
 

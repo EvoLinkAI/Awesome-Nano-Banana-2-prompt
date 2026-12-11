@@ -1,5 +1,7 @@
 <a id="case-134"></a>
-### 案例 134: [Gemini Notebook 漫画功能的官方演示](https://x.com/Gemini_Notebook/status/2130352308068524537) ( 作者 [@Gemini_Notebook](https://x.com/Gemini_Notebook))
+### 案例 134: [Gemini Notebook 漫画功能的官方演示](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@Gemini_Notebook](https://x.com/Gemini_Notebook))
+
+[查看原帖](https://x.com/Gemini_Notebook/status/2130352308068524537)
 
 [返回案例画廊](../../README_zh-CN.md#case-134)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130352031370182656/vid/avc1/640x360/0LgaL1LBRiwcKq_E.mp4?tag=29)
 
-<a href="https://video.twimg.com/amplify_video/2130352031370182656/vid/avc1/640x360/0LgaL1LBRiwcKq_E.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2130352031370182656/img/vmtZQR-FBOIwR5-w.jpg" alt="Gemini Notebook 漫画功能的官方演示"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130352031370182656/img/vmtZQR-FBOIwR5-w.jpg" alt="Gemini Notebook 漫画功能的官方演示"></a>

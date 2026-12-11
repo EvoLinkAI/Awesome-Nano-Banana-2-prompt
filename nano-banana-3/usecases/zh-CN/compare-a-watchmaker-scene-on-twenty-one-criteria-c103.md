@@ -1,5 +1,7 @@
 <a id="case-22"></a>
-### 案例 22: [同提示词按 21 项标准逐项比较](https://x.com/Inmerson/status/2130334358170968540) ( 作者 [@Inmerson](https://x.com/Inmerson))
+### 案例 22: [同提示词按 21 项标准逐项比较](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@Inmerson](https://x.com/Inmerson))
+
+[查看原帖](https://x.com/Inmerson/status/2130334358170968540)
 
 [返回案例画廊](../../README_zh-CN.md#case-22)
 
@@ -9,9 +11,9 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZB3y1pXUAAFL3O.jpg" alt="同提示词按 21 项标准逐项比较">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB3y1pXUAAFL3O.jpg" alt="同提示词按 21 项标准逐项比较"></a>
 
-<img src="https://pbs.twimg.com/media/HZB3zi3XcAAQBKv.jpg" alt="同提示词按 21 项标准逐项比较">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZB3zi3XcAAQBKv.jpg" alt="同提示词按 21 项标准逐项比较"></a>
 
 ## 原始提示词
 

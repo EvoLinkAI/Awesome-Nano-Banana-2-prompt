@@ -1,5 +1,7 @@
 <a id="case-77"></a>
-### 案例 77: [检测局部改图时其余部分的保留程度](https://x.com/juliencdt/status/2130408440593875410) ( 作者 [@juliencdt](https://x.com/juliencdt))
+### 案例 77: [检测局部改图时其余部分的保留程度](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@juliencdt](https://x.com/juliencdt))
+
+[查看原帖](https://x.com/juliencdt/status/2130408440593875410)
 
 [返回案例画廊](../../README_zh-CN.md#case-77)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130408126025191424/vid/avc1/598x360/YCsWv0JwDabMxHrY.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130408126025191424/vid/avc1/598x360/YCsWv0JwDabMxHrY.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130408126025191424/img/B6eCgGpQJVZg6Nrb.jpg" alt="检测局部改图时其余部分的保留程度"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130408126025191424/img/B6eCgGpQJVZg6Nrb.jpg" alt="检测局部改图时其余部分的保留程度"></a>

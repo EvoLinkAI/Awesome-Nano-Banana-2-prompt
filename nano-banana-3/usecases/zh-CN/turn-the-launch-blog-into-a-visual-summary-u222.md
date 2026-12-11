@@ -1,5 +1,7 @@
 <a id="case-136"></a>
-### 案例 136: [作者把发布博文交给 Nano Banana 3 做视觉摘要](https://x.com/fofrAI/status/2130348639533092909) ( 作者 [@fofrAI](https://x.com/fofrAI))
+### 案例 136: [作者把发布博文交给 Nano Banana 3 做视觉摘要](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@fofrAI](https://x.com/fofrAI))
+
+[查看原帖](https://x.com/fofrAI/status/2130348639533092909)
 
 [返回案例画廊](../../README_zh-CN.md#case-136)
 
@@ -9,4 +11,4 @@
 
 类型: Demo | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCEX5EX0AAeixY.jpg" alt="作者把发布博文交给 Nano Banana 3 做视觉摘要">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCEX5EX0AAeixY.jpg" alt="作者把发布博文交给 Nano Banana 3 做视觉摘要"></a>

@@ -1,5 +1,7 @@
 <a id="case-155"></a>
-### Case 155: [Compare photorealistic output with local editing](https://x.com/xiangning0/status/2130448589558104279) ( by [@xiangning0](https://x.com/xiangning0))
+### Case 155: [Compare photorealistic output with local editing](https://evolink.ai/nano-banana-3-prompts) ( by [@xiangning0](https://x.com/xiangning0))
+
+[Original post](https://x.com/xiangning0/status/2130448589558104279)
 
 [Back to Gallery](../README.md#case-155)
 
@@ -9,6 +11,6 @@
 
 Type: Evaluation | Date: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZDWTqcbsAAYP0n.jpg" alt="Compare photorealistic output with local editing">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDWTqcbsAAYP0n.jpg" alt="Compare photorealistic output with local editing"></a>
 
-<img src="https://pbs.twimg.com/media/HZDWTqTaIAAbgNe.jpg" alt="Compare photorealistic output with local editing">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZDWTqTaIAAbgNe.jpg" alt="Compare photorealistic output with local editing"></a>

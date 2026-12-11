@@ -1,5 +1,7 @@
 <a id="case-180"></a>
-### 案例 180: [评看一张生成界面的视觉设计](https://x.com/AdamHoltererer/status/2130352969644441836) (作者 [@AdamHoltererer](https://x.com/AdamHoltererer))
+### 案例 180: [评看一张生成界面的视觉设计](https://evolink.ai/nano-banana-3-prompts) (作者 [@AdamHoltererer](https://x.com/AdamHoltererer))
+
+[查看原帖](https://x.com/AdamHoltererer/status/2130352969644441836)
 
 [返回案例画廊](../../README_zh-CN.md#case-180)
 
@@ -9,4 +11,4 @@
 
 类型: Evaluation | 日期: 2026-12-08
 
-<img src="https://pbs.twimg.com/media/HZCIsN_XgAAexFO.jpg" alt="评看一张生成界面的视觉设计">
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/media/HZCIsN_XgAAexFO.jpg" alt="评看一张生成界面的视觉设计"></a>

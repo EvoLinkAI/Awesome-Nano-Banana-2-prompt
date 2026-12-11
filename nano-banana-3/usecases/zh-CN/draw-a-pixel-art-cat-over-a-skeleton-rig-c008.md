@@ -1,5 +1,7 @@
 <a id="case-89"></a>
-### 案例 89: [从骨架草图生成像素猫](https://x.com/gtanczyk/status/2130382657250886054) ( 作者 [@gtanczyk](https://x.com/gtanczyk))
+### 案例 89: [从骨架草图生成像素猫](https://evolink.ai/nano-banana-3-prompts) ( 作者 [@gtanczyk](https://x.com/gtanczyk))
+
+[查看原帖](https://x.com/gtanczyk/status/2130382657250886054)
 
 [返回案例画廊](../../README_zh-CN.md#case-89)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130381648835309568/vid/avc1/640x360/y7B4S6Xr94JmRxAE.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130381648835309568/vid/avc1/640x360/y7B4S6Xr94JmRxAE.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130381648835309568/img/SMvGMA16bH-sX5Cg.jpg" alt="从骨架草图生成像素猫"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130381648835309568/img/SMvGMA16bH-sX5Cg.jpg" alt="从骨架草图生成像素猫"></a>

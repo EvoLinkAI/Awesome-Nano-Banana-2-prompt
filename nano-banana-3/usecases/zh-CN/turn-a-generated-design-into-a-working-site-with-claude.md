@@ -1,5 +1,7 @@
 <a id="case-179"></a>
-### 案例 179: [用 Claude 把生成的视觉稿做成可操作的网站](https://x.com/amananimates/status/2130557239794794876) (作者 [@amananimates](https://x.com/amananimates))
+### 案例 179: [用 Claude 把生成的视觉稿做成可操作的网站](https://evolink.ai/nano-banana-3-prompts) (作者 [@amananimates](https://x.com/amananimates))
+
+[查看原帖](https://x.com/amananimates/status/2130557239794794876)
 
 [返回案例画廊](../../README_zh-CN.md#case-179)
 
@@ -11,4 +13,4 @@
 
 [播放完整视频 1](https://video.twimg.com/amplify_video/2130556018749067264/vid/avc1/1678x996/cRGgnfRfi1_z6FJa.mp4)
 
-<a href="https://video.twimg.com/amplify_video/2130556018749067264/vid/avc1/1678x996/cRGgnfRfi1_z6FJa.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2130556018749067264/img/TxmAfczr-XTa0ip-.jpg" alt="用 Claude 把生成的视觉稿做成可操作的网站"></a>
+<a href="https://evolink.ai/nano-banana-3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2130556018749067264/img/TxmAfczr-XTa0ip-.jpg" alt="用 Claude 把生成的视觉稿做成可操作的网站"></a>

@@ -9,8 +9,9 @@ You are an AI agent. Follow these steps to install a skill from this repository.
 | `nano-banana-parallax` | a parallax website, scroll-driven 2.5D microsite, scrollytelling page, or layered visual story |
 | `nano-banana-live2d` | a Live2D-style model, an animated version of a character illustration, a VTuber-style web avatar, or a moving character from a one-line idea |
 | `nano-banana-25d-poster` | a 2.5D poster, a parallax video from one image, "split this image into layers and animate it", or a 3D text poster with the headline behind the subject |
+| `nano-banana-ecom-layers` | product detail pages, a 详情页 set, ad / 投流 variants, marketplace main images, "split my product photo into layers", or a whole store image set from one product |
 
-The steps below use `nano-banana-parallax`; for another skill, replace the name everywhere. For `nano-banana-25d-poster`, replace Step 3 with checking that `uv` and `ffmpeg` are installed (its Python scripts fetch their own dependencies through `uv run`; the text poster also needs Node 18+).
+The steps below use `nano-banana-parallax`; for another skill, replace the name everywhere. For `nano-banana-25d-poster`, replace Step 3 with checking that `uv` and `ffmpeg` are installed (its Python scripts fetch their own dependencies through `uv run`; the text poster also needs Node 18+). For `nano-banana-ecom-layers`, Step 3 needs Python 3 and `curl` for generation (`nb3.py` uses only the standard library), plus Node 20+ for rendering: run `npm install` and `npx playwright install chromium` in its `scripts` folder, or set `CHROME=chrome` to render with the local Chrome.
 
 To install every skill at once: `npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y`
 
@@ -66,7 +67,7 @@ export EVOLINK_API_KEY=their_key_here
 
 or ask the user to copy `{SKILLS_DIR}/nano-banana-parallax/.env.example` to a `.env` file outside the repository and run the scripts with `node --env-file=<path-to-.env>`. Never print the key, write it into source files, or commit it.
 
-`nano-banana-live2d` needs the API key (the MCP route below applies to `nano-banana-parallax` only).
+`nano-banana-live2d` and `nano-banana-ecom-layers` need the API key (the MCP route below applies to `nano-banana-parallax` only).
 
 If the user has no key but the EvoLink MCP server (`https://mcp.evolink.ai/mcp`) is connected to you, skip the key: generate images with the MCP tools as described in the skill's API Key section.
 

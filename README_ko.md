@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Nano Banana 3로 완성본까지 만들어 주는 에이전트 스킬 3개입니다. 명령어를 Claude Code, Codex, Cursor 같은 코딩 에이전트에 붙여 넣고, 만들고 싶은 것을 말하면 됩니다.
+Nano Banana 3로 완성본까지 만들어 주는 에이전트 스킬 4개입니다. 명령어를 Claude Code, Codex, Cursor 같은 코딩 에이전트에 붙여 넣고, 만들고 싶은 것을 말하면 됩니다.
 
 **🌐 패럴랙스 웹사이트**: 요청 문장이나 이미지 한 장으로 스크롤에 반응하는 4K 2.5D 패럴랙스 웹사이트를 만듭니다.
 
@@ -49,6 +49,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+```
+
+**🛍️ 이커머스 이미지 세트**: 제품 하나로 스토어용 이미지 한 세트를 만듭니다. Nano Banana 3가 메인 사진을 만들고, 편집 가능한 레이어로 나누고, 제품을 실제 그림자와 함께 새 배경에 배치하고, 같은 사진에서 변형을 만듭니다. 그다음 상세페이지 12장과 광고 변형 10장(3:4 / 1:1 / 9:16)을 구성하며, 문구와 가격은 수정할 수 있습니다.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
 ```
 
 한 번에 모두 설치:

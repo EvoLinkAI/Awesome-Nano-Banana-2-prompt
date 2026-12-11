@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Nano Banana 3 で完成品まで作る 3 つのエージェントスキルです。コマンドを Claude Code、Codex、Cursor などのコーディングエージェントに貼り付けて、作りたいものを伝えてください。
+Nano Banana 3 で完成品まで作る 4 つのエージェントスキルです。コマンドを Claude Code、Codex、Cursor などのコーディングエージェントに貼り付けて、作りたいものを伝えてください。
 
 **🌐 パララックスサイト**：指示文か画像 1 枚から、スクロールで動く 4K の 2.5D パララックスサイトを作ります。
 
@@ -49,6 +49,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+```
+
+**🛍️ EC 画像一式**：商品 1 つからストア用の画像一式を作ります。Nano Banana 3 がメイン写真を作り、編集できるレイヤーに分け、商品を自然な影ごと新しい背景に置き、同じ写真の上でバリエーションを作ります。そのうえで商品詳細ページ 12 枚と広告バリエーション 10 枚（3:4 / 1:1 / 9:16）を組みます。コピーと価格はあとから変えられます。
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
 ```
 
 すべてを 1 コマンドで：

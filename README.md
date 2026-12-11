@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Two agent skills that turn Nano Banana 3 into finished work. Paste a command into Claude Code, Codex, Cursor or another coding agent, then tell it what to make.
+Three agent skills that turn Nano Banana 3 into finished work. Paste a command into Claude Code, Codex, Cursor or another coding agent, then tell it what to make.
 
 **🌐 Parallax website**: a brief or one image becomes a scroll-driven 4K 2.5D website.
 
@@ -39,10 +39,24 @@ Two agent skills that turn Nano Banana 3 into finished work. Paste a command int
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
 ```
 
-**🎭 Live2D-style character**: one image or one sentence becomes an interactive web character that follows the mouse, blinks and moves its lips.
+**🎭 Live2D-style character**: one image or one sentence becomes an interactive web character that follows the mouse, blinks, talks and sways its hair. It ships as one HTML rig viewer: expressions and motions on the left, a toolbar on top, live parameter sliders and every part layer on the right.
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+```
+
+<p align="center"><img src="assets/skills/live2d-rig-viewer.jpg" alt="The rig viewer page made by the Live2D skill: a twin-tailed schoolgirl in the centre, expressions and motions on the left, a toolbar on top, and angle, eye, body and physics sliders with a part-layer checklist on the right" width="100%"></p>
+
+**🎞️ 2.5D motion poster**: one image becomes a layered 2.5D parallax video plus the layer assets; give it a product or a headline and it also makes a 3D text poster with the words behind the subject.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+```
+
+All three in one command:
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
 ```
 
 Then ask, for example: `Use nano-banana-parallax to build a parallax site for a mountain tea house` or `Use nano-banana-live2d to turn this character image into a Live2D-style avatar`.

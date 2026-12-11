@@ -45,6 +45,18 @@ Measured on 2026-12-10 with Nano Banana 3 on EvoLink, 2K, 3:4. Every scenario mu
   time, re-composite 1.83/255; fixed "open-mouth patch includes the jaw line" (→ patch limited to the face
   interior). 13 calls, $0.740, plus $0.050 for the simulated upload
 
+## Scenario 3b: fine split of an uploaded image (17 parts)
+
+- Input: a front-facing anime girl with a large ribbon, long side locks and an ahoge; standard plus the
+  [fine split](layer-prompts.md#fine-split-17-parts): `arm_L` / `arm_R`, `side_lock_L` / `side_lock_R`,
+  `ahoge`, `ribbon_bow`, `ribbon_tails`, with `layerPrompts` redoing `front_hair` and `body`
+- Pass: audit PASS; every new layer A3 under 8; no hole at the shoulders under wind or body twist; QA 0
+  errors at 60 fps
+- Measured: pass. 9 calls on top of the 14-call standard rig, $0.54 (23 calls, $1.33 in all); new layers A3
+  2.3 to 6.4; re-composite 1.87/255; front_hair A1 WARN (background keyed by script). Nano Banana 3 returned
+  the arms swapped (`arm_R` showed the screen-left arm): check the breakdown sheet and swap the raw files
+  before `clean` if so. 0.73 MB HTML at `--height 2336`
+
 ## Scenario 4: lite tier
 
 - Input: the scenario 0 master, `tier: lite`

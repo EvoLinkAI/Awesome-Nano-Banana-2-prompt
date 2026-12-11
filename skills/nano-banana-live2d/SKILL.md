@@ -5,8 +5,10 @@ description: >-
   web character: Nano Banana 3 (through EvoLink) splits the character into
   pixel-registered transparent part layers, scripts calibrate and audit them,
   and everything ships as one self-contained HTML file (zero-dependency WebGL,
-  mouse follow, blinking, lip movement, hair physics, 7 expressions, layer
-  breakdown and mesh views, Chinese / English / Japanese UI). Use when the user
+  mouse follow, blinking, lip movement, per-part hair physics and wind, 8
+  expressions, 5 motions, a rig-viewer UI with live parameter sliders and a
+  part-layer checklist, layer breakdown and mesh views, Chinese / English /
+  Japanese UI). Use when the user
   asks to make a Live2D model, animate a character illustration, turn a picture
   into Live2D, build a VTuber-style web avatar, or "nano banana live2d". Not for
   official Cubism .moc3 projects, and not for parallax websites (use
@@ -15,14 +17,18 @@ homepage: https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library
 license: Apache-2.0
 metadata:
   author: cheercheung
-  version: "1.0.0"
+  version: "1.1.0"
   model: gemini-nano-banana-3 via EvoLink
 ---
 
 # Nano Banana Live2D
 
-Input: one image or one sentence. Output: `dist/index.html`, a 0.3 to 0.6 MB single file that opens
+Input: one image or one sentence. Output: `dist/index.html`, a 0.3 to 0.8 MB single file that opens
 straight in a browser: a character that follows the mouse, blinks, talks and sways its hair.
+
+The page is a dark **rig viewer**: expressions and motions on the left, a toolbar on top (follow, blink,
+breathing, physics, mesh, layer breakdown, background, view reset), live parameter sliders and a part-layer
+checklist on the right, an FPS badge. This is the default layout; `build --ui classic` keeps the old one.
 
 - **Not Live2D Cubism.** No `.moc3`, no Cubism SDK. Call the result "Live2D-style"; the page footer already
   says it is not affiliated with Live2D Inc.
@@ -83,6 +89,8 @@ Fill it in after looking at the master; fields are documented in
 - `extras`: one entry per part that sways on its own (`role`: `hair_tail` / `accessory_head` /
   `accessory_body`; `z`: `behind_back_hair` / `behind_body` / `above_body` / `above_front_hair`)
 - `baseline`: skin and jawline notes that keep the face layer from drifting in colour
+- For a very detailed rig (separate arms, side locks, ahoge, ribbon knot and tails), follow
+  [Fine split](references/layer-prompts.md#fine-split-17-parts): about 9 more calls
 
 ### 3. Plan and generate the layers
 ```bash
@@ -105,7 +113,7 @@ node $P audit --dir . ; node $P sheet --plan plan.json
 
 ### 5. Build and browser QA
 ```bash
-node $P build --dir .                                          # -> dist/index.html
+node $P build --dir .                                          # -> dist/index.html (add --height 2336 for full detail, --ui classic for the old UI)
 node $Q --html dist/index.html --out qa --video                # screenshot matrix + qa.json + demo video
 ```
 Look at every one of `qa/R2-turn-matrix.jpg`, `R3-gaze.jpg`, `R4-eyes-mouth.jpg`, `R4b-expressions.jpg`,

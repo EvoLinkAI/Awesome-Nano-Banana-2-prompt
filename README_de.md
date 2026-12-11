@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Zwei Agent Skills, die mit Nano Banana 3 fertige Ergebnisse liefern. Füge einen Befehl in Claude Code, Codex, Cursor oder einen anderen Coding-Agenten ein und sag ihm, was entstehen soll.
+Drei Agent Skills, die mit Nano Banana 3 fertige Ergebnisse liefern. Füge einen Befehl in Claude Code, Codex, Cursor oder einen anderen Coding-Agenten ein und sag ihm, was entstehen soll.
 
 **🌐 Parallax-Website**: Aus einem Briefing oder einem Bild wird eine scrollgesteuerte 4K-2.5D-Parallax-Website.
 
@@ -43,6 +43,18 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+```
+
+**🎞️ 2.5D-Motion-Poster**: Aus einem Bild werden transparente Ebenen, ein 2.5D-Parallax-Video und die Ebenen als Dateien. Mit Produkt oder Slogan entsteht zusätzlich ein 3D-Textposter, bei dem die Schrift hinter dem Motiv liegt.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+```
+
+Alle auf einmal:
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
 ```
 
 Dann zum Beispiel: `Baue mit nano-banana-parallax eine Parallax-Website für ein Teehaus in den Bergen` oder `Mach mit nano-banana-live2d aus diesem Charakterbild einen Avatar im Live2D-Stil`.

@@ -4217,25 +4217,6 @@
       "prompt_sha256": null
     },
     {
-      "number": 223,
-      "category": "comparisons",
-      "slug": "nb3-223-test-product-shot-fidelity-across-five-examples",
-      "source": "https://x.com/spect3ral/status/2130701511420461338",
-      "author": "https://x.com/spect3ral",
-      "handle": "spect3ral",
-      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/gallery.gif",
-      "videos": [
-        {
-          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/poster-1.jpg",
-          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130701511420461338/video-1.mp4"
-        }
-      ],
-      "images": [],
-      "type": "Evaluation",
-      "date": "2026-12-10",
-      "prompt_sha256": null
-    },
-    {
       "number": 224,
       "category": "layers",
       "slug": "nb3-224-edit-vector-labels-in-a-generated-layered-svg",
@@ -6642,23 +6623,6 @@
       ],
       "images": [],
       "type": "Integration",
-      "date": "2026-12-10",
-      "prompt_sha256": null
-    },
-    {
-      "number": 354,
-      "category": "design",
-      "slug": "nb3-354-create-product-photography-from-an-original-reference",
-      "source": "https://x.com/lowtechstartup/status/2130787521730883711",
-      "author": "https://x.com/lowtechstartup",
-      "handle": "lowtechstartup",
-      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130787521730883711/image-1.jpg",
-      "videos": [],
-      "images": [
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130787521730883711/image-1.jpg",
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130787521730883711/image-2.jpg"
-      ],
-      "type": "Demo",
       "date": "2026-12-10",
       "prompt_sha256": null
     },
@@ -9283,6 +9247,217 @@
       "type": "Demo",
       "date": "2026-12-09",
       "prompt_sha256": null
+    },
+    {
+      "number": 496,
+      "category": "live2d",
+      "slug": "nb3-496-add-webcam-tracking-to-a-split-avatar",
+      "source": "https://x.com/de_nier_ai/status/2130995990618644892",
+      "author": "https://x.com/de_nier_ai",
+      "handle": "de_nier_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130995990618644892/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130995990618644892/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130995990618644892/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-10",
+      "prompt_sha256": null
+    },
+    {
+      "number": 497,
+      "category": "live2d",
+      "slug": "nb3-497-rig-split-character-layers-in-cubism-editor",
+      "source": "https://x.com/naoyuki_okada/status/2130866731677868344",
+      "author": "https://x.com/naoyuki_okada",
+      "handle": "naoyuki_okada",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130866731677868344/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130866731677868344/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130866731677868344/video-1-cfr.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-10",
+      "prompt_sha256": null
+    },
+    {
+      "number": 498,
+      "category": "live2d",
+      "slug": "nb3-498-build-a-14-layer-talking-character-introduction",
+      "source": "https://x.com/GeekCatX/status/2130968697531756701",
+      "author": "https://x.com/GeekCatX",
+      "handle": "GeekCatX",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130968697531756701/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130968697531756701/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130968697531756701/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-10",
+      "prompt_sha256": null
+    },
+    {
+      "number": 499,
+      "category": "live2d",
+      "slug": "nb3-499-animate-a-layered-game-character-in-webgl",
+      "source": "https://x.com/haiz_ai/status/2130982532044964244",
+      "author": "https://x.com/haiz_ai",
+      "handle": "haiz_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/video-1.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130982532044964244/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-10",
+      "prompt_sha256": null
+    },
+    {
+      "number": 500,
+      "category": "live2d",
+      "slug": "nb3-500-drive-svg-mouth-shapes-from-audio-volume",
+      "source": "https://x.com/piyoroppi/status/2131009627764752691",
+      "author": "https://x.com/piyoroppi",
+      "handle": "piyoroppi",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131009627764752691/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131009627764752691/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131009627764752691/video-1.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131009627764752691/image-1.png"
+      ],
+      "type": "Tutorial",
+      "date": "2026-12-10",
+      "prompt_sha256": null
+    },
+    {
+      "number": 501,
+      "category": "live2d",
+      "slug": "nb3-501-inspect-18-parts-in-a-live2d-preparation-app",
+      "source": "https://x.com/pokomko127/status/2131017582656598284",
+      "author": "https://x.com/pokomko127",
+      "handle": "pokomko127",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131017582656598284/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131017582656598284/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131017582656598284/video-1.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131017582656598284/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131017582656598284/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131017582656598284/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131017582656598284/image-4.jpg"
+      ],
+      "type": "Integration",
+      "date": "2026-12-10",
+      "prompt_sha256": null
+    },
+    {
+      "number": 502,
+      "category": "live2d",
+      "slug": "nb3-502-test-character-cutouts-on-difficult-poses",
+      "source": "https://x.com/AiQLee/status/2131034273918669309",
+      "author": "https://x.com/AiQLee",
+      "handle": "AiQLee",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131034273918669309/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131034273918669309/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131034273918669309/video-1-cfr.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-10",
+      "prompt_sha256": null
+    },
+    {
+      "number": 503,
+      "category": "game-assets",
+      "slug": "nb3-503-build-a-pixel-arena-game-from-image-assets",
+      "source": "https://x.com/kevin_t_ngo/status/2131041299927339474",
+      "author": "https://x.com/kevin_t_ngo",
+      "handle": "kevin_t_ngo",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131041299927339474/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131041299927339474/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131041299927339474/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-10",
+      "prompt_sha256": null
+    },
+    {
+      "number": 504,
+      "category": "editing",
+      "slug": "nb3-504-edit-sound-by-changing-spectrogram-pixels",
+      "source": "https://x.com/KobinFlow/status/2130860143906808313",
+      "author": "https://x.com/KobinFlow",
+      "handle": "KobinFlow",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130860143906808313/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130860143906808313/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2130860143906808313/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-10",
+      "prompt_sha256": null
+    },
+    {
+      "number": 505,
+      "category": "layers",
+      "slug": "nb3-505-create-seamless-parallax-loops-from-transparent-layers",
+      "source": "https://x.com/studio_yebisu/status/2131104177816469835",
+      "author": "https://x.com/studio_yebisu",
+      "handle": "studio_yebisu",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-1.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-2.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-3.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-3.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/poster-4.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131104177816469835/video-4.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-11",
+      "prompt_sha256": "256a69842dd384f7b1839a2f5ef6726b38edd8edb0573a2875d64d9cd80ff309"
     }
   ]
 }

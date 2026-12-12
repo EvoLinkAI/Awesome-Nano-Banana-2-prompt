@@ -6,6 +6,7 @@
     "live2d",
     "web",
     "game-assets",
+    "3d-texture-blender",
     "perception",
     "comics",
     "panoramas",
@@ -14,6 +15,17 @@
     "design",
     "comparisons"
   ],
+  "subcategories": {
+    "web": [
+      "web-parallax",
+      "web-interactive"
+    ],
+    "game-assets": [
+      "game-sprites",
+      "game-playable",
+      "game-scenes"
+    ]
+  },
   "cases": [
     {
       "number": 1,
@@ -152,7 +164,8 @@
       "type": "Demo",
       "date": "2026-12-09",
       "prompt_sha256": "169ba8ef55b8718671b02424ab5df061eb86ce7d3d682f2fea525f83a5f8fc7b",
-      "preview_original": "https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZDmWm-bIAABz_D.jpg",
+      "subcategory": "game-scenes"
     },
     {
       "number": 7,
@@ -480,7 +493,8 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": "2961d26d0c7bc3a66b88aa6c1daecaa36367cbe2db48c0b05da07faaa3cdf8c6",
-      "preview_original": "assets/previews/u003.gif"
+      "preview_original": "assets/previews/u003.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 24,
@@ -691,7 +705,7 @@
     },
     {
       "number": 35,
-      "category": "game-assets",
+      "category": "design",
       "slug": "create-ornate-gothic-lace-lettering-u221",
       "source": "https://x.com/nmatares/status/2130348780839215546",
       "author": "https://x.com/nmatares",
@@ -765,7 +779,7 @@
     },
     {
       "number": 39,
-      "category": "game-assets",
+      "category": "layers",
       "slug": "export-editable-svg-text-and-effects-c006",
       "source": "https://x.com/cobley_ben/status/2130371720196321429",
       "author": "https://x.com/cobley_ben",
@@ -905,7 +919,8 @@
       "type": "Evaluation",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZDaKmCbQAAYF74.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZDaKmCbQAAYF74.jpg",
+      "subcategory": "game-scenes"
     },
     {
       "number": 46,
@@ -1089,7 +1104,7 @@
     },
     {
       "number": 55,
-      "category": "game-assets",
+      "category": "layers",
       "slug": "inspect-editable-svg-output-u009",
       "source": "https://x.com/ai_for_success/status/2130471932500017223",
       "author": "https://x.com/ai_for_success",
@@ -1212,7 +1227,7 @@
     },
     {
       "number": 61,
-      "category": "web",
+      "category": "layers",
       "slug": "test-semitransparency-and-editable-svg-in-one-studio-u223",
       "source": "https://x.com/DynamicWebPaige/status/2130348573632147775",
       "author": "https://x.com/DynamicWebPaige",
@@ -1231,7 +1246,12 @@
       "also_in": [
         "game-assets"
       ],
-      "preview_original": "assets/previews/u223.gif"
+      "preview_original": "assets/previews/u223.gif",
+      "also_listed_in": [
+        {
+          "category": "design"
+        }
+      ]
     },
     {
       "number": 62,
@@ -1625,7 +1645,7 @@
     },
     {
       "number": 82,
-      "category": "game-assets",
+      "category": "design",
       "slug": "explore-documented-creation-edit-and-export-workflows-u139",
       "source": "https://x.com/crlaze/status/2130365831267979384",
       "author": "https://x.com/crlaze",
@@ -1644,7 +1664,12 @@
       "also_in": [
         "perception"
       ],
-      "preview_original": "assets/previews/u139.gif"
+      "preview_original": "assets/previews/u139.gif",
+      "also_listed_in": [
+        {
+          "category": "perception"
+        }
+      ]
     },
     {
       "number": 83,
@@ -1761,11 +1786,17 @@
       "also_in": [
         "perception"
       ],
-      "preview_original": "assets/previews/c002.gif"
+      "preview_original": "assets/previews/c002.gif",
+      "subcategory": "web-interactive",
+      "also_listed_in": [
+        {
+          "category": "perception"
+        }
+      ]
     },
     {
       "number": 88,
-      "category": "web",
+      "category": "game-assets",
       "slug": "build-a-transparent-sprite-tool-from-a-reference-image-c005",
       "source": "https://x.com/fofrAI/status/2130387363301879969",
       "author": "https://x.com/fofrAI",
@@ -1784,7 +1815,14 @@
       "also_in": [
         "game-assets"
       ],
-      "preview_original": "assets/previews/c005.gif"
+      "preview_original": "assets/previews/c005.gif",
+      "subcategory": "game-sprites",
+      "also_listed_in": [
+        {
+          "category": "web",
+          "subcategory": "web-interactive"
+        }
+      ]
     },
     {
       "number": 89,
@@ -1804,7 +1842,8 @@
       "type": "Demo",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/c008.gif"
+      "preview_original": "assets/previews/c008.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 90,
@@ -1824,11 +1863,12 @@
       "type": "Demo",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/c024.gif"
+      "preview_original": "assets/previews/c024.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 91,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "prototype-a-pbr-texture-generator-c025",
       "source": "https://x.com/Ben__Springer/status/2130447604563788169",
       "author": "https://x.com/Ben__Springer",
@@ -1863,7 +1903,8 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZDTfzCbgAA3531.png"
+      "preview_original": "https://pbs.twimg.com/media/HZDTfzCbgAA3531.png",
+      "subcategory": "game-scenes"
     },
     {
       "number": 93,
@@ -1883,7 +1924,8 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/c027.gif"
+      "preview_original": "assets/previews/c027.gif",
+      "subcategory": "game-scenes"
     },
     {
       "number": 94,
@@ -1903,7 +1945,8 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/c028.gif"
+      "preview_original": "assets/previews/c028.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 95,
@@ -1923,7 +1966,8 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/c029.gif"
+      "preview_original": "assets/previews/c029.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 96,
@@ -1947,7 +1991,8 @@
       "type": "Tutorial",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/c030.gif"
+      "preview_original": "assets/previews/c030.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 97,
@@ -1970,7 +2015,13 @@
       "also_in": [
         "perception"
       ],
-      "preview_original": "assets/previews/c031.gif"
+      "preview_original": "assets/previews/c031.gif",
+      "subcategory": "web-interactive",
+      "also_listed_in": [
+        {
+          "category": "perception"
+        }
+      ]
     },
     {
       "number": 98,
@@ -1993,7 +2044,13 @@
       "also_in": [
         "web"
       ],
-      "preview_original": "assets/previews/c032.gif"
+      "preview_original": "assets/previews/c032.gif",
+      "also_listed_in": [
+        {
+          "category": "web",
+          "subcategory": "web-interactive"
+        }
+      ]
     },
     {
       "number": 99,
@@ -2013,7 +2070,8 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/c033.gif"
+      "preview_original": "assets/previews/c033.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 100,
@@ -2056,7 +2114,13 @@
       "also_in": [
         "perception"
       ],
-      "preview_original": "assets/previews/c035.gif"
+      "preview_original": "assets/previews/c035.gif",
+      "subcategory": "web-interactive",
+      "also_listed_in": [
+        {
+          "category": "perception"
+        }
+      ]
     },
     {
       "number": 102,
@@ -2074,7 +2138,8 @@
       "type": "Limit",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZCrRXaWEAAQUNB.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZCrRXaWEAAQUNB.jpg",
+      "subcategory": "game-sprites"
     },
     {
       "number": 103,
@@ -2115,7 +2180,13 @@
       "also_in": [
         "panoramas"
       ],
-      "preview_original": "assets/previews/c038.gif"
+      "preview_original": "assets/previews/c038.gif",
+      "subcategory": "web-interactive",
+      "also_listed_in": [
+        {
+          "category": "panoramas"
+        }
+      ]
     },
     {
       "number": 105,
@@ -2134,7 +2205,8 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZClCduWkAAdJNG.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZClCduWkAAdJNG.jpg",
+      "subcategory": "game-playable"
     },
     {
       "number": 106,
@@ -2151,7 +2223,8 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZCfQ8tX0AELdL3.png"
+      "preview_original": "https://pbs.twimg.com/media/HZCfQ8tX0AELdL3.png",
+      "subcategory": "web-interactive"
     },
     {
       "number": 107,
@@ -2174,7 +2247,8 @@
       "type": "Evaluation",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/c041.gif"
+      "preview_original": "assets/previews/c041.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 108,
@@ -2194,7 +2268,8 @@
       "type": "Evaluation",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/c042.gif"
+      "preview_original": "assets/previews/c042.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 109,
@@ -2216,7 +2291,8 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/u004.gif"
+      "preview_original": "assets/previews/u004.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 110,
@@ -2236,11 +2312,12 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/u015.gif"
+      "preview_original": "assets/previews/u015.gif",
+      "subcategory": "game-scenes"
     },
     {
       "number": 111,
-      "category": "game-assets",
+      "category": "layers",
       "slug": "use-nano-banana-3-transparency-through-the-ai-sdk-u065",
       "source": "https://x.com/aisdk/status/2130408540271726957",
       "author": "https://x.com/aisdk",
@@ -2273,7 +2350,8 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/u081.gif"
+      "preview_original": "assets/previews/u081.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 113,
@@ -2293,11 +2371,12 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/u093.gif"
+      "preview_original": "assets/previews/u093.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 114,
-      "category": "game-assets",
+      "category": "editing",
       "slug": "open-nano-banana-3-workflows-in-comfyui-u109",
       "source": "https://x.com/ComfyUI/status/2130377828873240878",
       "author": "https://x.com/ComfyUI",
@@ -2316,7 +2395,12 @@
       "also_in": [
         "perception"
       ],
-      "preview_original": "assets/previews/u109.gif"
+      "preview_original": "assets/previews/u109.gif",
+      "also_listed_in": [
+        {
+          "category": "perception"
+        }
+      ]
     },
     {
       "number": 115,
@@ -2338,7 +2422,8 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/u113.gif"
+      "preview_original": "assets/previews/u113.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 116,
@@ -2358,7 +2443,8 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/u124.gif"
+      "preview_original": "assets/previews/u124.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 117,
@@ -2384,7 +2470,7 @@
     },
     {
       "number": 118,
-      "category": "game-assets",
+      "category": "design",
       "slug": "inspect-an-animated-gif-made-from-an-image-workflow-u178",
       "source": "https://x.com/nayuengin/status/2130354254741381363",
       "author": "https://x.com/nayuengin",
@@ -2404,7 +2490,7 @@
     },
     {
       "number": 119,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "turn-a-lamp-sketch-into-a-3d-printed-object-u233",
       "source": "https://x.com/googledevs/status/2130347734054170655",
       "author": "https://x.com/googledevs",
@@ -2598,7 +2684,7 @@
     },
     {
       "number": 129,
-      "category": "game-assets",
+      "category": "design",
       "slug": "test-small-type-signage-and-transparent-assets-c079",
       "source": "https://x.com/nayuengin/status/2130354119412167057",
       "author": "https://x.com/nayuengin",
@@ -2997,7 +3083,8 @@
       "type": "Evaluation",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZCkdcAWgAA6anT.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZCkdcAWgAA6anT.jpg",
+      "subcategory": "game-sprites"
     },
     {
       "number": 150,
@@ -3077,7 +3164,8 @@
       "type": "Evaluation",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZB3iuDW4AAyFcn.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZB3iuDW4AAyFcn.jpg",
+      "subcategory": "game-sprites"
     },
     {
       "number": 154,
@@ -3383,7 +3471,13 @@
       "also_in": [
         "web"
       ],
-      "preview_original": "assets/previews/2130546112713179347.gif"
+      "preview_original": "assets/previews/2130546112713179347.gif",
+      "also_listed_in": [
+        {
+          "category": "web",
+          "subcategory": "web-interactive"
+        }
+      ]
     },
     {
       "number": 170,
@@ -3406,7 +3500,13 @@
       "also_in": [
         "web"
       ],
-      "preview_original": "assets/previews/2130585240984846843.gif"
+      "preview_original": "assets/previews/2130585240984846843.gif",
+      "also_listed_in": [
+        {
+          "category": "web",
+          "subcategory": "web-interactive"
+        }
+      ]
     },
     {
       "number": 171,
@@ -3426,7 +3526,13 @@
       "also_in": [
         "web"
       ],
-      "preview_original": "https://pbs.twimg.com/media/HZEcVrCakAAROjQ.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZEcVrCakAAROjQ.jpg",
+      "also_listed_in": [
+        {
+          "category": "web",
+          "subcategory": "web-interactive"
+        }
+      ]
     },
     {
       "number": 172,
@@ -3469,7 +3575,13 @@
       "also_in": [
         "web"
       ],
-      "preview_original": "assets/previews/2130554834600505825.gif"
+      "preview_original": "assets/previews/2130554834600505825.gif",
+      "also_listed_in": [
+        {
+          "category": "web",
+          "subcategory": "web-interactive"
+        }
+      ]
     },
     {
       "number": 174,
@@ -3529,7 +3641,8 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/2130556325046411535.gif"
+      "preview_original": "assets/previews/2130556325046411535.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 177,
@@ -3552,7 +3665,13 @@
       "also_in": [
         "perception"
       ],
-      "preview_original": "assets/previews/2130359160021934543.gif"
+      "preview_original": "assets/previews/2130359160021934543.gif",
+      "subcategory": "web-interactive",
+      "also_listed_in": [
+        {
+          "category": "perception"
+        }
+      ]
     },
     {
       "number": 178,
@@ -3575,7 +3694,13 @@
       "also_in": [
         "perception"
       ],
-      "preview_original": "assets/previews/2130511453253959731.gif"
+      "preview_original": "assets/previews/2130511453253959731.gif",
+      "subcategory": "web-interactive",
+      "also_listed_in": [
+        {
+          "category": "perception"
+        }
+      ]
     },
     {
       "number": 179,
@@ -3595,11 +3720,12 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/2130557239794794876.gif"
+      "preview_original": "assets/previews/2130557239794794876.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 180,
-      "category": "web",
+      "category": "design",
       "slug": "review-the-visual-design-of-a-generated-interface",
       "source": "https://x.com/AdamHoltererer/status/2130352969644441836",
       "author": "https://x.com/AdamHoltererer",
@@ -3632,11 +3758,12 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/2130535411789275416.gif"
+      "preview_original": "assets/previews/2130535411789275416.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 182,
-      "category": "web",
+      "category": "game-assets",
       "slug": "build-a-browser-dungeon-game-with-generated-assets",
       "source": "https://x.com/akokoi1/status/2130520010221355298",
       "author": "https://x.com/akokoi1",
@@ -3655,7 +3782,14 @@
       "also_in": [
         "game-assets"
       ],
-      "preview_original": "assets/previews/2130520010221355298.gif"
+      "preview_original": "assets/previews/2130520010221355298.gif",
+      "subcategory": "game-playable",
+      "also_listed_in": [
+        {
+          "category": "web",
+          "subcategory": "web-interactive"
+        }
+      ]
     },
     {
       "number": 183,
@@ -3675,7 +3809,8 @@
       "type": "Demo",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/2130483077894083055.gif"
+      "preview_original": "assets/previews/2130483077894083055.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 184,
@@ -3692,11 +3827,12 @@
       "type": "Tutorial",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZEkKIFaIAA2YPU.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZEkKIFaIAA2YPU.jpg",
+      "subcategory": "game-sprites"
     },
     {
       "number": 185,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "animate-a-model-s-eye-texture-frame-by-frame",
       "source": "https://x.com/JungleSilicon/status/2130555948204998889",
       "author": "https://x.com/JungleSilicon",
@@ -3734,11 +3870,12 @@
       "type": "Demo",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "assets/previews/2130573206436384901.gif"
+      "preview_original": "assets/previews/2130573206436384901.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 187,
-      "category": "game-assets",
+      "category": "layers",
       "slug": "extract-editable-layers-and-svgs-in-google-flow",
       "source": "https://x.com/FlowbyGoogle/status/2130435097681883138",
       "author": "https://x.com/FlowbyGoogle",
@@ -3773,11 +3910,12 @@
       "type": "Integration",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZCi7B-WEAArhJS.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZCi7B-WEAArhJS.jpg",
+      "subcategory": "game-scenes"
     },
     {
       "number": 189,
-      "category": "game-assets",
+      "category": "layers",
       "slug": "inspect-layer-edits-and-svg-text-across-five-clips",
       "source": "https://x.com/AngryTomtweets/status/2130353500311969876",
       "author": "https://x.com/AngryTomtweets",
@@ -3813,7 +3951,7 @@
     },
     {
       "number": 190,
-      "category": "game-assets",
+      "category": "layers",
       "slug": "generate-png-assets-on-transparent-backgrounds",
       "source": "https://x.com/GUNNSMART/status/2130485027310105069",
       "author": "https://x.com/GUNNSMART",
@@ -3845,7 +3983,8 @@
       "type": "Demo",
       "date": "2026-12-08",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZCGI4HW4AAPb81.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZCGI4HW4AAPb81.jpg",
+      "subcategory": "game-sprites"
     },
     {
       "number": 192,
@@ -3868,11 +4007,17 @@
       "also_in": [
         "perception"
       ],
-      "preview_original": "assets/previews/2130521876564967614.gif"
+      "preview_original": "assets/previews/2130521876564967614.gif",
+      "subcategory": "game-sprites",
+      "also_listed_in": [
+        {
+          "category": "perception"
+        }
+      ]
     },
     {
       "number": 193,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "texture-procedurally-generated-rocks",
       "source": "https://x.com/JungleSilicon/status/2130578865441648709",
       "author": "https://x.com/JungleSilicon",
@@ -3907,11 +4052,12 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "https://pbs.twimg.com/media/HZFnNVfbAAAZk42.jpg"
+      "preview_original": "https://pbs.twimg.com/media/HZFnNVfbAAAZk42.jpg",
+      "subcategory": "game-scenes"
     },
     {
       "number": 195,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "add-transparent-assets-and-pbr-maps-to-a-three-js-toolset",
       "source": "https://x.com/majidmanzarpour/status/2130516370546721279",
       "author": "https://x.com/majidmanzarpour",
@@ -4147,7 +4293,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130697808865022389/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130697808865022389/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 208,
@@ -4171,7 +4318,7 @@
     },
     {
       "number": 209,
-      "category": "game-assets",
+      "category": "web",
       "slug": "nb3-209-prototype-three-interactive-demos-with-generated-image-assets",
       "source": "https://x.com/dhruvalgolakiya/status/2130698375314165779",
       "author": "https://x.com/dhruvalgolakiya",
@@ -4187,7 +4334,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698375314165779/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698375314165779/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 210,
@@ -4225,7 +4373,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698688486068344/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130698688486068344/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 212,
@@ -4478,7 +4627,7 @@
     },
     {
       "number": 226,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-226-retexture-the-yamimart-scene",
       "source": "https://x.com/JagTheHero/status/2130701744120172920",
       "author": "https://x.com/JagTheHero",
@@ -4514,7 +4663,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130702043732136080/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130702043732136080/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 228,
@@ -4650,7 +4800,8 @@
       "type": "Demo",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130703601362423812/image-1.jpg"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130703601362423812/image-1.jpg",
+      "subcategory": "game-sprites"
     },
     {
       "number": 235,
@@ -4829,7 +4980,7 @@
     },
     {
       "number": 244,
-      "category": "game-assets",
+      "category": "layers",
       "slug": "nb3-244-group-reference-subjects-into-separate-scene-layers",
       "source": "https://x.com/doe_naps/status/2130705565995409874",
       "author": "https://x.com/doe_naps",
@@ -4862,7 +5013,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130705837467242543/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130705837467242543/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 246,
@@ -5158,7 +5310,8 @@
       "type": "Tutorial",
       "date": "2026-12-10",
       "prompt_sha256": "4a09834ffb6f6c46c6f8980ec60ac0ceb8016d8dee3557c3d7b3705295b57c90",
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130742061485711704/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 262,
@@ -5225,7 +5378,8 @@
       "type": "Demo",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130744532924805337/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130744532924805337/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 265,
@@ -5245,7 +5399,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130744709828210857/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130744709828210857/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 266,
@@ -5265,7 +5420,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130744860223164512/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130744860223164512/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 267,
@@ -5325,7 +5481,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130745794903101618/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130745794903101618/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 270,
@@ -5345,7 +5502,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130746056543756301/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130746056543756301/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 271,
@@ -5365,7 +5523,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130746261523591456/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130746261523591456/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 272,
@@ -5427,7 +5586,7 @@
     },
     {
       "number": 275,
-      "category": "game-assets",
+      "category": "design",
       "slug": "nb3-275-animate-a-single-generated-frame-with-happywan",
       "source": "https://x.com/KscYusuf/status/2130747133963964863",
       "author": "https://x.com/KscYusuf",
@@ -5481,11 +5640,12 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130748510442074289/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130748510442074289/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 278,
-      "category": "perception",
+      "category": "3d-texture-blender",
       "slug": "nb3-278-make-blender-parallax-materials-from-one-plane",
       "source": "https://x.com/Atomic0111/status/2130749410581868805",
       "author": "https://x.com/Atomic0111",
@@ -5582,7 +5742,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130751864220299662/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130751864220299662/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 283,
@@ -5679,7 +5840,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753363767672959/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753363767672959/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 288,
@@ -5699,7 +5861,8 @@
       "type": "Evaluation",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753932020621732/image-1.jpg"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130753932020621732/image-1.jpg",
+      "subcategory": "game-scenes"
     },
     {
       "number": 289,
@@ -5832,7 +5995,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130755703250071967/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130755703250071967/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 296,
@@ -5852,7 +6016,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130756590446022817/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130756590446022817/gallery.gif",
+      "subcategory": "game-scenes"
     },
     {
       "number": 297,
@@ -5892,7 +6057,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130758380650393872/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130758380650393872/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 299,
@@ -6030,7 +6196,7 @@
     },
     {
       "number": 306,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-306-turn-illustrated-city-art-into-a-blender-district",
       "source": "https://x.com/DarkFactorr/status/2130763719407735067",
       "author": "https://x.com/DarkFactorr",
@@ -6157,7 +6323,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130765120594944199/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130765120594944199/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 313,
@@ -6189,7 +6356,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130765518974165212/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130765518974165212/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 314,
@@ -6226,7 +6394,8 @@
       "type": "Tutorial",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130765791448698940/image-1.jpg"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130765791448698940/image-1.jpg",
+      "subcategory": "game-sprites"
     },
     {
       "number": 316,
@@ -6246,7 +6415,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130765844288512089/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130765844288512089/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 317,
@@ -6414,7 +6584,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130772390724456648/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130772390724456648/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 327,
@@ -6454,7 +6625,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130773378642620921/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130773378642620921/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 329,
@@ -6514,7 +6686,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130776329855615454/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130776329855615454/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 332,
@@ -6557,7 +6730,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130777078500839506/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130777078500839506/gallery.gif",
+      "subcategory": "game-scenes"
     },
     {
       "number": 334,
@@ -6577,7 +6751,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130778258308309313/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130778258308309313/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 335,
@@ -6658,11 +6833,12 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130780778934218753/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130780778934218753/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 339,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-339-texture-procedural-mushrooms-with-generated-uv-maps",
       "source": "https://x.com/JungleSilicon/status/2130780915857305742",
       "author": "https://x.com/JungleSilicon",
@@ -6718,7 +6894,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130781701098111277/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130781701098111277/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 342,
@@ -6796,7 +6973,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784353290764791/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784353290764791/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 346,
@@ -6830,7 +7008,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784562376503397/image-1.jpg"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784562376503397/image-1.jpg",
+      "subcategory": "web-interactive"
     },
     {
       "number": 348,
@@ -6867,7 +7046,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784884549681454/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130784884549681454/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 350,
@@ -6936,7 +7116,8 @@
       "type": "Evaluation",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130786484982837303/image-1.png"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130786484982837303/image-1.png",
+      "subcategory": "game-scenes"
     },
     {
       "number": 353,
@@ -7182,7 +7363,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130793039035543740/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130793039035543740/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 367,
@@ -7226,7 +7408,7 @@
     },
     {
       "number": 369,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-369-texture-unwrapped-uvs-directly-from-a-prompt",
       "source": "https://x.com/RealAstropulse/status/2130794952317714855",
       "author": "https://x.com/RealAstropulse",
@@ -7320,7 +7502,7 @@
     },
     {
       "number": 374,
-      "category": "game-assets",
+      "category": "perception",
       "slug": "nb3-374-draw-spectrograms-for-animated-animal-sounds",
       "source": "https://x.com/quasa0/status/2130796631826014479",
       "author": "https://x.com/quasa0",
@@ -7378,7 +7560,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130796790673002960/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130796790673002960/gallery.gif",
+      "subcategory": "game-scenes"
     },
     {
       "number": 377,
@@ -7768,7 +7951,8 @@
       "type": "Demo",
       "date": "2026-12-10",
       "prompt_sha256": "31b5005edfbc303706cb034fbda6962990a710119001f0d17930b3c6833848ed",
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130805762167644368/image-1.jpg"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130805762167644368/image-1.jpg",
+      "subcategory": "game-scenes"
     },
     {
       "number": 396,
@@ -7806,7 +7990,7 @@
     },
     {
       "number": 398,
-      "category": "game-assets",
+      "category": "design",
       "slug": "nb3-398-generate-an-anime-fight-frame-by-frame",
       "source": "https://x.com/akartit/status/2130806516395704571",
       "author": "https://x.com/akartit",
@@ -7881,7 +8065,7 @@
     },
     {
       "number": 402,
-      "category": "game-assets",
+      "category": "design",
       "slug": "nb3-402-create-winter-mascot-art-and-a-transparent-sticker",
       "source": "https://x.com/hssyuu1500/status/2130808267945476185",
       "author": "https://x.com/hssyuu1500",
@@ -8007,7 +8191,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130810977390317686/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130810977390317686/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 409,
@@ -8045,7 +8230,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812082279059692/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812082279059692/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 411,
@@ -8183,7 +8369,8 @@
       "type": "Integration",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814752318443968/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814752318443968/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 418,
@@ -8520,7 +8707,7 @@
     },
     {
       "number": 435,
-      "category": "game-assets",
+      "category": "layers",
       "slug": "nb3-435-produce-transparent-illustration-assets",
       "source": "https://x.com/rika__illust/status/2130824063471800764",
       "author": "https://x.com/rika__illust",
@@ -8782,7 +8969,7 @@
     },
     {
       "number": 449,
-      "category": "design",
+      "category": "3d-texture-blender",
       "slug": "nb3-449-convert-blender-previs-into-photoreal-storyboards",
       "source": "https://x.com/PhantysseyAI/status/2130830458409955804",
       "author": "https://x.com/PhantysseyAI",
@@ -9010,7 +9197,7 @@
     },
     {
       "number": 461,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-461-turn-a-terrain-sketch-into-a-height-field",
       "source": "https://x.com/xikhar/status/2130848466171744501",
       "author": "https://x.com/xikhar",
@@ -9082,7 +9269,8 @@
       "type": "Demo",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130768172563488923/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130768172563488923/gallery.gif",
+      "subcategory": "game-scenes"
     },
     {
       "number": 465,
@@ -9292,7 +9480,8 @@
       "type": "Integration",
       "date": "2026-12-09",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130630939667787945/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-usecases-library/nano-banana-3/2026-12-10/2130630939667787945/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 475,
@@ -9316,7 +9505,7 @@
     },
     {
       "number": 477,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-477-generate-material-maps-and-tiling-decals",
       "source": "https://x.com/ozmant/status/2130587444718219384",
       "author": "https://x.com/ozmant",
@@ -9868,7 +10057,8 @@
       "type": "Tutorial",
       "date": "2026-12-10",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131041299927339474/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131041299927339474/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 504,
@@ -10020,7 +10210,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131313048011120753/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131313048011120753/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 511,
@@ -10040,7 +10231,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": "17bf87f6bfea203461f14628f330501b0e847431b2f6e3636e137e478831fa70",
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131329605688594707/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131329605688594707/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 512,
@@ -10060,7 +10252,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131135264450130096/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131135264450130096/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 513,
@@ -10083,7 +10276,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131250352838083014/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131250352838083014/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 514,
@@ -10105,7 +10299,8 @@
       "type": "Evaluation",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131173380737151467/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131173380737151467/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 515,
@@ -10456,7 +10651,7 @@
     },
     {
       "number": 532,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-532-build-a-rigged-unreal-metahuman-from-a-portrait",
       "source": "https://x.com/Stefan_3D_AI/status/2131301826431705456",
       "author": "https://x.com/Stefan_3D_AI",
@@ -10492,7 +10687,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131196313026920475/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131196313026920475/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 534,
@@ -10517,7 +10713,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131286352125886678/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131286352125886678/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 535,
@@ -10537,7 +10734,8 @@
       "type": "Evaluation",
       "date": "2026-12-11",
       "prompt_sha256": "ee7ba37caa9d2f0bc677df9b5cdac000856020f45f516819b52a0271c629b841",
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131181395120972225/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131181395120972225/gallery.gif",
+      "subcategory": "game-scenes"
     },
     {
       "number": 536,
@@ -10557,7 +10755,8 @@
       "type": "Integration",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131224960605864435/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131224960605864435/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 537,
@@ -10577,7 +10776,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131092886917935523/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131092886917935523/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 538,
@@ -10597,7 +10797,8 @@
       "type": "Tutorial",
       "date": "2026-12-11",
       "prompt_sha256": "ff8e0e08c9de7ea4b256efe305c1d8ac14443a5439397b9ce861bfada643af8b",
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131073812942684484/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131073812942684484/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 539,
@@ -10617,7 +10818,8 @@
       "type": "Limit",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131069633171968102/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131069633171968102/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 540,
@@ -10635,7 +10837,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131211572299395288/image-1.jpg"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131211572299395288/image-1.jpg",
+      "subcategory": "game-scenes"
     },
     {
       "number": 541,
@@ -10655,11 +10858,12 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131086183929413726/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131086183929413726/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 542,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-542-generate-game-decals-in-fabrika",
       "source": "https://x.com/acroqube/status/2131135246066454645",
       "author": "https://x.com/acroqube",
@@ -10695,7 +10899,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131233687337341364/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131233687337341364/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 544,
@@ -10715,7 +10920,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131168524777529394/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131168524777529394/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 545,
@@ -10735,7 +10941,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131069588439748998/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131069588439748998/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 546,
@@ -10892,7 +11099,8 @@
       "type": "Integration",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131227319939571958/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131227319939571958/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 554,
@@ -10924,7 +11132,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131135023382237526/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131135023382237526/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 555,
@@ -10944,7 +11153,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131222768364761445/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131222768364761445/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 556,
@@ -10964,7 +11174,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131340827309772991/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131340827309772991/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 557,
@@ -10984,7 +11195,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131126900521115956/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131126900521115956/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 558,
@@ -11004,7 +11216,8 @@
       "type": "Integration",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131315653906973054/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131315653906973054/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 559,
@@ -11024,7 +11237,8 @@
       "type": "Tutorial",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131180874398044522/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131180874398044522/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 560,
@@ -11041,7 +11255,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131180521438973974/image-1.jpg"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131180521438973974/image-1.jpg",
+      "subcategory": "web-interactive"
     },
     {
       "number": 561,
@@ -11061,7 +11276,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131277967007592755/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131277967007592755/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 562,
@@ -11081,7 +11297,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131093938094407947/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131093938094407947/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 563,
@@ -11101,7 +11318,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131059731993342399/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131059731993342399/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 564,
@@ -11121,7 +11339,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131335691573571825/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131335691573571825/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 565,
@@ -11141,7 +11360,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131365884946206808/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131365884946206808/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 566,
@@ -11161,7 +11381,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131365891505856821/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131365891505856821/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 567,
@@ -11181,7 +11402,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131329433424539954/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131329433424539954/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 568,
@@ -11201,11 +11423,12 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131376256537211214/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131376256537211214/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 569,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-569-texture-a-plague-doctor-model-in-blender",
       "source": "https://x.com/andreysuperior/status/2131162605205229977",
       "author": "https://x.com/andreysuperior",
@@ -11225,7 +11448,7 @@
     },
     {
       "number": 570,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-570-texture-a-3d-print-without-uv-unwrapping",
       "source": "https://x.com/ElectronDev/status/2131357182889279725",
       "author": "https://x.com/ElectronDev",
@@ -11245,7 +11468,7 @@
     },
     {
       "number": 571,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-571-edit-an-existing-uv-texture-map-directly",
       "source": "https://x.com/koguGameDev/status/2131315359429136642",
       "author": "https://x.com/koguGameDev",
@@ -11805,7 +12028,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131303328009085303/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131303328009085303/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 599,
@@ -12123,7 +12347,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131295942498509064/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131295942498509064/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 615,
@@ -12143,11 +12368,12 @@
       "type": "Tutorial",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131199934905094341/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131199934905094341/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 616,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-616-compare-generated-texture-maps-for-game-models",
       "source": "https://x.com/YorusDevs/status/2131132046353244346",
       "author": "https://x.com/YorusDevs",
@@ -12167,7 +12393,7 @@
     },
     {
       "number": 617,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-617-test-uv-texture-edits-on-a-character-model",
       "source": "https://x.com/ivy432hz/status/2131376978100211805",
       "author": "https://x.com/ivy432hz",
@@ -12203,7 +12429,8 @@
       "type": "Evaluation",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131058710009270683/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131058710009270683/gallery.gif",
+      "subcategory": "web-parallax"
     },
     {
       "number": 619,
@@ -12223,7 +12450,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131103100614152631/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131103100614152631/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 620,
@@ -12243,7 +12471,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131352126349799543/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131352126349799543/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 621,
@@ -12263,7 +12492,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131291836924690551/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131291836924690551/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 622,
@@ -12287,7 +12517,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131263950360895544/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131263950360895544/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 623,
@@ -12669,7 +12900,7 @@
     },
     {
       "number": 642,
-      "category": "design",
+      "category": "3d-texture-blender",
       "slug": "nb3-642-make-a-flat-blender-plane-look-mechanically-deep",
       "source": "https://x.com/neviannn/status/2131110977617957035",
       "author": "https://x.com/neviannn",
@@ -12747,7 +12978,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131093717947945322/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131093717947945322/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 646,
@@ -12767,7 +12999,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131143489945756143/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131143489945756143/gallery.gif",
+      "subcategory": "game-sprites"
     },
     {
       "number": 647,
@@ -12787,7 +13020,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131068980794401076/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131068980794401076/gallery.gif",
+      "subcategory": "game-playable"
     },
     {
       "number": 648,
@@ -12827,7 +13061,8 @@
       "type": "Integration",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131177265383743563/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131177265383743563/gallery.gif",
+      "subcategory": "game-scenes"
     },
     {
       "number": 650,
@@ -12847,11 +13082,12 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131126300723015885/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131126300723015885/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 651,
-      "category": "design",
+      "category": "3d-texture-blender",
       "slug": "nb3-651-design-a-music-plugin-interface-with-blender",
       "source": "https://x.com/BusyWorksBeats/status/2131262371620323464",
       "author": "https://x.com/BusyWorksBeats",
@@ -12899,7 +13135,8 @@
       "type": "Evaluation",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131240019889426812/image-1.jpg"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131240019889426812/image-1.jpg",
+      "subcategory": "game-sprites"
     },
     {
       "number": 654,
@@ -13027,7 +13264,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131243086038909346/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131243086038909346/gallery.gif",
+      "subcategory": "game-scenes"
     },
     {
       "number": 661,
@@ -13268,7 +13506,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131273578415022312/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131273578415022312/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 673,
@@ -13413,7 +13652,7 @@
     },
     {
       "number": 680,
-      "category": "game-assets",
+      "category": "web",
       "slug": "nb3-680-build-a-browser-shadow-puppet-stage",
       "source": "https://x.com/FiniYang/status/2131326739968364940",
       "author": "https://x.com/FiniYang",
@@ -13429,7 +13668,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131326739968364940/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131326739968364940/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 681,
@@ -13475,7 +13715,7 @@
     },
     {
       "number": 683,
-      "category": "game-assets",
+      "category": "web",
       "slug": "nb3-683-turn-a-cyberpunk-view-into-a-web-app",
       "source": "https://x.com/sigmode21/status/2131275230329057521",
       "author": "https://x.com/sigmode21",
@@ -13491,7 +13731,8 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131275230329057521/gallery.gif"
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131275230329057521/gallery.gif",
+      "subcategory": "web-interactive"
     },
     {
       "number": 684,
@@ -13532,7 +13773,7 @@
     },
     {
       "number": 686,
-      "category": "game-assets",
+      "category": "3d-texture-blender",
       "slug": "nb3-686-make-forest-floor-and-bark-textures-for-a-game",
       "source": "https://x.com/arcwrightengine/status/2131090872351834620",
       "author": "https://x.com/arcwrightengine",
@@ -13749,7 +13990,8 @@
       "images": [],
       "type": "Tutorial",
       "date": "2026-12-11",
-      "prompt_sha256": "028f0a6354193325411deab4d84f4480d57cd3752608eb6aeca92b3bfb0ea37c"
+      "prompt_sha256": "028f0a6354193325411deab4d84f4480d57cd3752608eb6aeca92b3bfb0ea37c",
+      "subcategory": "game-playable"
     },
     {
       "number": 697,
@@ -13769,7 +14011,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-11",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 698,
@@ -13789,7 +14032,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-11",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
     },
     {
       "number": 699,
@@ -13809,7 +14053,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
     },
     {
       "number": 700,
@@ -13826,7 +14071,8 @@
       ],
       "type": "Tutorial",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
     },
     {
       "number": 701,
@@ -14050,7 +14296,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
     },
     {
       "number": 712,
@@ -14179,7 +14426,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
     },
     {
       "number": 718,
@@ -14199,7 +14447,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
     },
     {
       "number": 719,
@@ -14219,7 +14468,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 720,
@@ -14242,7 +14492,8 @@
       ],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
     },
     {
       "number": 721,
@@ -14364,7 +14615,8 @@
       ],
       "type": "Demo",
       "date": "2026-12-11",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 727,
@@ -14479,7 +14731,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-11",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 733,
@@ -14634,7 +14887,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "game-playable"
     },
     {
       "number": 741,
@@ -14675,7 +14929,7 @@
     },
     {
       "number": 743,
-      "category": "perception",
+      "category": "3d-texture-blender",
       "slug": "nb3-743",
       "source": "https://x.com/Atomic0111/status/2131435422500917314",
       "author": "https://x.com/Atomic0111",
@@ -14695,7 +14949,7 @@
     },
     {
       "number": 744,
-      "category": "design",
+      "category": "3d-texture-blender",
       "slug": "nb3-744",
       "source": "https://x.com/YorusDevs/status/2131434973630451928",
       "author": "https://x.com/YorusDevs",
@@ -14731,7 +14985,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 746,
@@ -14906,7 +15161,8 @@
       ],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
     },
     {
       "number": 755,
@@ -14927,7 +15183,7 @@
     },
     {
       "number": 756,
-      "category": "design",
+      "category": "3d-texture-blender",
       "slug": "nb3-756",
       "source": "https://x.com/akakuma0219/status/2131554507805048846",
       "author": "https://x.com/akakuma0219",
@@ -15141,7 +15397,7 @@
     },
     {
       "number": 767,
-      "category": "design",
+      "category": "3d-texture-blender",
       "slug": "nb3-767",
       "source": "https://x.com/parumezan6/status/2131510400353227246",
       "author": "https://x.com/parumezan6",
@@ -15279,7 +15535,7 @@
     },
     {
       "number": 774,
-      "category": "design",
+      "category": "3d-texture-blender",
       "slug": "nb3-774",
       "source": "https://x.com/luta_ai/status/2131584445039903079",
       "author": "https://x.com/luta_ai",
@@ -15417,7 +15673,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 781,
@@ -15703,7 +15960,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-11",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 796,
@@ -15781,7 +16039,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "game-playable"
     },
     {
       "number": 800,
@@ -15822,7 +16081,8 @@
       ],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 802,
@@ -15959,7 +16219,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-11",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 809,
@@ -16019,7 +16280,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 812,
@@ -16059,7 +16321,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "game-playable"
     },
     {
       "number": 814,
@@ -16190,7 +16453,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 821,
@@ -16341,7 +16605,8 @@
       "images": [],
       "type": "Demo",
       "date": "2026-12-12",
-      "prompt_sha256": null
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
     },
     {
       "number": 829,

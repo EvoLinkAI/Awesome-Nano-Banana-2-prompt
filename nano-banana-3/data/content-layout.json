@@ -31,7 +31,7 @@
       "illustration",
       "photography",
       "storyboards",
-      "infographics",
+      "data-viz",
       "architecture"
     ],
     "capabilities": [
@@ -1357,7 +1357,7 @@
       "date": "2026-12-08",
       "prompt_sha256": null,
       "preview_original": "https://pbs.twimg.com/media/HZCWgZyXMAAx9ek.jpg",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 65,
@@ -2622,7 +2622,7 @@
       "date": "2026-12-08",
       "prompt_sha256": null,
       "preview_original": "https://pbs.twimg.com/media/HZDbv19aIAAqc9X.jpg",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 122,
@@ -2926,7 +2926,7 @@
       "date": "2026-12-08",
       "prompt_sha256": null,
       "preview_original": "https://pbs.twimg.com/media/HZCEX5EX0AAeixY.jpg",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 137,
@@ -6413,7 +6413,7 @@
       "date": "2026-12-10",
       "prompt_sha256": null,
       "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130764675713548554/image-1.jpg",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 310,
@@ -7483,7 +7483,7 @@
       "date": "2026-12-10",
       "prompt_sha256": null,
       "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130792108261052811/gallery.gif",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 364,
@@ -7819,7 +7819,7 @@
       "date": "2026-12-10",
       "prompt_sha256": null,
       "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130798390225031657/gallery.gif",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 381,
@@ -8450,7 +8450,7 @@
       "date": "2026-12-10",
       "prompt_sha256": "3e79e8de2b14863c8dcb2ea7306fc3493c87c8fd72584475e07eae58b031e9f8",
       "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130812312722534403/image-1.jpg",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 412,
@@ -8614,7 +8614,7 @@
       "date": "2026-12-10",
       "prompt_sha256": null,
       "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-10/2130814778830696918/image-1.jpg",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 420,
@@ -12383,7 +12383,7 @@
       "date": "2026-12-11",
       "prompt_sha256": null,
       "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131190755498905909/gallery.gif",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 603,
@@ -13038,7 +13038,7 @@
       "date": "2026-12-11",
       "prompt_sha256": null,
       "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131312612772368722/gallery.gif",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 635,
@@ -13535,7 +13535,7 @@
       "date": "2026-12-11",
       "prompt_sha256": null,
       "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-11/2131140398840234369/image-1.jpg",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 660,
@@ -15024,7 +15024,7 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": "b587ff08e9626863a7932a5744eb83ef6a29b2cdab323ecd7d43629644274dfc",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 732,
@@ -16555,7 +16555,7 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": "1c64de5eafe6fbe9ce3dde462938d3159324c8dfd0c5dea43cd57aafc9ac0d39",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 808,
@@ -16597,7 +16597,7 @@
       "type": "Demo",
       "date": "2026-12-11",
       "prompt_sha256": null,
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     },
     {
       "number": 810,
@@ -17219,7 +17219,7 @@
       "type": "Demo",
       "date": "2026-12-12",
       "prompt_sha256": "e82a26e2bc68084c719fefb3a3033e9306c9089e818104236721b7479f68fa0a",
-      "subcategory": "infographics"
+      "subcategory": "data-viz"
     }
   ],
   "gallery_preview_frame": {

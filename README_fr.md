@@ -91,7 +91,7 @@ Les images sont générées par Nano Banana 3 via EvoLink : [créez une clé API
     - [Personnages et illustration](#illustration) (46)
     - [Photographie et retouche](#photography) (35)
     - [Storyboards et graphisme animé](#storyboards) (42)
-    - [Infographies](#infographics) (15)
+    - [Infographies](#data-viz) (15)
     - [Architecture et aménagement intérieur](#architecture) (14)
   - [💬 Bande dessinée](#comics) (29)
   - [🌍 Panoramas à 360° et réalité virtuelle](#panoramas) (11)
@@ -328,7 +328,7 @@ La génération d’images utilise `EVOLINK_API_KEY` ou une connexion à EvoLink
 
 [Affiches et cartes en 2,5D](#poster-25d) (28) · [Personnages et illustration](#illustration) (46) · [Photographie et retouche](#photography) (35)
 
-[Storyboards et graphisme animé](#storyboards) (42) · [Infographies](#infographics) (15) · [Architecture et aménagement intérieur](#architecture) (14)
+[Storyboards et graphisme animé](#storyboards) (42) · [Infographies](#data-viz) (15) · [Architecture et aménagement intérieur](#architecture) (14)
 
 <a id="branding"></a>
 
@@ -453,7 +453,7 @@ La génération d’images utilise `EVOLINK_API_KEY` ou une connexion à EvoLink
 <tr valign=top><td id=case-221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/221-f4a44e66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Planches de référence de personnages pour des scènes d’action</b></a><br><a href=https://x.com/Saccc_c>@Saccc_c</a> <a href=nano-banana-3/usecases/nb3-221-character-reference-sheets-for-action-sequences.md>Détails</a></td><td id=case-120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/120-35171213.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Diriger une séance photo du Nouvel An dans Figma Weave</b></a><br><a href=https://x.com/gizakdag>@gizakdag</a> <a href=nano-banana-3/usecases/direct-a-new-year-photo-shoot-in-figma-weave-c009.md>Détails</a></td><td id=case-118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/118-9966173e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Examiner un GIF animé issu d’un flux de traitement d’images</b></a><br><a href=https://x.com/nayuengin>@nayuengin</a> <a href=nano-banana-3/usecases/inspect-an-animated-gif-made-from-an-image-workflow-u178.md>Détails</a></td></tr>
 </table>
 
-<a id="infographics"></a>
+<a id="data-viz"></a>
 
 #### Infographies
 

@@ -91,7 +91,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
     - [角色与插画](#illustration) (46)
     - [摄影与精修](#photography) (35)
     - [分镜与动态设计](#storyboards) (42)
-    - [信息可视化](#infographics) (15)
+    - [信息可视化](#data-viz) (15)
     - [建筑与室内设计](#architecture) (14)
   - [💬 漫画](#comics) (29)
   - [🌍 360° 全景与 VR](#panoramas) (11)
@@ -328,7 +328,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 [2.5D 立体海报与卡片](#poster-25d) (28) · [角色与插画](#illustration) (46) · [摄影与精修](#photography) (35)
 
-[分镜与动态设计](#storyboards) (42) · [信息可视化](#infographics) (15) · [建筑与室内设计](#architecture) (14)
+[分镜与动态设计](#storyboards) (42) · [信息可视化](#data-viz) (15) · [建筑与室内设计](#architecture) (14)
 
 <a id="branding"></a>
 
@@ -453,7 +453,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <tr valign=top><td id=case-221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/221-f4a44e66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>白底角色设定图衔接动作视频</b></a><br><a href=https://x.com/Saccc_c>@Saccc_c</a> <a href=nano-banana-3/usecases/zh-CN/nb3-221-character-reference-sheets-for-action-sequences.md>查看案例</a></td><td id=case-120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/120-35171213.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>用 Figma Weave 完成新年主题拍摄</b></a><br><a href=https://x.com/gizakdag>@gizakdag</a> <a href=nano-banana-3/usecases/zh-CN/direct-a-new-year-photo-shoot-in-figma-weave-c009.md>查看案例</a></td><td id=case-118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/118-9966173e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>查看作者如何把图像整理为动画 GIF</b></a><br><a href=https://x.com/nayuengin>@nayuengin</a> <a href=nano-banana-3/usecases/zh-CN/inspect-an-animated-gif-made-from-an-image-workflow-u178.md>查看案例</a></td></tr>
 </table>
 
-<a id="infographics"></a>
+<a id="data-viz"></a>
 
 #### 信息可视化
 

@@ -91,7 +91,7 @@ Görselleri EvoLink üzerinden Nano Banana 3 üretir: [bir API anahtarı oluştu
     - [Karakter tasarımı ve illüstrasyon](#illustration) (46)
     - [Fotoğraf ve rötuş](#photography) (35)
     - [Hikâye panoları ve hareketli grafikler](#storyboards) (42)
-    - [İnfografikler](#infographics) (15)
+    - [İnfografikler](#data-viz) (15)
     - [Mimari ve iç mekân tasarımı](#architecture) (14)
   - [💬 Çizgi romanlar](#comics) (29)
   - [🌍 360° panorama ve sanal gerçeklik](#panoramas) (11)
@@ -328,7 +328,7 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 
 [2,5D afişler ve kartlar](#poster-25d) (28) · [Karakter tasarımı ve illüstrasyon](#illustration) (46) · [Fotoğraf ve rötuş](#photography) (35)
 
-[Hikâye panoları ve hareketli grafikler](#storyboards) (42) · [İnfografikler](#infographics) (15) · [Mimari ve iç mekân tasarımı](#architecture) (14)
+[Hikâye panoları ve hareketli grafikler](#storyboards) (42) · [İnfografikler](#data-viz) (15) · [Mimari ve iç mekân tasarımı](#architecture) (14)
 
 <a id="branding"></a>
 
@@ -453,7 +453,7 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 <tr valign=top><td id=case-221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/221-f4a44e66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Aksiyon sahneleri için karakter referans paftaları</b></a><br><a href=https://x.com/Saccc_c>@Saccc_c</a> <a href=nano-banana-3/usecases/nb3-221-character-reference-sheets-for-action-sequences.md>Ayrıntı</a></td><td id=case-120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/120-35171213.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Figma Weave&#x27;de yılbaşı fotoğraf çekimini kurgulama</b></a><br><a href=https://x.com/gizakdag>@gizakdag</a> <a href=nano-banana-3/usecases/direct-a-new-year-photo-shoot-in-figma-weave-c009.md>Ayrıntı</a></td><td id=case-118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/118-9966173e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Görsel iş akışından üretilen hareketli GIF&#x27;i inceleme</b></a><br><a href=https://x.com/nayuengin>@nayuengin</a> <a href=nano-banana-3/usecases/inspect-an-animated-gif-made-from-an-image-workflow-u178.md>Ayrıntı</a></td></tr>
 </table>
 
-<a id="infographics"></a>
+<a id="data-viz"></a>
 
 #### İnfografikler
 

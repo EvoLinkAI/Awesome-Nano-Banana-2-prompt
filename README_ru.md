@@ -91,7 +91,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
     - [Герои и иллюстрации](#illustration) (46)
     - [Фото и ретушь](#photography) (35)
     - [Раскадровка и анимация](#storyboards) (42)
-    - [Инфографика](#infographics) (15)
+    - [Инфографика](#data-viz) (15)
     - [Архитектура и интерьеры](#architecture) (14)
   - [💬 Комиксы](#comics) (29)
   - [🌍 Панорамы 360° и VR](#panoramas) (11)
@@ -328,7 +328,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 [Плакаты и карточки 2,5D](#poster-25d) (28) · [Герои и иллюстрации](#illustration) (46) · [Фото и ретушь](#photography) (35)
 
-[Раскадровка и анимация](#storyboards) (42) · [Инфографика](#infographics) (15) · [Архитектура и интерьеры](#architecture) (14)
+[Раскадровка и анимация](#storyboards) (42) · [Инфографика](#data-viz) (15) · [Архитектура и интерьеры](#architecture) (14)
 
 <a id="branding"></a>
 
@@ -453,7 +453,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 <tr valign=top><td id=case-221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/221-f4a44e66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Листы референсов персонажей для экшен-сцен</b></a><br><a href=https://x.com/Saccc_c>@Saccc_c</a> <a href=nano-banana-3/usecases/nb3-221-character-reference-sheets-for-action-sequences.md>#221</a></td><td id=case-120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/120-35171213.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Постановка новогодней фотосессии в Figma Weave</b></a><br><a href=https://x.com/gizakdag>@gizakdag</a> <a href=nano-banana-3/usecases/direct-a-new-year-photo-shoot-in-figma-weave-c009.md>#120</a></td><td id=case-118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/118-9966173e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Проверка анимированного GIF из рабочего процесса с изображением</b></a><br><a href=https://x.com/nayuengin>@nayuengin</a> <a href=nano-banana-3/usecases/inspect-an-animated-gif-made-from-an-image-workflow-u178.md>#118</a></td></tr>
 </table>
 
-<a id="infographics"></a>
+<a id="data-viz"></a>
 
 #### Инфографика
 

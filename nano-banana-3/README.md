@@ -41,7 +41,7 @@
   - [Character & Illustration](#illustration) (46)
   - [Photography & Retouching](#photography) (35)
   - [Storyboard & Motion Design](#storyboards) (42)
-  - [Infographics](#infographics) (15)
+  - [Infographics](#data-viz) (15)
   - [Architecture & Interior](#architecture) (14)
 - [💬 Comics](#comics) (29)
 - [🌍 360° Panorama & VR](#panoramas) (11)
@@ -245,7 +245,7 @@ Image generation uses `EVOLINK_API_KEY` or a connected EvoLink MCP server. [Agen
 
 [2.5D Posters & Cards](#poster-25d) (28) · [Character & Illustration](#illustration) (46) · [Photography & Retouching](#photography) (35)
 
-[Storyboard & Motion Design](#storyboards) (42) · [Infographics](#infographics) (15) · [Architecture & Interior](#architecture) (14)
+[Storyboard & Motion Design](#storyboards) (42) · [Infographics](#data-viz) (15) · [Architecture & Interior](#architecture) (14)
 
 <a id="branding"></a>
 
@@ -370,7 +370,7 @@ Image generation uses `EVOLINK_API_KEY` or a connected EvoLink MCP server. [Agen
 <tr valign=top><td id=case-221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/221-f4a44e66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Character Reference Sheets for Action Sequences</b></a><br><a href=https://x.com/Saccc_c>@Saccc_c</a> <a href=usecases/nb3-221-character-reference-sheets-for-action-sequences.md>Details</a></td><td id=case-120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/120-35171213.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Direct a New Year photo shoot in Figma Weave</b></a><br><a href=https://x.com/gizakdag>@gizakdag</a> <a href=usecases/direct-a-new-year-photo-shoot-in-figma-weave-c009.md>Details</a></td><td id=case-118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/gallery-16x9/118-9966173e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts><b>Inspect an animated GIF made from an image workflow</b></a><br><a href=https://x.com/nayuengin>@nayuengin</a> <a href=usecases/inspect-an-animated-gif-made-from-an-image-workflow-u178.md>Details</a></td></tr>
 </table>
 
-<a id="infographics"></a>
+<a id="data-viz"></a>
 
 ### Infographics
 

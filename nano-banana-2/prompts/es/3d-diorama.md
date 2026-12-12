@@ -11,7 +11,7 @@
 
 *Un diorama 3D cuadrado con un corte del terreno visible y una ciudad imaginativa.*
 
-<img alt="Diorama urbano hiperrealista" width="400" src="https://pbs.twimg.com/media/HCIzPxUbgAANsLz.jpg" />
+<img alt="Diorama urbano hiperrealista" width="400" src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-024-2a0dff73b4809ab1.webp" />
 
 **Prompt:**
 

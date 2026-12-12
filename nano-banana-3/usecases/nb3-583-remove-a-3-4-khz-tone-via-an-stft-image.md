@@ -1,9 +1,9 @@
 <a id="case-583"></a>
-### Case 583: [Remove a 3.4 kHz Tone via an STFT Image](https://evolink.ai/nano-banana-3-prompts) (by [@Pulsark_3141592](https://x.com/Pulsark_3141592))
+### Case 583: [Remove a 3.4 kHz Tone via an STFT Image](https://evolink.ai/nano-banana-3-prompts) (by [@Pulsar_K_AI](https://x.com/Pulsar_K_AI))
 
 [Back to Gallery](../README.md#case-583)
 
-[Original post](https://x.com/Pulsark_3141592/status/2131349057859899658)
+[Original post](https://x.com/Pulsar_K_AI/status/2131349057859899658)
 
 **Transform audio to an STFT image, erase a narrow tone with Nano Banana 3, then invert the edited representation back to WAV.**
 

@@ -11,7 +11,7 @@
 
 *以方形 3D 立體模型呈現裸露的土壤剖面與奇趣城市景觀。*
 
-<img alt="超寫實城市立體模型" width="400" src="https://pbs.twimg.com/media/HCIzPxUbgAANsLz.jpg" />
+<img alt="超寫實城市立體模型" width="400" src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-024-2a0dff73b4809ab1.webp" />
 
 **提示詞:**
 

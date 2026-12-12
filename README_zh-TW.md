@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-四個 Agent Skill，用 Nano Banana 3 直接做出成品。把指令貼進 Claude Code、Codex、Cursor 或其他程式開發 Agent，再告訴它要做什麼。
+五個 Agent Skill，用 Nano Banana 3 直接做出成品。把指令貼進 Claude Code、Codex、Cursor 或其他程式開發 Agent，再告訴它要做什麼。
 
 **🌐 視差網站**：給一段需求或一張圖，做出會隨捲動變化的 4K 2.5D 視差網站。
 
@@ -55,6 +55,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+```
+
+**💡 互動式光影**：給一張夜景照片或一句話，做出每盞燈都能開關的網頁。點畫面裡的燈就能開關，每盞燈都能改顏色；拖動光球照亮場景，有影子和濕地面倒影；還能加被燈照亮的雨和帶光暈的霧。交付一個帶操作面板的 HTML 檔案，外加一支操作示範影片。
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
 ```
 
 一條指令裝全部：

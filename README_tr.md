@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Nano Banana 3 ile bitmiş iş çıkaran dört ajan becerisi. Bir komutu Claude Code, Codex, Cursor veya başka bir kodlama ajanına yapıştırın, ardından ne yapmak istediğinizi söyleyin.
+Nano Banana 3 ile bitmiş iş çıkaran beş ajan becerisi. Bir komutu Claude Code, Codex, Cursor veya başka bir kodlama ajanına yapıştırın, ardından ne yapmak istediğinizi söyleyin.
 
 **🌐 Parallax web sitesi**: bir brief veya tek bir görselden, kaydırdıkça hareket eden 4K 2.5D parallax web sitesi.
 
@@ -55,6 +55,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+```
+
+**💡 Etkileşimli yeniden aydınlatma**: tek bir gece sahnesinden (bir fotoğraf veya bir cümle) her lambanın açılıp kapanabildiği bir sayfa çıkar. Görseldeki bir lambaya tıklayın, herhangi bir ışığın rengini değiştirin, gölgeleri ve ıslak zemindeki yansımalarıyla bir ışık küresini sahnede gezdirin, lambaların aydınlattığı yağmur ya da haleli sis ekleyin. Kontrol paneliyle birlikte tek bir HTML dosyası ve sayfanın kullanımını gösteren bir demo videosu olarak teslim edilir.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
 ```
 
 Hepsini tek komutla:

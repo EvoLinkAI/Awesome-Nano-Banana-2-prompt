@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Nano Banana 3 で完成品まで作る 4 つのエージェントスキルです。コマンドを Claude Code、Codex、Cursor などのコーディングエージェントに貼り付けて、作りたいものを伝えてください。
+Nano Banana 3 で完成品まで作る 5 つのエージェントスキルです。コマンドを Claude Code、Codex、Cursor などのコーディングエージェントに貼り付けて、作りたいものを伝えてください。
 
 **🌐 パララックスサイト**：指示文か画像 1 枚から、スクロールで動く 4K の 2.5D パララックスサイトを作ります。
 
@@ -55,6 +55,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+```
+
+**💡 インタラクティブ・リライティング**：夜景の写真 1 枚か一文から、すべての灯りをオン／オフできるページを作ります。画面の灯りをクリックして切り替え、どの灯りも色を変えられます。光の玉をドラッグすると影や濡れた路面への映り込みもついてきて、灯りに照らされる雨や光のにじむ霧も足せます。操作パネル付きの HTML 1 ファイルと、操作デモ動画を納品します。
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
 ```
 
 すべてを 1 コマンドで：

@@ -12,7 +12,7 @@
 
 *3D square diorama with exposed soil cross-section and whimsical cityscape. 3D*
 
-<img alt="Hyper-Realistic City Diorama" width="400" src="https://pbs.twimg.com/media/HCIzPxUbgAANsLz.jpg" />
+<img alt="Hyper-Realistic City Diorama" width="400" src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-2/thumbs/prompt-024-2a0dff73b4809ab1.webp" />
 
 **Prompt:**
 

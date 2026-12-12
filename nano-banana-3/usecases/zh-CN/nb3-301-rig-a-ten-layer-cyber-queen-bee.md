@@ -1,7 +1,7 @@
 <a id="case-301"></a>
-### 案例 301: [制作十层赛博蜂后互动角色](https://evolink.ai/nano-banana-3-prompts) (作者 [@Pulsark_3141592](https://x.com/Pulsark_3141592))
+### 案例 301: [制作十层赛博蜂后互动角色](https://evolink.ai/nano-banana-3-prompts) (作者 [@Pulsar_K_AI](https://x.com/Pulsar_K_AI))
 
-[查看原帖](https://x.com/Pulsark_3141592/status/2130761136601735578)
+[查看原帖](https://x.com/Pulsar_K_AI/status/2130761136601735578)
 
 [返回案例画廊](../../README_zh-CN.md#case-301)
 

@@ -1,7 +1,7 @@
 <a id="case-301"></a>
-### Case 301: [Rig a ten-layer cyber queen bee](https://evolink.ai/nano-banana-3-prompts) (by [@Pulsark_3141592](https://x.com/Pulsark_3141592))
+### Case 301: [Rig a ten-layer cyber queen bee](https://evolink.ai/nano-banana-3-prompts) (by [@Pulsar_K_AI](https://x.com/Pulsar_K_AI))
 
-[Original post](https://x.com/Pulsark_3141592/status/2130761136601735578)
+[Original post](https://x.com/Pulsar_K_AI/status/2130761136601735578)
 
 [Back to Gallery](../README.md#case-301)
 

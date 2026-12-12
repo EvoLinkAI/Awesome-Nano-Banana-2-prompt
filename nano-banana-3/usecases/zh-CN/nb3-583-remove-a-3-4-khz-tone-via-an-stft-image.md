@@ -1,9 +1,9 @@
 <a id="case-583"></a>
-### 案例 583: [借 STFT 频谱图移除 3.4 kHz 噪声](https://evolink.ai/nano-banana-3-prompts) (作者 [@Pulsark_3141592](https://x.com/Pulsark_3141592))
+### 案例 583: [借 STFT 频谱图移除 3.4 kHz 噪声](https://evolink.ai/nano-banana-3-prompts) (作者 [@Pulsar_K_AI](https://x.com/Pulsar_K_AI))
 
 [返回案例画廊](../../README_zh-CN.md#case-583)
 
-[查看原帖](https://x.com/Pulsark_3141592/status/2131349057859899658)
+[查看原帖](https://x.com/Pulsar_K_AI/status/2131349057859899658)
 
 **把音频转成 STFT 图像，用 Nano Banana 3 消掉窄带噪声，再把修改后的频谱还原成 WAV。**
 

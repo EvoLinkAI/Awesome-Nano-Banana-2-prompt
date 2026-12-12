@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Four agent skills that turn Nano Banana 3 into finished work. Paste a command into Claude Code, Codex, Cursor or another coding agent, then tell it what to make.
+Five agent skills that turn Nano Banana 3 into finished work. Paste a command into Claude Code, Codex, Cursor or another coding agent, then tell it what to make.
 
 **🌐 Parallax website**: a brief or one image becomes a scroll-driven 4K 2.5D website.
 
@@ -57,7 +57,13 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
 ```
 
-All four in one command:
+**💡 Interactive relighting**: one night scene (a photo or one sentence) becomes a page where every lamp switches off and on. Click a lamp in the picture, recolour any light, drag a light orb through the scene with shadows and wet-floor reflections, and add rain lit by the lamps or fog with halos. It ships as one HTML file with its control panel, plus a demo video of the page in use.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
+```
+
+All five in one command:
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y

@@ -31,7 +31,7 @@
 
 ## 🤖 Agent Skills
 
-Nano Banana 3로 완성본까지 만들어 주는 에이전트 스킬 4개입니다. 명령어를 Claude Code, Codex, Cursor 같은 코딩 에이전트에 붙여 넣고, 만들고 싶은 것을 말하면 됩니다.
+Nano Banana 3로 완성본까지 만들어 주는 에이전트 스킬 5개입니다. 명령어를 Claude Code, Codex, Cursor 같은 코딩 에이전트에 붙여 넣고, 만들고 싶은 것을 말하면 됩니다.
 
 **🌐 패럴랙스 웹사이트**: 요청 문장이나 이미지 한 장으로 스크롤에 반응하는 4K 2.5D 패럴랙스 웹사이트를 만듭니다.
 
@@ -55,6 +55,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 
 ```bash
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+```
+
+**💡 인터랙티브 리라이팅**: 야경 사진 한 장이나 문장 하나로 모든 조명을 켜고 끌 수 있는 페이지를 만듭니다. 화면 속 조명을 클릭해 켜고 끄고, 어떤 조명이든 색을 바꿀 수 있습니다. 빛 구슬을 드래그하면 그림자와 젖은 바닥의 반사가 따라오고, 조명에 비치는 비와 빛 번짐이 있는 안개도 더할 수 있습니다. 조작 패널이 있는 HTML 파일 하나와 조작 데모 영상을 함께 제공합니다.
+
+```bash
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
 ```
 
 한 번에 모두 설치:

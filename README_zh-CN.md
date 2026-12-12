@@ -700,6 +700,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 ## 🔗 相关仓库
 
 - [EvoLink MCP](https://github.com/EvoLinkAI/evolink-mcp)
+- [awesome-nano-banana-3-prompts](https://github.com/mofa-si/awesome-nano-banana-3-prompts) — 中英双语 Nano Banana 3 作品与原文提示词精选合集，支持在 [ChatImg](https://chatimg.ai/zh/image?model=nanobanana-3) 一键预填试跑
 
 <a id="license"></a>
 

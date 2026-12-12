@@ -700,6 +700,7 @@ Open a pull request with the prompt in its original wording, a link to the sourc
 ## 🔗 Related Repositories
 
 - [EvoLink MCP](https://github.com/EvoLinkAI/evolink-mcp)
+- [awesome-nano-banana-3-prompts](https://github.com/mofa-si/awesome-nano-banana-3-prompts) — Bilingual (EN/ZH) curated gallery of Nano Banana 3 creations and verbatim public prompts, with one-click browser try links on [ChatImg](https://chatimg.ai/image?model=nanobanana-3)
 
 <a id="license"></a>
 
